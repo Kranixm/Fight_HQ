@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UFC : Fight HQ</title>
+<meta name="theme-color" content="#0d0d0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Fight HQ">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a fight-week programme — bold, loud headings, calm readable detail underneath.
+   IDEA: the official fight programme + tale-of-the-tape poster you get at the arena.
+   PICTURE: the next main event as a red-corner vs blue-corner tale of the tape, with a live countdown in Sydney time.
+   COLOUR and TYPE: fight-night red #d20a0a, black, white; Oswald for poster headings, Inter for reading.
+   LAYOUT: red poster band on top, section chips, then one working view at a time (rankings, cards, news, results, classics). */
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0d0d0f);--ink:light-dark(#121214,#f3f3f4);--mute:light-dark(#5d5d66,#a3a3ad);
+ --line:light-dark(#e4e4e8,#26262c);--card:light-dark(#f6f6f8,#16161a);--red:#d20a0a;--redd:#8f0606;
+ --gold:#d9a521;--blue:#1d5fd1;--good:light-dark(#11743a,#4cd483);--bad:light-dark(#b3261e,#ff7a70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:Oswald,Impact,sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1820px;margin:0 auto;padding:0 clamp(16px,3vw,48px)}
+.top{background:#0b0b0c;color:#fff;position:sticky;top:0;z-index:20;border-bottom:3px solid var(--red)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
+.brand{margin-right:auto;gap:10px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.ufcmark{display:inline-block;font-family:Oswald,Impact,sans-serif;font-weight:700;font-size:32px;line-height:1;color:var(--red);letter-spacing:.04em;transform:skewX(-12deg)}
+.tabs{overflow-x:auto;flex-wrap:nowrap!important;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none}
+.hqmark{margin-left:-6px;font-family:Oswald,Impact,sans-serif;font-weight:600;font-size:22px;color:#fff;letter-spacing:.06em;white-space:nowrap}
+.crest{flex:none}
+@media(max-width:420px){.hqmark{font-size:19px}.crest{width:28px;height:28px}}
+.search{position:relative;flex:1 1 220px;max-width:400px;margin-right:auto}
+.search input{width:100%;min-height:42px;border-radius:999px;border:1px solid #33333a;background:#1b1b1f;color:#fff;padding:0 16px 0 40px;font:inherit;font-size:15px}
+.search input::placeholder{color:#8e8e96}
+.search input:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 3px rgba(210,10,10,.35)}
+.sicon{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#8e8e96;pointer-events:none}
+.top .search{flex:0 0 auto;width:44px;max-width:none;margin:0;transition:width .25s ease}
+.top .search:hover,.top .search:focus-within,.top .search.has{width:min(340px,38vw)}
+.top .search input{border:2px solid var(--red);min-height:44px;padding:0 14px 0 40px;cursor:pointer;transition:background .2s}
+.top .search:hover input,.top .search:focus-within input,.top .search.has input{cursor:text}
+.top .search:not(:hover):not(:focus-within):not(.has) input{background:transparent;padding-right:0}
+.top .search:not(:hover):not(:focus-within):not(.has) input::placeholder{color:transparent}
+.top .search .sicon{left:13px;color:#fff}
+.top .sugg{left:auto;right:0}
+@media(prefers-reduced-motion:reduce){.top .search{transition:none}}
+.sugg{position:absolute;top:calc(100% + 8px);left:0;width:min(520px,calc(100vw - 24px));background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.35);padding:6px;max-height:min(70vh,560px);overflow-y:auto;z-index:40}
+.sugg h4{margin:8px 10px 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.sg{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-radius:10px;padding:7px 10px;min-height:52px;color:inherit;font:inherit}
+.sg[aria-selected=true],.sg:hover{background:var(--card)}
+.sg .badge{width:40px!important;height:40px;font-size:14px;border-width:2px}
+.sg .badge .fl{display:none}
+.sg b{display:block;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sg b mark{background:none;color:var(--red)}
+.sg small{display:block;color:var(--mute);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sg .ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:var(--ink);color:var(--bg);font-family:Oswald,sans-serif;font-size:13px;line-height:1;text-align:center}
+.sg .ic.fn{background:var(--red);color:#fff}
+.sg .ic.pp{border-radius:50%;background:#2a2a30;color:#fff;font-size:15px}
+.sg .tail{font-size:12px;color:var(--mute);white-space:nowrap}
+.sg.ask .ic{background:none;border:2px dashed var(--line);color:var(--ink);font-size:18px}
+.snone{padding:12px 10px;color:var(--mute)}
+@media(max-width:760px){.top .search{order:2}.top .search:hover,.top .search:focus-within,.top .search.has{width:calc(100vw - 150px)}.tabs{order:3;width:100%}.sugg{position:fixed;top:auto;left:12px;right:12px;width:auto;margin-top:8px}}
+.evtitle{font-size:clamp(30px,4vw,44px);margin:10px 0 8px;line-height:1.05}
+#homeband{display:block}
+.evl{display:block;white-space:nowrap}
+@media(max-width:600px){.evl{white-space:normal}}
+#homeband .hgrid{align-items:center}
+.band .meta{color:#ffe3e3;margin:4px 0}
+.band .meta b{color:#fff}
+.hbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn.light{background:#fff;color:var(--red);text-decoration:none;display:inline-flex;align-items:center}
+.btn.ghostw{background:transparent;border:2px solid #fff;color:#fff;text-decoration:none;display:inline-flex;align-items:center}
+.pill.num{background:#0b0b0c;color:#fff}.pill.fn{background:#fff;color:var(--red)}
+.card .pill.fn{background:var(--red);color:#fff}
+.tot{width:100%;border-collapse:collapse;margin:4px 0 14px;font-size:15px}
+.tot td{width:40%;padding:6px 4px;font-family:Oswald,Impact,sans-serif;font-weight:500;font-size:18px;color:#fff;text-align:center;border-top:1px solid #26262c}
+.tot td small{display:block;font-family:Inter,sans-serif;font-size:11px;color:#8e8e96;font-weight:400}
+.tot th{width:20%;padding:6px 2px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:700;border-top:1px solid #26262c}
+.tape .lab{text-align:center;font-family:Oswald,sans-serif;color:var(--red);letter-spacing:.06em;font-size:14px;margin-top:6px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:start}
+.evlist{display:grid;gap:12px}
+.evcard{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:16px;align-items:center;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.evcard:hover{border-color:var(--red)}
+.evdate{text-align:center;border-right:1px solid var(--line);padding-right:12px}
+.evdate b{display:block;font-family:Oswald,sans-serif;font-size:30px;line-height:1}
+.evdate small{color:var(--mute);font-size:13px}
+.evcard h3{font-size:22px;margin:6px 0 2px}
+.evcard .go{font-weight:700;color:var(--red);white-space:nowrap}
+.seg{margin-top:22px}
+.seg h3{font-size:26px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;border-bottom:3px solid var(--red);padding-bottom:6px}
+.seg h3 small{font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:var(--mute)}
+.bout.mainev{background:color-mix(in srgb,var(--red) 7%,transparent);border-radius:8px;padding-inline:8px}
+@media(max-width:820px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.evcard{grid-template-columns:70px minmax(0,1fr)}.evcard .go{display:none}.ufcmark{font-size:28px}}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tab{background:none;border:0;padding:10px 14px;min-height:44px;border-radius:8px;font-weight:600;color:#cfcfd4}
+.tab[aria-current=page]{background:var(--red);color:#fff}
+.band{background:var(--red);color:#fff;padding:clamp(24px,4vw,48px) 0}
+.hband{position:relative;overflow:hidden;background:#0b0b0c;padding:clamp(32px,5vw,64px) 0}
+.hband>.wrap{position:relative;z-index:1}
+.hbg{position:absolute;inset:0;pointer-events:none}
+.cbg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cbg.cn{display:none}
+@media(max-width:820px){.cbg.cw{display:none}.cbg.cn{display:block}}
+.band .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,48px);align-items:center}
+.wordmark{font-size:clamp(64px,11vw,128px);letter-spacing:-.01em}
+.band p{margin:8px 0 0;max-width:46ch;color:#ffe3e3}
+.tape{background:#0b0b0c;border-radius:14px;padding:18px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.tape .ev{font-size:13px;color:#bdbdc4;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;margin:14px 0}
+.corner{display:grid;justify-items:center;gap:8px;text-align:center;background:none;border:0;padding:4px;border-radius:10px}
+.corner .nm{font-family:Oswald,sans-serif;font-size:clamp(17px,2.4vw,24px);line-height:1.1}
+.corner .rc{font-size:13px;color:#bdbdc4}
+.badge{width:clamp(64px,9vw,92px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-family:Oswald,sans-serif;font-size:clamp(22px,3vw,32px);color:#fff;position:relative;border:3px solid currentColor}
+.badge.r{background:linear-gradient(160deg,#e4241f,#7d0505);color:#ff8c88}
+.badge.b{background:linear-gradient(160deg,#2b74ee,#0d2f73);color:#8cb6ff}
+.badge span{color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.6);position:relative}
+.badge .fl{position:absolute;right:-6px;bottom:-4px;font-size:22px;line-height:1}
+.vsmark{font-family:Oswald,sans-serif;font-size:28px;color:var(--red)}
+.count{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.count div{background:#1c1c20;border-radius:8px;padding:6px 10px;text-align:center;min-width:62px}
+.count b{display:block;font-family:Oswald,sans-serif;font-size:26px;color:#fff}
+.count small{font-size:12px;color:#a3a3ad}
+.when{text-align:center;color:#fff;margin-top:10px;font-weight:600}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0;scrollbar-width:thin}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 16px;min-height:44px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sec{padding:8px 0 56px}
+.sec h2{font-size:clamp(28px,4vw,40px);margin:12px 0 6px}
+.lede{color:var(--mute);margin:0 0 18px;max-width:70ch}
+.grid2{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:24px}
+.divlist{display:grid;gap:6px;align-content:start}
+.divbtn{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 14px;min-height:44px}
+.divbtn small{display:block;color:var(--mute);font-size:13px}
+.divbtn[aria-pressed=true]{border-color:var(--red);box-shadow:inset 4px 0 0 var(--red)}
+.champ{display:flex;gap:16px;align-items:center;background:#0b0b0c;color:#fff;border-radius:14px;padding:16px;width:100%;border:0;text-align:left}
+.champ .t{font-size:13px;color:var(--gold);font-weight:700}
+.champ .nm{font-family:Oswald,sans-serif;font-size:clamp(24px,3vw,32px)}
+.rows{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:40px 30px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 6px;min-height:52px;text-align:left}
+.row:hover{background:var(--card)}
+.row .rk{font-family:Oswald,sans-serif;font-size:20px;color:var(--mute);text-align:right}
+.row .fl{font-size:22px}
+.row .nm{font-weight:600}
+.row .sub{display:block;font-size:13px;color:var(--mute);font-weight:400}
+.rec{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rec b{font-family:Oswald,sans-serif;font-size:18px}
+.rec small{display:block;font-size:12px;color:var(--mute)}
+.belt{display:inline-block;vertical-align:middle}
+.note{font-size:13px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+.evh{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.evh h3{font-size:clamp(22px,3vw,28px)}
+.times{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.time{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:14px}
+.time b{display:block;white-space:nowrap}
+.bout{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.bout .side{background:none;border:0;padding:0;text-align:left;font-weight:600}
+.bout .side.rt{text-align:right}
+.bout .mid{text-align:center;font-size:12px;color:var(--mute);white-space:nowrap}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.pill.title{background:var(--gold);color:#1a1200}
+.pill.interim{background:#f1d07a;color:#1a1200}
+.pill.main{background:var(--red);color:#fff}
+.pill.tag{background:var(--line);color:var(--ink)}
+.bout .side.lost{opacity:.5;font-weight:500}
+.wtag{font-style:normal;background:var(--good);color:#fff;border-radius:5px;padding:1px 6px;font-size:11px;font-weight:800;letter-spacing:.04em;vertical-align:1px}
+.rline{color:var(--ink);font-size:13px}
+.pill.live{background:#fff;color:var(--red);display:inline-flex;align-items:center;gap:6px}
+.card .pill.live,.sec .pill.live{background:var(--red);color:#fff}
+.pill.live i{width:8px;height:8px;border-radius:50%;background:currentColor}
+@media(prefers-reduced-motion:no-preference){.pill.live i{animation:blink 1.2s infinite}@keyframes blink{50%{opacity:.2}}}
+.livebar{margin:16px 0 0;padding:12px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.livebar.on{border-color:var(--red);background:color-mix(in srgb,var(--red) 8%,transparent)}
+.hres{text-align:center;color:#fff;padding:10px 0 4px}.hres span{display:block;font-size:12px;letter-spacing:.1em;color:var(--gold);font-weight:700}.hres b{font-family:Oswald,sans-serif;font-size:24px}
+.pk:disabled{opacity:.6;cursor:not-allowed}
+.tpg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;margin-top:8px}
+.tp{background:#0b0b0c;color:#fff;border-radius:18px;padding:18px;border-top:4px solid var(--gold);display:grid;gap:10px;align-content:start}
+.tp.bmf{border-top-color:#8e8e96}
+.tp-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.tp-h h3{font-size:26px;margin:0}.tp-h span{color:#bdbdc4;font-size:13px}
+.tp-champ{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:#1b1b1f;border:0;border-radius:14px;padding:10px;color:#fff;text-align:left;font:inherit}
+.tp-champ:hover{background:#26262c}.tp-champ .badge{width:56px!important;height:56px}
+.tp-champ .t{font-size:11px;letter-spacing:.08em;color:var(--gold);font-weight:700;display:flex;gap:6px;align-items:center}.tp-champ.int .t{color:#ffb3b0}
+.tp-champ b{display:block;font-family:Oswald,sans-serif;font-size:22px;line-height:1.15}.tp-champ small{color:#bdbdc4}
+.tp-l{font-size:14px;color:#e4e4e8}.tp-l span{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8e8e96;font-weight:700}.tp-l i{font-style:normal;color:var(--gold);font-weight:700;white-space:nowrap}
+.tp-sec{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8e8e96;font-weight:700;margin-top:4px}
+.tp-next{display:grid;gap:4px;background:color-mix(in srgb,var(--gold) 14%,#0b0b0c);border:1px solid color-mix(in srgb,var(--gold) 50%,transparent);border-radius:12px;padding:10px 12px;color:#fff;text-decoration:none}
+.tp-next .pill{justify-self:start}.tp-next small{color:#bdbdc4}
+.tp-none{color:#bdbdc4;font-size:14px}.tp-none b{color:#fff}
+.tp-c{list-style:none;margin:0;padding:0;display:grid;gap:2px}.tp-c li{display:grid;padding:4px 0;border-bottom:1px solid #26262c}.tp-c li:last-child{border:0}
+.tp-c button{background:none;border:0;color:#fff;text-align:left;padding:4px 0;font:inherit;font-weight:600;min-height:36px}.tp-c .rk{display:inline-block;width:30px;color:var(--gold);font-family:Oswald,sans-serif}.tp-c .note{color:#8e8e96}.tp-b{padding-left:30px;font-size:12.5px}
+.bout.prio{background:linear-gradient(90deg,color-mix(in srgb,var(--gold) 16%,transparent),transparent);border-radius:8px;padding-inline:8px}
+.newsi{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.newsi time{font-family:Oswald,sans-serif;color:var(--mute);font-size:15px}
+.newsi h3{font-family:Inter,sans-serif;font-size:18px;line-height:1.3;margin:6px 0}
+.newsi p{margin:0 0 6px}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+input[type=search],input[type=text]{flex:1 1 220px}
+details.evd{border:1px solid var(--line);border-radius:14px;margin-bottom:10px;background:var(--card)}
+details.evd>summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;min-height:44px}
+details.evd>summary::-webkit-details-marker{display:none}
+details.evd>summary .n{font-family:Oswald,sans-serif;font-size:20px}
+details.evd>summary .d{color:var(--mute);font-size:14px;white-space:nowrap}
+details.evd>summary .m{grid-column:1/-1;font-size:14px;color:var(--mute)}
+.res{padding:12px 16px;border-top:1px solid var(--line)}
+.res .who{font-weight:600}
+.res .who .w{color:var(--good)}
+.res .meta{font-size:14px;color:var(--mute)}
+.cards{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.cards span{font-family:Oswald,sans-serif;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:2px 8px;font-variant-numeric:tabular-nums}
+.links{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin-top:4px}
+.links a{font-weight:600}
+.explain{background:var(--card);border-left:4px solid var(--gold);padding:12px 14px;border-radius:8px;font-size:14px;margin-bottom:16px}
+.favs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+.fav{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px}
+.fav .badge{width:60px;font-size:20px}
+.fav h3{font-size:20px}
+.fav p{margin:4px 0 0;font-size:14px;color:var(--mute)}
+.pk{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;min-height:44px;font-weight:600;width:100%}
+.pk[aria-pressed=true]{background:var(--red);color:#fff;border-color:var(--red)}
+.pkrow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;padding:8px 0}
+.score{display:flex;gap:20px;flex-wrap:wrap;margin:6px 0 14px}
+.score div b{display:block;font-family:Oswald,sans-serif;font-size:34px}
+.pband{padding:clamp(22px,3.5vw,40px) 0}
+.pbw{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
+.pid{display:flex;gap:22px;align-items:center}
+.me{border-radius:50%;background:#0b0b0c;color:#fff;display:grid;place-items:center;font-family:Oswald,sans-serif;flex:none;overflow:hidden;border:4px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.me img{width:100%;height:100%;object-fit:cover}
+.pnick{font-family:Oswald,sans-serif;font-size:20px;color:#ffe3e3;letter-spacing:.02em}
+.precord{text-align:center}
+.precord .big{font-family:Oswald,sans-serif;font-size:64px;line-height:1;color:#fff;margin:8px 0 4px}
+.tier{margin-top:16px;text-align:left}
+.tn{display:flex;justify-content:space-between;font-size:13px;color:#bdbdc4;margin-bottom:6px}.tn span:first-child{color:var(--gold);font-weight:700;font-size:15px}
+.bar{height:8px;border-radius:99px;background:#2a2a30;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold);border-radius:99px}
+.phd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.btn.sm{min-height:40px;padding:6px 14px}
+.fcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;padding:10px 2px 12px}
+@media(max-width:600px){.fcs{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:150px;overflow-x:auto;scroll-snap-type:x mandatory}}
+.fc{position:relative;scroll-snap-align:start}
+.fcin{display:flex;flex-direction:column;justify-content:flex-start;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0;overflow:hidden;color:inherit;font:inherit;height:100%}
+.fcin:hover{border-color:var(--red)}
+.fcpic{position:relative;height:150px;display:grid;place-items:center;background:#222}
+.fcpic{overflow:hidden}.fcpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}.fcpic img.cut{object-fit:contain;object-position:center bottom;top:10px;height:calc(100% - 10px)}
+.fcpic span{font-family:Oswald,sans-serif;font-size:44px;color:#fff}
+.fcfl{z-index:1;position:absolute;bottom:8px;right:10px;font-style:normal;font-size:22px}
+.fcbelt{z-index:1;position:absolute;top:8px;left:8px;display:flex;gap:4px}
+.fct{padding:10px 12px 12px}.fct b{display:block;font-size:16px;line-height:1.2}.fct small{display:block;color:var(--mute);font-size:12.5px;margin-top:2px}.fct .fcrec{color:var(--ink);font-weight:700}
+.fcnx{display:inline-block;margin-top:8px;background:var(--red);color:#fff;border-radius:6px;padding:2px 8px;font-size:11.5px;font-weight:700}
+.fc .rm{position:absolute;top:-6px;right:-6px;z-index:2;width:32px;height:32px;border-radius:50%;border:0;background:var(--red);color:#fff;font-size:18px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.pfadd{margin-bottom:6px;max-width:460px}
+.search.light{max-width:none;margin:0}
+.search.light input{background:var(--card);color:var(--ink);border-color:var(--line);padding-left:16px}
+.search.light .sugg{position:absolute;top:calc(100% + 6px);left:0;right:0;width:auto}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:22px}
+.pcol{display:grid;gap:18px;align-content:start}
+.pbox{border:1px solid var(--line);border-radius:18px;padding:18px;background:var(--bg)}
+.pbox h3{font-size:24px;margin:0 0 12px;display:flex;justify-content:space-between;align-items:baseline}.pbox h3 small{font-family:Inter,sans-serif;font-size:14px;color:var(--mute);font-weight:600}
+.tl{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit}
+.tl:first-of-type{border-top:0}
+.tld{text-align:center;background:#0b0b0c;color:#fff;border-radius:10px;padding:6px 0}.tld b{display:block;font-family:Oswald,sans-serif;font-size:22px;line-height:1}.tld small{font-size:11px;color:#bdbdc4;text-transform:uppercase}
+.tl b{display:block}.tl small{color:var(--mute);font-size:13px}
+.tlc{font-size:12.5px;font-weight:700;color:var(--red);white-space:nowrap}
+.pbar{height:10px;border-radius:99px;background:var(--card);border:1px solid var(--line);overflow:hidden}.pbar i{display:block;height:100%;background:var(--red)}
+.pbox .btn{text-decoration:none;display:inline-flex;align-items:center;margin-top:4px}
+.bdg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.bd{border:1px dashed var(--line);border-radius:14px;padding:12px 8px;text-align:center;opacity:.55}
+.bd span{font-size:26px;filter:grayscale(1)}.bd b{display:block;font-size:13.5px;margin-top:4px}.bd small{display:block;font-size:11.5px;color:var(--mute);line-height:1.3;margin-top:2px}
+.bd.on{opacity:1;border:1px solid var(--gold);background:color-mix(in srgb,var(--gold) 12%,transparent)}.bd.on span{filter:none}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}
+.tool{display:block;text-decoration:none;color:#fff;background:#0b0b0c;border-radius:18px;padding:20px;border-bottom:4px solid var(--red)}
+.tool:hover{background:#1b1b1f}
+.ti{font-size:28px}.tool b{display:block;font-family:Oswald,sans-serif;font-size:24px;margin:6px 0 4px}.tool small{color:#bdbdc4;font-size:14px}
+.pcard{border:1px solid var(--line);border-radius:16px;background:var(--card);margin-bottom:12px;overflow:hidden}
+.pcard summary{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;list-style:none;min-height:56px}
+.pcard summary::-webkit-details-marker{display:none}
+.pcard summary b{display:block}.pcard summary small{color:var(--mute)}
+.pcard[open] summary{border-bottom:1px solid var(--line)}
+.cnt{font-size:13px;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.cnt.all{background:var(--good);color:#fff;border-color:var(--good)}
+.pcard .pkrow{padding:8px 16px;position:relative}
+.pcard .pkrow:has(.pktag){padding-top:26px}
+.pktag{position:absolute;top:6px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.05em}
+.pfh{font-size:24px;margin:22px 0 10px}
+.pres{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.pres:last-child{border:0}
+.dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:14px}.dot.ok{background:var(--good)}.dot.no{background:var(--bad)}
+.hvs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:start;margin:10px 0 18px}
+.hside{display:grid;gap:10px;justify-items:center;text-align:center}.hside b{font-family:Oswald,sans-serif;font-size:24px}.hside .search{width:100%;max-width:280px}
+.hpic{width:140px;height:140px;border-radius:50%;overflow:hidden;display:grid;place-items:center;border:4px solid var(--red)}.hpic{position:relative}.hpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}.hpic img.cut{object-fit:contain;object-position:center bottom;top:10%;height:90%}.hpic span{font-family:Oswald,sans-serif;font-size:44px;color:#fff}
+.hvs .vsmark{font-size:36px;align-self:center;margin-top:-40px}
+.cmp{width:100%;border-collapse:collapse}.cmp td,.cmp th{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.cmp td{width:40%;font-weight:600}.cmp td:first-child{text-align:right}.cmp th{font-size:13px;color:var(--mute);font-weight:600;text-align:center;width:20%}
+.cmp td.win{color:var(--good)}.cmp tr.sep th{color:var(--red);text-transform:uppercase;letter-spacing:.06em;padding-top:20px}
+.fm{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;font-style:normal;font-size:12px;font-weight:700;color:#fff;background:var(--mute);margin:0 1px}.fm.W{background:var(--good)}.fm.L{background:var(--bad)}
+.wi{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}.wi:last-child{border:0}
+.wi b{display:block}.wi small{display:block;color:var(--mute);font-size:13px;margin-top:2px}.wi a{font-size:13px;font-weight:600;display:inline-block;margin-top:4px}
+.wi.add{grid-template-columns:minmax(0,1fr) auto}
+.wi.seen b{text-decoration:line-through;color:var(--mute)}
+.wchk{width:32px;height:32px;border-radius:8px;border:2px solid var(--line);background:var(--bg);color:#fff;font-weight:700}.wchk[aria-pressed=true]{background:var(--good);border-color:var(--good)}
+.form{display:grid;gap:14px}.form label,.lab2{display:grid;gap:6px;font-weight:600}.form input,.form select{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px;font:inherit}
+@media(max-width:820px){.pbw,.pgrid{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.pid{gap:14px}.pid .me{width:76px!important;height:76px!important;font-size:34px!important}.bdg{grid-template-columns:repeat(2,minmax(0,1fr))}.hpic{width:96px;height:96px}.hvs{gap:8px}.hvs .vsmark{font-size:24px}.cmp td,.cmp th{padding:8px 4px;font-size:13px}.wi{grid-template-columns:auto minmax(0,1fr)}.wi .btn{grid-column:2;justify-self:start}.wi.add .btn{grid-column:1}}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.tags span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 12px;display:inline-flex;gap:6px;align-items:center}
+.tags button{border:0;background:var(--line);border-radius:50%;width:28px;height:28px}
+.btn{border:0;background:var(--red);color:#fff;border-radius:10px;padding:10px 16px;min-height:44px;font-weight:700}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--ink)}
+.ai{white-space:pre-wrap;background:var(--card);border-radius:10px;padding:12px;margin-top:10px;font-size:15px}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;z-index:50;padding:16px;overflow:auto}
+.scrim.on{display:grid;place-items:start center}
+.modal{background:var(--bg);color:var(--ink);border-radius:16px;max-width:720px;width:100%;margin:4vh auto;overflow:hidden}
+.mhead{background:#0b0b0c;color:#fff;padding:20px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center}
+.mhead h2{font-size:clamp(26px,4vw,36px)}
+.mhead .x{background:#26262c;border:0;color:#fff;border-radius:50%;width:44px;height:44px;font-size:22px}
+.mbody{padding:20px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.facts div{background:var(--card);border-radius:10px;padding:10px 12px}
+.facts small{display:block;color:var(--mute);font-size:13px}
+.op{display:grid;gap:10px;margin:12px 0}
+.op div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.op b{display:block;font-size:14px}
+.soon{display:grid;place-items:center;text-align:center;min-height:50vh;gap:10px}
+.empty{padding:20px;border:1px dashed var(--line);border-radius:12px;color:var(--mute);text-align:center}
+
+.badge,.fp-photo{container-type:inline-size;overflow:visible}
+.fp-photo{overflow:hidden}
+.flagged{background:#1c1c20!important}
+.badge.flagged{overflow:hidden}
+.flagfill{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:140cqw;line-height:1;border-radius:50%;overflow:hidden}
+.badge img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.fp-top{background:#0b0b0c;color:#fff;padding:clamp(20px,3vw,36px) 0}
+.fp-grid{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(16px,3vw,32px);align-items:center}
+.fp-photo{width:clamp(120px,18vw,200px);aspect-ratio:1;border-radius:50%;position:relative;background:linear-gradient(160deg,#e4241f,#7d0505);display:grid;place-items:center;font-family:Oswald,sans-serif;font-size:clamp(40px,6vw,64px);border:4px solid var(--red);overflow:hidden}
+.fpcard{display:grid;justify-items:center;gap:2px;text-shadow:0 2px 8px rgba(0,0,0,.7);position:relative}
+.fpcard small{font-family:Inter,sans-serif;font-size:clamp(10px,1.2vw,13px);font-weight:700;letter-spacing:.02em;color:#fff}
+.drop{border:2px dashed var(--line);border-radius:14px;padding:22px;text-align:center;background:var(--card)}
+.drop.on{border-color:var(--red);background:color-mix(in srgb,var(--red) 8%,var(--card))}
+.fnames{display:flex;flex-wrap:wrap;gap:6px;max-height:220px;overflow:auto;margin:8px 0}
+.fnames code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:3px 8px;font-size:13px}
+.badge img.cut,.fp-photo img.cut{object-fit:contain;object-position:center bottom;border-radius:0;top:8%;height:92%}
+.fp-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fp-photo.drop{outline:3px dashed var(--gold);outline-offset:4px}
+.fp-name{font-size:clamp(34px,5vw,56px)}
+.fp-sub{color:#bdbdc4;margin-top:6px}
+.bigrec{text-align:center}
+.bigrec b{display:block;font-family:Oswald,sans-serif;font-size:clamp(44px,7vw,72px);line-height:1;color:#fff}
+.bigrec small{color:#bdbdc4;font-size:13px}
+.back{background:none;border:0;color:#cfcfd4;min-height:44px;padding:0;font-weight:600}
+.phbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.phbtns .btn{background:#26262c}
+.subtabs{display:flex;gap:8px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--line);margin-bottom:18px}
+.hist{list-style:none;margin:0;padding:0}
+.hist li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.rchip{font-family:Oswald,sans-serif;font-size:18px;text-align:center;border-radius:8px;padding:6px 0;color:#fff}
+.rchip.W{background:#11743a}.rchip.L{background:#b3261e}.rchip.NC,.rchip.D{background:#6b6b75}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.meter{margin:12px 0}
+.meter .lab{display:flex;justify-content:space-between;gap:10px;font-weight:600}
+.meter .lab b{font-family:Oswald,sans-serif;font-size:20px;white-space:nowrap}
+.meter .bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 4px}
+.meter .bar i{display:block;height:100%;background:var(--red);border-radius:99px}
+.meter .ex{font-size:13px;color:var(--mute)}
+.methods{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:10px 0}
+.methods div{display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px;min-width:0}
+.mko{background:#d20a0a}.msub{background:#1d5fd1}.mdec{background:#6b6b75}
+.recs{margin:0;padding-left:20px}.recs li{margin:6px 0}
+.rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:12px 0}
+.rates div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.rates b{display:block;font-family:Oswald,sans-serif;font-size:28px}
+@media(max-width:700px){.fp-grid{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.hist li{grid-template-columns:44px minmax(0,1fr)}.hist li>.links{grid-column:2}}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color:var(--mute)}
+[hidden]{display:none!important}
+@media(max-width:820px){.band .wrap{grid-template-columns:minmax(0,1fr)}.grid2{grid-template-columns:minmax(0,1fr)}.divlist{display:flex;overflow-x:auto;padding-bottom:6px}.divbtn{flex:none}}
+@media(max-width:600px){.newsi{grid-template-columns:minmax(0,1fr);gap:4px}.row{grid-template-columns:30px 26px minmax(0,1fr) auto;gap:8px}.bout{grid-template-columns:minmax(0,1fr)}.bout .side.rt{text-align:left}.bout .mid{text-align:left}.mhead{grid-template-columns:auto minmax(0,1fr)}.mhead .x{grid-column:2;justify-self:end;grid-row:1}}
+@media(prefers-reduced-motion:no-preference){.tape{animation:rise .5s ease-out both}@keyframes rise{from{transform:translateY(10px);opacity:0}to{transform:none;opacity:1}}}
+.acct{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:10px 14px;margin:0 0 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:14px}
+.acctf{margin:0 0 18px}.acctf form{display:flex;flex-wrap:wrap;gap:8px}.acctf input{flex:1 1 180px;min-width:0;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+body{padding-bottom:env(safe-area-inset-bottom)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#home" aria-label="UFC: FIGHT HQ — home"><svg class="crest" width="34" height="34" viewBox="0 0 1024 1024" aria-hidden="true"><polygon points="410,150 614,150 758,294 758,498 614,642 410,642 266,498 266,294" fill="#d20a0a" stroke="#fff" stroke-width="40"></polygon><polygon points="432,206 592,206 702,316 702,476 592,586 432,586 322,476 322,316" fill="#0b0b0c"></polygon><polygon points="512,276 545,362 635,362 563,414 590,500 512,446 434,500 461,414 389,362 479,362" fill="#fff"></polygon><path d="M150 700 L874 700 L830 790 L874 880 L150 880 L194 790 Z" fill="#fff"></path></svg><span class="ufcmark">UFC</span><span class="hqmark">: FIGHT HQ</span></a>
+ <nav class="tabs" aria-label="Sections">
+  <button class="tab" data-go="home">Home</button>
+  <button class="tab" data-go="upcoming">Upcoming</button>
+  <button class="tab" data-go="rankings">Rankings</button>
+  <button class="tab" data-go="past">Results</button>
+  <button class="tab" data-go="news">News</button>
+  <button class="tab" data-go="profile">Profile</button>
+ </nav>
+ <div class="search" role="search">
+  <svg class="sicon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+  <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search fighters, events, Dana White…" aria-label="Search fighters, events and people" aria-controls="sugg" aria-expanded="false" role="combobox">
+  <div id="sugg" class="sugg" role="listbox" hidden></div>
+ </div>
+</div></header>
+
+<main>
+<section id="pg-home">
+ <div class="band hband"><div class="hbg" id="homebg" aria-hidden="true"></div><div class="wrap" id="homeband"><div class="note" style="color:#ffe3e3">Loading the next event…</div></div></div>
+ <div class="wrap"><div class="sec" id="v-home"></div></div>
+</section>
+<section id="pg-upcoming" hidden><div class="wrap"><div class="sec" id="v-upcoming"></div></div></section>
+<section id="pg-event" hidden><div class="wrap"><div class="sec" id="v-event"></div></div></section>
+<section id="pg-rankings" hidden><div class="wrap"><div class="chips" id="rknav"><button class="chip" data-go="rankings">Rankings</button><button class="chip" data-go="titles">Title picture</button></div><div class="sec" id="v-rankings"></div><div class="sec" id="v-titles" hidden></div></div></section>
+<section id="pg-results" hidden><div class="wrap">
+ <div class="chips" id="resnav"><button class="chip" data-go="past">Past fights</button><button class="chip" data-go="classics">Classic fights</button></div>
+ <div class="sec" id="v-past"></div><div class="sec" id="v-classics" hidden></div>
+</div></section>
+<section id="pg-news" hidden><div class="wrap"><div class="sec" id="v-news"></div></div></section>
+<section id="pg-fighter" hidden></section>
+<section id="pg-profile" hidden><div class="band pband" id="pfband"></div><div class="wrap"><div class="sec" id="v-profile"></div></div></section>
+</main>
+
+<footer><div class="wrap" id="foot">Loading…</div></footer>
+
+<div class="scrim" id="scrim" role="dialog" aria-modal="true" aria-labelledby="mtitle"><div class="modal" id="modal"></div></div>
+
+<script src="supabase.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'#';
+let D=null, view='rankings', upFilter='all', div='p4p', newsTag='All', sample=null, db=null;
+let picks={}, prof={favs:null,teams:[],name:'',nick:'',fdiv:'',avatar:'',watch:{}}, storeNote='', photos={}, cuts={}, assets=null, fpTab='overview';
+
+const CN={KG:'Kyrgyzstan',FI:'Finland',ES:'Spain',KR:'South Korea',AE:'United Arab Emirates',AM:'Armenia',AR:'Argentina',AT:'Austria',AU:'Australia',AZ:'Azerbaijan',BR:'Brazil',CA:'Canada',CN:'China',CZ:'Czechia',DE:'Germany',DO:'Dominican Republic',EC:'Ecuador',ENG:'England',FR:'France',GE:'Georgia',HR:'Croatia',IE:'Ireland',IQ:'Iraq',JP:'Japan',KZ:'Kazakhstan',MA:'Morocco',MD:'Moldova',MM:'Myanmar',MX:'Mexico',NG:'Nigeria',NL:'Netherlands',NZ:'New Zealand',PL:'Poland',PT:'Portugal',RS:'Serbia',RU:'Russia',UA:'Ukraine',UG:'Uganda',US:'United States',UZ:'Uzbekistan',ZA:'South Africa'};
+const flag=cc=>{if(!cc)return'';if(cc==='ENG')return'\u{1F3F4}\u{E0067}\u{E0062}\u{E0065}\u{E006E}\u{E0067}\u{E007F}';if(!/^[A-Z]{2}$/.test(cc))return'';return String.fromCodePoint(...[...cc].map(c=>127397+c.charCodeAt(0)))};
+const initials=n=>n.replace(/[^A-Za-z' .-]/g,'').split(/\s+/).filter(w=>w&&!/^(Jr\.?|III|de|da|dos)$/i.test(w)).map(w=>w[0]).slice(0,2).join('').toUpperCase();
+const belt=(s=22)=>`<svg class="belt" width="${s*1.7}" height="${s}" viewBox="0 0 34 20" aria-label="Champion"><rect x="0" y="6" width="34" height="8" rx="2" fill="#7a5a10"/><ellipse cx="17" cy="10" rx="9" ry="9" fill="#d9a521" stroke="#fff3c4" stroke-width="1.2"/><ellipse cx="17" cy="10" rx="5" ry="5" fill="#b8860b"/><circle cx="17" cy="10" r="2" fill="#fff3c4"/></svg>`;
+const bmfBelt=(s=22)=>`<svg class="belt" width="${s*1.7}" height="${s}" viewBox="0 0 34 20" aria-label="BMF belt"><title>BMF belt</title><rect x="0" y="6" width="34" height="8" rx="2" fill="#111"/><rect x="0" y="6" width="34" height="8" rx="2" fill="none" stroke="#6b6b72" stroke-width=".8"/><ellipse cx="17" cy="10" rx="9" ry="9" fill="#8e8e96" stroke="#e5e5ea" stroke-width="1.2"/><ellipse cx="17" cy="10" rx="5" ry="5" fill="#1c1c20"/><circle cx="17" cy="10" r="2" fill="#c9c9cf"/></svg>`;
+function bmfHolder(){if(!D)return null;for(const e of D.past)for(const b of e.bouts)if(/BMF/.test(b.ti||'')&&!b.draw)return b.w;return null}
+function recWords(rec){const [w,l,d]=String(rec).split('-').map(Number);let s=`${w} win${w===1?'':'s'} · ${l} loss${l===1?'':'es'}`;if(d)s+=` · ${d} draw${d===1?'':'s'}`;return s}
+const SYD={timeZone:'Australia/Sydney'};
+const fmtDay=iso=>new Intl.DateTimeFormat('en-AU',{...SYD,weekday:'short',day:'numeric',month:'short'}).format(new Date(iso));
+const fmtTime=iso=>new Intl.DateTimeFormat('en-AU',{...SYD,hour:'numeric',minute:'2-digit'}).format(new Date(iso));
+const fmtDate=(d,opt={day:'numeric',month:'short',year:'numeric'})=>new Intl.DateTimeFormat('en-AU',{...opt,timeZone:'UTC'}).format(new Date(d+'T12:00:00Z'));
+const tzName=iso=>{const p=new Intl.DateTimeFormat('en-AU',{...SYD,timeZoneName:'short'}).formatToParts(new Date(iso)).find(x=>x.type==='timeZoneName');return p?p.value:'Sydney'};
+const slug=n=>n.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[.']/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const ufcUrl=n=>'https://www.ufc.com/athlete/'+slug(n);
+const ytUrl=(a,b)=>'https://www.youtube.com/@UFC/search?query='+encodeURIComponent(`${a} vs ${b}`);
+const FP='https://ufcfightpass.com/';
+
+const FC={KG:['#e8112d','#ffef00','#e8112d'],FI:['#ffffff','#002f6c','#ffffff'],ES:['#aa151b','#f1bf00','#aa151b'],KR:['#ffffff','#cd2e3a','#0047a0'],AE:['#00732f','#ffffff','#000000'],AM:['#d90012','#0033a0','#f2a800'],AR:['#74acdf','#ffffff','#74acdf'],AT:['#ed2939','#ffffff','#ed2939'],AU:['#00843d','#ffcd00','#00843d'],AZ:['#00b5e2','#ef3340','#509e2f'],BR:['#009c3b','#ffdf00','#002776'],CA:['#ff0000','#ffffff','#ff0000'],CN:['#de2910','#ffde00','#de2910'],CZ:['#ffffff','#d7141a','#11457e'],DE:['#000000','#dd0000','#ffce00'],DO:['#002d62','#ffffff','#ce1126'],EC:['#ffdd00','#034ea2','#ed1c24'],ENG:['#ffffff','#ce1124','#ffffff'],FR:['#002395','#ffffff','#ed2939'],GE:['#ffffff','#ff0000','#ffffff'],HR:['#ff0000','#ffffff','#171796'],IE:['#169b62','#ffffff','#ff883e'],IQ:['#ce1126','#ffffff','#000000'],JP:['#ffffff','#bc002d','#ffffff'],KZ:['#00afca','#fec50c','#00afca'],MA:['#c1272d','#006233','#c1272d'],MD:['#0046ae','#ffd200','#cc092f'],MM:['#fecb00','#34b233','#ea2839'],MX:['#006847','#ffffff','#ce1126'],NG:['#008751','#ffffff','#008751'],NL:['#ae1c28','#ffffff','#21468b'],NZ:['#000000','#ffffff','#000000'],PL:['#ffffff','#dc143c','#dc143c'],PT:['#006600','#ff0000','#ff0000'],RS:['#c6363c','#0c4076','#ffffff'],RU:['#ffffff','#0039a6','#d52b1e'],UA:['#0057b7','#ffd700','#ffd700'],UG:['#000000','#fcdc04','#d90000'],US:['#b22234','#ffffff','#3c3b6e'],UZ:['#0099b5','#ffffff','#1eb53a'],ZA:['#007a4d','#ffb612','#de3831']};
+const flagBg=cc=>{const c=FC[cc];return c?`background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,.42)),linear-gradient(135deg,${c[0]} 0 34%,${c[1]} 34% 66%,${c[2]} 66%)`:''};
+const SB_URL='https://mjwijeksmizufplqunjk.supabase.co',SB_KEY='sb_publishable_ZnmCOH40d6Fxka0hmfuzmA_EiX5Vov8';
+const blobUrl=id=>id&&/^[A-Za-z0-9_.:\/-]+$/.test(id)?SB_URL+'/storage/v1/object/public/fhq-photos/'+id:'';
+const photoUrl=n=>blobUrl(photos[slug(n)]);
+const flagFill=cc=>{const f=flag(cc);return f?`<i class="flagfill" aria-hidden="true">${f}</i>`:''};
+const av=(n,cls='r',st='')=>{const p=photoUrl(n);const bg=flagBg(ccOf(n));const sty=[bg,st].filter(Boolean).join(';');return`<div class="badge ${cls}" ${sty?`style="${sty}"`:''} title="${esc(n)}">${p?`<img src="${esc(p)}" alt="" ${cuts[slug(n)]?'class="cut"':''}>`:`<span>${esc(initials(n))}</span>`}<i class="fl">${flag(ccOf(n))}</i></div>`};
+function parseRec(rec,nc){const [w,l,d]=String(rec||'0-0-0').split('-').map(x=>parseInt(x)||0);return{w,l,d,nc:nc||0}}
+function wlnc(rec,nc){const r=parseRec(rec,nc);return r.d?{txt:`${r.w}-${r.l}-${r.d}-${r.nc}`,lab:'W-L-D-NC'}:{txt:`${r.w}-${r.l}-${r.nc}`,lab:'W-L-NC'}}
+function findRank(n){
+ for(const d of D.divisions){if(d.champ.n===n)return{d,champ:true,rec:d.champ.rec,cc:d.champ.cc};const r=d.ranked.find(x=>x.n===n);if(r)return{d,rank:r.r,rec:r.rec,cc:r.cc}}
+ const p=D.p4p.find(x=>x.n===n);if(p)return{rec:p.rec,cc:p.cc};return null}
+function ranksText(n){const out=[];for(const d of D.divisions){if(d.champ.n===n)out.push(`${d.name} champion`);const r=d.ranked.find(x=>x.n===n);if(r)out.push(`#${r.r} ${d.name}`)}return out.join(' · ')}
+function fightsOf(n){const out=[];for(const e of D.past)for(const b of e.bouts)if(b.w===n||b.l===n)out.push({e,b});return out}
+function nextOf(n){for(const e of D.upcoming)for(const b of e.bouts)if(b.a===n||b.b===n)return{e,b};return null}
+function allNames(){const s=new Set(Object.keys(D.fighters));D.divisions.forEach(d=>{s.add(d.champ.n);d.ranked.forEach(r=>s.add(r.n))});return[...s].sort()}
+function evStart(e){const m=e.times.find(t=>t.seg==='Main card')||e.times[e.times.length-1];return m?m.utc:null}
+function ccOf(n){const f=D.fighters[n];if(f)return f.cc;const r=findRank(n);if(r)return r.cc;const L=typeof legendInfo!=='undefined'&&legendInfo[n];return L?L.cc:''}
+
+/* ---------- Hero: next main event ---------- */
+let cdTimer=null;
+const isNum=e=>/^UFC \d/.test(e.name);
+const typeTag=e=>`<span class="pill ${isNum(e)?'num':'fn'}">${isNum(e)?'Numbered event':'Fight Night'}</span>`+(e.live?' <span class="pill live"><i></i>LIVE</span>':'');
+const resCount=e=>{const n=e.bouts.filter(b=>b.res).length;return n?`${n} of ${e.bouts.length} results in`:''};
+function liveEvents(){const now=Date.now();return D.upcoming.filter(e=>{const s=evStart(e);return !s||new Date(s).getTime()+6*3600e3>now})}
+function nextEvent(){return liveEvents().find(e=>evStart(e)&&e.bouts.length)}
+const mainOf=e=>e.bouts.find(x=>x.tag==='Main event')||e.bouts[0];
+const coOf=e=>e.bouts.find(x=>x.tag==='Co-main event');
+const EXTRA_CC={'Shara Magomedov':'RU'};
+const ccFor=n=>ccOf(n)||((D.tape||{})[n]||{}).cc||EXTRA_CC[n]||'';
+const WLIM={flyweight:125,bantamweight:135,featherweight:145,lightweight:155,welterweight:170,middleweight:185,'light heavyweight':205,heavyweight:265,"women's strawweight":115,"women's flyweight":125,"women's bantamweight":135,"women's featherweight":145};
+function physOf(n){const f=D.fighters[n]||{},t=(D.tape||{})[n]||{},r=findRank(n);return{ht:t.ht||f.ht,reach:t.reach||f.reach,born:t.born||f.born,stance:t.stance||f.stance,rec:t.rec||f.rec||(r&&r.rec)||''}}
+function tapeTable(b,e){const A=physOf(b.a),B=physOf(b.b);const when=evStart(e)?new Date(evStart(e)):new Date();
+ const age=p=>{if(!p.born)return'—';const bd=new Date(p.born+'T00:00:00Z');let a=when.getUTCFullYear()-bd.getUTCFullYear();const m=when.getUTCMonth()-bd.getUTCMonth();if(m<0||(m===0&&when.getUTCDate()<bd.getUTCDate()))a--;return a};
+ const lb=WLIM[String(b.wc||'').toLowerCase()];const wt=lb?`${lb} lb (${Math.round(lb*0.4536)} kg)`:'—';
+ const sp=v=>{const m=String(v||'').match(/^(.*?)\s*\((.*)\)$/);return m?`${esc(m[1])}<small>${esc(m[2])}</small>`:esc(v||'—')};
+ const rows=[['Record',esc(A.rec||'—'),esc(B.rec||'—')],['Age',age(A),age(B)],['Height',sp(A.ht),sp(B.ht)],['Weight',wt,wt],['Reach',sp(A.reach),sp(B.reach)],['Stance',esc(A.stance||'—'),esc(B.stance||'—')]];
+ if(rows.slice(1,5).every(r=>r[1]==='—'&&r[2]==='—'))return'';
+ return`<table class="tot" aria-label="Tale of the tape">${rows.map(([l,x,y])=>`<tr><td>${x}</td><th>${l}</th><td>${y}</td></tr>`).join('')}</table>`}
+function conceptBg(b){if(!b){$('#homebg').innerHTML='';return}
+ const cols=n=>FC[ccFor(n)]||['#2a2a30','#1b1b1f','#2a2a30'];
+ const ca=cols(b.a),cb=cols(b.b),ia=esc(initials(b.a)),ib=esc(initials(b.b));
+ const stripes=(c,w,h)=>c.map((x,k)=>`<rect x="0" y="${(h/3*k).toFixed(1)}" width="${w}" height="${(h/3+1).toFixed(1)}" fill="${x}"/>`).join('');
+ const one=(id,w,h,A,W,Rd,B,iniA,iniB,fs)=>`<svg class="cbg ${id}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" shape-rendering="geometricPrecision" aria-hidden="true">
+  <defs><clipPath id="${id}a"><polygon points="${A}"/></clipPath><clipPath id="${id}b"><polygon points="${B}"/></clipPath>
+  <linearGradient id="${id}sa" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b0b0c" stop-opacity=".92"/><stop offset=".55" stop-color="#0b0b0c" stop-opacity=".84"/><stop offset="1" stop-color="#0b0b0c" stop-opacity=".55"/></linearGradient>
+  <pattern id="${id}p" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)"><line x1="0" y1="0" x2="0" y2="14" stroke="#ffffff" stroke-opacity=".06" stroke-width="2"/></pattern></defs>
+  <rect width="${w}" height="${h}" fill="#0b0b0c"/>
+  <g clip-path="url(#${id}a)">${stripes(ca,w,h)}<rect width="${w}" height="${h}" fill="url(#${id}sa)"/></g>
+  <g clip-path="url(#${id}b)">${stripes(cb,w,h)}<rect width="${w}" height="${h}" fill="#0b0b0c" fill-opacity=".42"/><rect width="${w}" height="${h}" fill="url(#${id}p)"/></g>
+  <polygon points="${W}" fill="#f4f4f6"/><polygon points="${Rd}" fill="#d20a0a"/>
+  <text x="${iniA[0]}" y="${iniA[1]}" font-family="Oswald, Impact, sans-serif" font-weight="700" font-size="${fs}" fill="none" stroke="#ffffff" stroke-opacity=".2" stroke-width="3" vector-effect="non-scaling-stroke" letter-spacing="-8">${ia}</text>
+  <text x="${iniB[0]}" y="${iniB[1]}" text-anchor="end" font-family="Oswald, Impact, sans-serif" font-weight="700" font-size="${fs}" fill="none" stroke="#ffffff" stroke-opacity=".2" stroke-width="3" vector-effect="non-scaling-stroke" letter-spacing="-8">${ib}</text>
+ </svg>`;
+ $('#homebg').innerHTML=one('cw',1600,700,'0,0 930,0 670,700 0,700','930,0 952,0 692,700 670,700','952,0 1004,0 744,700 692,700','1004,0 1600,0 1600,700 744,700',[-30,560],[1640,760],620)
+  +one('cn',800,1200,'0,0 800,0 800,560 0,700','0,700 800,560 800,578 0,718','0,718 800,578 800,626 0,766','0,766 800,626 800,1200 0,1200',[-20,520],[830,1260],440);
+}
+function renderHome(){
+ const e=nextEvent();
+ if(!e){conceptBg(null);$('#homeband').innerHTML='<p>No event scheduled yet.</p>';$('#v-home').innerHTML='';return}
+ const b=mainOf(e),co=coOf(e),start=evStart(e);conceptBg(b);
+ const side=(n,c)=>{const r=findRank(n);return`<button class="corner" data-f="${esc(n)}">${av(n,c)}<div class="nm">${esc(n)}</div><div class="rc">${r?esc(r.rec):''}</div></button>`};
+ const segs=e.times.map(t=>`${esc(t.seg)} <b>${esc(fmtTime(t.utc))}</b>`).join(' · ');
+ $('#homeband').innerHTML=`<div class="hgrid"><div>
+  ${typeTag(e)} ${e.live?'':'<span class="pill tag" style="background:#fff3;color:#fff">Next event</span>'}
+  <h1 class="evtitle">${(()=>{const k=e.name.indexOf(': ');return k>0?`<span class="evl">${esc(e.name.slice(0,k+1))}</span><span class="evl">${esc(e.name.slice(k+2))}</span>`:esc(e.name)})()}</h1>
+  <p class="meta"><b>${esc(fmtDay(start))}</b> (Sydney time)</p><p class="meta">${segs}</p><p class="meta">${esc(e.venue)}</p>
+  <div class="hbtns"><a class="btn light" href="#e-${esc(e.id)}">See the full card →</a><a class="btn ghostw" href="#upcoming">All upcoming events</a></div></div>
+  <div class="tape"><div class="lab">MAIN EVENT</div>
+  <div class="vs">${side(b.a,'r')}<div class="vsmark">VS</div>${side(b.b,'b')}</div>
+  <div style="text-align:center;margin-bottom:10px">${b.title?`<span class="pill title">${/BMF/.test(b.title)?'':belt(12)} ${esc(b.title)}</span> `:''}<span class="pill main">${esc(b.wc)} · ${b.rds} rounds</span></div>
+  ${tapeTable(b,e)}
+  ${b.res&&b.res.w?`<div class="hres"><span>RESULT</span><b>${esc(b.res.w)}</b> wins by ${esc(b.res.m||'')}${b.res.r?`, R${esc(b.res.r)}`:''}</div>`:`<div class="count" id="cd"></div><div class="when">Main card starts ${esc(fmtTime(start))} ${esc(tzName(start))}</div>`}${e.live||resCount(e)?`<div class="when" style="margin-top:6px">${esc(resCount(e))}</div>`:''}</div></div>`;
+ const tick=()=>{const ms=new Date(start)-Date.now();const el=$('#cd');if(!el)return;if(ms<=0){el.innerHTML='<div><b>LIVE</b><small>or finished</small></div>';return}
+  const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4),s=Math.floor(ms%6e4/1e3);
+  el.innerHTML=[[d,'days'],[h,'hours'],[m,'mins'],[s,'secs']].map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('')};
+ clearInterval(cdTimer);tick();cdTimer=setInterval(tick,1000);
+ const after=liveEvents().filter(x=>x!==e).slice(0,3);
+ const favs=(prof.favs||D.favourites).map(n=>({n,nx:nextOf(n)})).filter(x=>x.nx);
+ const news=[...D.news].sort((a,b)=>b.d.localeCompare(a.d)).slice(0,4);
+ $('#v-home').innerHTML=`<div class="hgrid"><div>
+  ${co?`<h2>Co-main event</h2><div class="card" style="margin-top:10px">${boutRow(co)}</div>`:''}
+  <h2 style="margin-top:${co?'26px':'12px'}">Important news</h2>
+  ${news.map(n=>`<article class="newsi"><time datetime="${esc(n.d)}">${n.approxDate?'2026':esc(fmtDate(n.d,{day:'numeric',month:'short'}))}</time><div><span class="pill tag">${esc(n.tag)}</span><h3>${esc(n.h)}</h3><p>${esc(n.s)}</p></div></article>`).join('')}
+  <p><a href="#news"><b>All news →</b></a></p></div>
+  <div><h2>Coming up after that</h2><div class="evlist" style="margin-top:10px">${after.map(evCard).join('')||'<p class="note">Nothing else announced yet.</p>'}</div>
+  ${favs.length?`<h2 style="margin-top:26px">Your fighters</h2>${favs.map(x=>`<div class="res" style="padding-inline:0"><b>${esc(x.n)}</b> vs ${esc(x.nx.b.a===x.n?x.nx.b.b:x.nx.b.a)}<div class="note"><a href="#e-${esc(x.nx.e.id)}">${esc(x.nx.e.name)}</a>${evStart(x.nx.e)?' · '+esc(fmtDay(evStart(x.nx.e))):''}</div></div>`).join('')}`:''}</div></div>`;
+}
+function evCard(e){const s=evStart(e);const m=mainOf(e);const titles=e.bouts.filter(b=>b.title&&!/BMF/.test(b.title));
+ return`<a class="evcard" href="#e-${esc(e.id)}"><div class="evdate">${s?`<small>${esc(new Intl.DateTimeFormat('en-AU',{...SYD,weekday:'short'}).format(new Date(s)))}</small><b>${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric'}).format(new Date(s)))}</b><small>${esc(new Intl.DateTimeFormat('en-AU',{...SYD,month:'short'}).format(new Date(s)))}</small>`:`<small>US date</small><b>${esc(fmtDate(e.dateLocal,{day:'numeric'}))}</b><small>${esc(fmtDate(e.dateLocal,{month:'short'}))}</small>`}</div>
+ <div>${typeTag(e)} ${titles.map(t=>`<span class="pill ${t.interim?'interim':'title'}">${belt(10)} ${esc(t.title)}</span>`).join(' ')}<h3>${esc(e.name)}</h3><div class="note">${m?`${esc(m.a)} vs ${esc(m.b)} · `:''}${e.bouts.length?e.bouts.length+' fights announced':'Fights not announced yet'} · ${s?'Main card '+esc(fmtTime(s)):'Times TBC'}</div><div class="note">${esc(e.venue)}</div></div><span class="go">Full card →</span></a>`}
+
+
+/* ---------- Search ---------- */
+const PEOPLE=[{n:'Dana White',role:'UFC CEO',alias:'boss president ceo dana',
+ facts:[['Role','UFC CEO (he was president from 2001 to 2023)'],['From','Born in Connecticut, grew up near Boston, USA'],['Born','28 July 1969']],
+ bio:'Dana White has run the UFC for more than 20 years. In 2001 he helped his friends Lorenzo and Frank Fertitta buy the struggling company for about US$2 million, and he became its president. The reality show The Ultimate Fighter (2005) turned the sport mainstream, and in 2016 the UFC was sold for about US$4 billion — White stayed in charge. In 2023 the UFC joined with WWE to form the company TKO.',
+ more:'He also runs Dana White\'s Contender Series, a weekly show where up-and-coming fighters win UFC contracts, and he is known for the post-fight press conferences where he talks about matchmaking and bonuses.',
+ fans:'Credited with taking MMA from a banned "human cockfighting" sideshow to one of the biggest sports in the world, and with making the fights people want to see.',
+ critics:'Fighter pay is the big argument — many fighters and journalists say they get too small a share of the UFC\'s money. Some decisions about rankings and title shots are also questioned.'}];
+const LEGENDS=[['Jon Jones','US','Former light heavyweight & heavyweight champion'],['Georges St-Pierre','CA','Former welterweight & middleweight champion'],['Anderson Silva','BR','Former middleweight champion'],['Daniel Cormier','US','Former light heavyweight & heavyweight champion'],['Stipe Miocic','US','Former heavyweight champion'],['Francis Ngannou','CM','Former heavyweight champion'],['Amanda Nunes','BR','Former bantamweight & featherweight champion'],['Ronda Rousey','US','Former women\'s bantamweight champion'],['Jose Aldo','BR','Former featherweight champion'],['Demetrious Johnson','US','Former flyweight champion'],['Henry Cejudo','US','Former flyweight & bantamweight champion'],['Dustin Poirier','US','Former interim lightweight champion'],['Tony Ferguson','US','Former interim lightweight champion'],['Nate Diaz','US','UFC veteran'],['Nick Diaz','US','UFC veteran'],['Jorge Masvidal','US','UFC veteran'],['Donald Cerrone','US','UFC veteran'],['Chuck Liddell','US','Former light heavyweight champion'],['Tito Ortiz','US','Former light heavyweight champion'],['Randy Couture','US','Former heavyweight & light heavyweight champion'],['BJ Penn','US','Former lightweight & welterweight champion'],['Matt Hughes','US','Former welterweight champion'],['Cain Velasquez','US','Former heavyweight champion'],['Junior dos Santos','BR','Former heavyweight champion'],['Brock Lesnar','US','Former heavyweight champion'],['Michael Bisping','ENG','Former middleweight champion'],['Luke Rockhold','US','Former middleweight champion'],['Chris Weidman','US','Former middleweight champion'],['Glover Teixeira','BR','Former light heavyweight champion'],['Frankie Edgar','US','Former lightweight champion'],['Dominick Cruz','US','Former bantamweight champion'],['TJ Dillashaw','US','Former bantamweight champion'],['Royce Gracie','BR','Won UFC 1, 2 and 4'],['Rose Namajunas','US','Former women\'s strawweight champion'],['Joanna Jedrzejczyk','PL','Former women\'s strawweight champion'],['Holly Holm','US','Former women\'s bantamweight champion'],['Miesha Tate','US','Former women\'s bantamweight champion'],['Julianna Pena','US','Former women\'s bantamweight champion'],['Cris Cyborg','BR','Former women\'s featherweight champion'],['Valentina Shevchenko','KG','Women\'s flyweight'],['Zhang Weili','CN','Women\'s fighter'],['Alexa Grasso','MX','Former women\'s flyweight champion'],['Kayla Harrison','US','Women\'s bantamweight'],['Yoel Romero','CU','UFC veteran'],['Mark Hunt','NZ','UFC veteran'],['Tai Tuivasa','AU','Heavyweight']];
+Object.assign(CN,{CM:'Cameroon',CU:'Cuba',KG:'Kyrgyzstan'});
+const NICKS={'Georges St-Pierre':'gsp rush','Jon Jones':'bones','Daniel Cormier':'dc','Junior dos Santos':'jds cigano','Demetrious Johnson':'mighty mouse dj','Anderson Silva':'spider','Conor McGregor':'notorious mystic mac','Khabib Nurmagomedov':'eagle','Alex Pereira':'poatan','Israel Adesanya':'stylebender izzy','Max Holloway':'blessed','Khamzat Chimaev':'borz','Ilia Topuria':'matador','Alexander Volkanovski':'volk','Justin Gaethje':'highlight','Dustin Poirier':'diamond','Amanda Nunes':'lioness','Francis Ngannou':'predator','Jorge Masvidal':'gamebred','Tony Ferguson':'cucuy','Donald Cerrone':'cowboy','Chuck Liddell':'iceman','Valentina Shevchenko':'bullet','Zhang Weili':'magnum','Kamaru Usman':'nightmare','Robert Whittaker':'reaper','Merab Dvalishvili':'machine','Sean Strickland':'tarzan','Charles Oliveira':'do bronx','Tom Aspinall':'tommy','Islam Makhachev':'islam','Dricus Du Plessis':'stillknocks dricus','Paddy Pimblett':'baddy'};
+const legendInfo={};LEGENDS.forEach(([n,cc,t])=>legendInfo[n]={cc,t});
+const nrm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ł/g,'l').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
+const phon=t=>t.replace(/kh/g,'h').replace(/ch/g,'h').replace(/sh/g,'s').replace(/ph/g,'f').replace(/ck/g,'k').replace(/[cq]/g,'k').replace(/x/g,'ks').replace(/y/g,'i').replace(/w/g,'v').replace(/z/g,'s').replace(/ou/g,'u').replace(/ee/g,'i').replace(/(.)\1+/g,'$1');
+function osa(a,b){const m=a.length,n=b.length;if(!m)return n;if(!n)return m;let d=[];for(let i=0;i<=m;i++){d[i]=[i]}for(let j=1;j<=n;j++)d[0][j]=j;
+ for(let i=1;i<=m;i++)for(let j=1;j<=n;j++){const c=a[i-1]===b[j-1]?0:1;d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+c);if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1)}return d[m][n]}
+function tokScore(q,t,pq,pt){
+ if(t.startsWith(q))return q.length===t.length?1.05:1;
+ if(pt.startsWith(pq))return .95;
+ if(pq.length<3||(pq[0]!==pt[0]&&q[0]!==t[0]))return 0;
+ const allow=pq.length<=3?0:pq.length<=5?1:pq.length<=8?2:3;if(!allow)return 0;
+ const d=Math.min(osa(pq,pt.slice(0,pq.length)),osa(pq,pt.slice(0,pq.length+1)),osa(pq,pt.slice(0,Math.max(1,pq.length-1))),osa(pq,pt));
+ return d<=allow&&d<pq.length/2?.9-.14*d:0}
+let SIDX=null;
+function buildIndex(){
+ const map=new Map();const add=(n,o={})=>{if(!n)return;const e=map.get(n)||{n,type:'fighter',boost:0,sub:''};Object.assign(e,o,{boost:Math.max(e.boost,o.boost||0)});map.set(n,e)};
+ const favs=new Set(prof.favs||D.favourites);
+ for(const d of D.divisions){add(d.champ.n,{boost:8});if(d.interim)add(d.interim.n,{boost:6});d.ranked.forEach(r=>add(r.n,{boost:6-r.r/5}))}
+ D.p4p.forEach(r=>add(r.n,{boost:8-r.r/5}));
+ Object.keys(D.fighters).forEach(n=>add(n,{boost:4}));
+ for(const e of D.upcoming)for(const b of e.bouts){add(b.a,{boost:2});add(b.b,{boost:2})}
+ for(const e of D.past)for(const b of e.bouts){add(b.w,{boost:1});add(b.l,{boost:1})}
+ for(const c of D.classics)c.t.split(/\s+vs\.?\s+/i).forEach(n=>add(n.replace(/\s+(\d+|I{2,3})$/,'').trim(),{boost:2}));
+ LEGENDS.forEach(([n])=>add(n,{boost:3}));
+ favs.forEach(n=>add(n,{boost:12}));
+ const items=[...map.values()];
+ PEOPLE.forEach(p=>items.push({n:p.n,type:'person',boost:9,alias:p.alias}));
+ for(const it of items){const f=D.fighters[it.n];it.toks=nrm(it.n+' '+(f&&f.nick||'')+' '+(it.alias||'')+' '+(NICKS[it.n]||'')).split(' ').filter(Boolean);it.ptoks=it.toks.map(phon);it.full=nrm(it.n);it.pfull=phon(it.full.replace(/ /g,''))}
+ const evs=[...D.upcoming.map(e=>({e,up:true})),...D.past.map(e=>({e,up:false}))].map(({e,up})=>{const names=up?e.bouts.flatMap(b=>[b.a,b.b]):e.bouts.flatMap(b=>[b.w,b.l]);
+  const toks=nrm(e.name+' '+(e.city||e.venue||'')+(isNum(e)?'':' fight night')).split(' ');return{type:'event',e,up,names,toks,ptoks:toks.map(phon)}});
+ SIDX={items,evs};
+}
+function matchToks(qt,toks,ptoks,pfull){let tot=0;for(const q of qt){const pq=phon(q);let best=0;
+  for(let i=0;i<toks.length;i++){const s=tokScore(q,toks[i],pq,ptoks[i]);if(s>best)best=s}
+  if(!best&&pfull&&qt.length===1&&pq.length>=6){const d=osa(pq,pfull.slice(0,pq.length));if(d<=Math.floor(pq.length/5))best=.85-.1*d}
+  if(!best)return 0;tot+=best}return tot/qt.length}
+const BADQ=/\b(n[i1!y]+gg+(a|ah|as|az|er|ers|uh|ur)?|n[i1!]g(a|ah|as|er|ers|uh)|f[a@]gg?(ot|ots|s)?|ret[a@]rds?|ch[i1]nks?|sp[i1]cs?|k[i1]kes?|tr[a@]nn(y|ies))\b/;
+const blockedQ=q=>BADQ.test(nrm(q).replace(/\s+/g,' '))||BADQ.test(nrm(q).replace(/\s+/g,''));
+function runSearch(q){
+ if(!SIDX)buildIndex();const qt=nrm(q).split(' ').filter(Boolean);if(!qt.length||blockedQ(q))return{people:[],events:[]};
+ const people=[];for(const it of SIDX.items){const m=matchToks(qt,it.toks,it.ptoks,it.pfull);if(m)people.push({it,raw:m*100,score:m*100+it.boost})}
+ people.sort((a,b)=>b.score-a.score||a.it.n.localeCompare(b.it.n));
+ const top=people.slice(0,8);const strong=top.filter(p=>p.score-p.it.boost>=88).slice(0,3).map(p=>p.it.n);
+ const events=[];for(const ev of SIDX.evs){let sc=matchToks(qt,ev.toks,ev.ptoks)*100;const who=strong.find(n=>ev.names.includes(n));if(who)sc=Math.max(sc,85-strong.indexOf(who)*3);
+  if(sc)events.push({ev,raw:sc,score:sc+(ev.up?6:0)-(ev.up?0:(Date.now()-new Date(ev.e.date+'T12:00:00Z'))/864e5/120),who})}
+ events.sort((a,b)=>b.score-a.score);
+ return{people:top,events:events.slice(0,5)};
+}
+function hl(n,q){const qt=nrm(q).split(' ').filter(Boolean);return n.split(/(\s+)/).map(w=>{const nw=nrm(w);const q1=qt.find(x=>nw.startsWith(x));return q1&&nw?`<mark>${esc(w.slice(0,q1.length))}</mark>${esc(w.slice(q1.length))}`:esc(w)}).join('')}
+function subOf(n){const r=findRank(n),f=D.fighters[n],L=legendInfo[n];const nx=nextOf(n);
+ const bits=[];const rt=ranksText(n);if(rt)bits.push(rt);else if(L)bits.push(L.t);else if(f&&f.div)bits.push(f.div);
+ const rec=f&&f.rec||r&&r.rec;if(rec)bits.push(rec);if(nx)bits.push('Fights '+(evStart(nx.e)?fmtDay(evStart(nx.e)):nx.e.name.split(':')[0]));
+ if(!bits.length){const fs=fightsOf(n);if(fs.length)bits.push('Last fought at '+fs[0].e.name.split(':')[0]);else bits.push('UFC fighter')}return bits.join(' · ')}
+let sSel=0,sItems=[],aiGuess=null;
+function renderSugg(){
+ const q=$('#q').value.trim(),box=$('#sugg');if(!q){box.hidden=true;$('#q').setAttribute('aria-expanded','false');return}
+ const {people,events}=runSearch(q);sItems=[];let h='';
+ const row=(act,inner)=>{const i=sItems.length;sItems.push(act);return`<button class="sg${act.ask?' ask':''}" role="option" data-si="${i}" aria-selected="${i===sSel}" tabindex="-1">${inner}</button>`};
+ if(aiGuess&&aiGuess.q===q&&aiGuess.n)h+=`<h4>Claude thinks you mean</h4>`+row({type:aiGuess.person?'person':'fighter',n:aiGuess.n},`${av(aiGuess.n)}<span><b>${esc(aiGuess.n)}</b><small>${esc(subOf(aiGuess.n))}</small></span><span class="tail">Open →</span>`);
+ const ppl=people.filter(p=>p.it.type==='person'),fts=people.filter(p=>p.it.type!=='person');
+ const secs=[];
+ const top=a=>a.length?Math.max(...a.map(x=>x.raw)):-1;
+ secs.push({r:top(fts)+.2,f:()=>fts.length?`<h4>Fighters</h4>`+fts.slice(0,7).map(({it})=>row({type:'fighter',n:it.n},`${av(it.n)}<span><b>${hl(it.n,q)} ${findRank(it.n)?.champ?belt(12):''}</b><small>${esc(subOf(it.n))}</small></span><span class="tail">${flag(ccOf(it.n))}</span>`)).join(''):''});
+ secs.push({r:top(ppl)+.3,f:()=>ppl.length?`<h4>People</h4>`+ppl.map(({it})=>{const p=PEOPLE.find(x=>x.n===it.n);return row({type:'person',n:it.n},`<span class="ic pp">${esc(initials(it.n))}</span><span><b>${hl(it.n,q)}</b><small>${esc(p.role)}</small></span><span></span>`)}).join(''):''});
+ secs.push({r:top(events),f:()=>events.length?`<h4>Events</h4>`+events.map(({ev,who})=>{const e=ev.e;const num=(e.name.match(/^UFC (\d+)/)||[])[1];const m=ev.up?mainOf(e):e.bouts[0];
+  const when=ev.up?(evStart(e)?fmtDay(evStart(e)):'Date TBC'):fmtDate(e.date);
+  return row({type:'event',id:e.id},`<span class="ic ${num?'':'fn'}">${num?'UFC<br>'+num:'FIGHT<br>NIGHT'}</span><span><b>${hl(e.name,q)}</b><small>${ev.up?'Upcoming':'Result'} · ${esc(when)}${who?` · ${esc(who)} ${ev.up?'fights':'fought'} here`:m&&!ev.up?` · ${esc(m.w)} won`:''}</small></span><span class="tail">${ev.up?'Card →':'Results →'}</span>`)}).join(''):''});
+ secs.sort((a,b)=>b.r-a.r).forEach(x=>h+=x.f());
+ if(!sItems.length)h+=`<div class="snone">No matches for “${esc(q)}”.</div>`;
+ if(sample&&q.length>=3&&!blockedQ(q)&&!(aiGuess&&aiGuess.q===q))h+=row({ask:true},`<span class="ic">?</span><span><b>Not who you meant? Ask Claude</b><small>Works for any UFC fighter, even with rough spelling</small></span><span></span>`);
+ if(aiGuess&&aiGuess.q===q&&aiGuess.busy)h+=`<div class="snone">Claude is working out who you mean…</div>`;
+ if(aiGuess&&aiGuess.q===q&&aiGuess.none)h+=`<div class="snone">Claude couldn't work out who that is. Try a different spelling.</div>`;
+ sSel=Math.min(sSel,Math.max(0,sItems.length-1));box.innerHTML=h;box.hidden=false;$('#q').setAttribute('aria-expanded','true');
+}
+function closeSugg(){$('#sugg').hidden=true;$('#q').setAttribute('aria-expanded','false')}
+async function askWho(q){
+ aiGuess={q,busy:true};renderSugg();
+ let streamed='';
+ try{const r=await sample(`Someone typed "${q}" into the search box of a UFC fan app. Spelling may be rough. Which real UFC fighter (or UFC figure such as Dana White) do they most likely mean? Reply with ONLY their full name as commonly written in English, or the word unknown.`,{modelTier:'quick',onText:({text})=>{streamed=text}});
+  const txt=String(streamed||(r&&typeof r==='object'?r.text:r)||'').trim().split('\n')[0].replace(/[."*]/g,'').trim();
+  if(!txt||/unknown/i.test(txt)||txt.length>40){aiGuess={q,none:true}}else{
+   if(!SIDX)buildIndex();const hit=SIDX.items.find(it=>nrm(it.n)===nrm(txt));aiGuess={q,n:hit?hit.n:txt,person:hit&&hit.type==='person'};}
+ }catch{aiGuess={q,none:true}}
+ sSel=0;if($('#q').value.trim()===q)renderSugg();
+}
+function pickSugg(i){const a=sItems[i];if(!a)return;
+ if(a.ask){askWho($('#q').value.trim());return}
+ closeSugg();$('#q').blur();$('#q').value='';$('#q').closest('.search').classList.remove('has');
+ if(a.type==='event')location.hash='e-'+a.id;else if(a.type==='person')openPerson(a.n);else openFighter(a.n);}
+function openPerson(n){const p=PEOPLE.find(x=>x.n===n);if(!p)return;
+ $('#modal').innerHTML=`<div class="mhead"><div class="badge r" style="background:#2a2a30"><span>${esc(initials(n))}</span></div><div><h2 id="mtitle">${esc(n)}</h2><div style="color:#ffb3b0;font-weight:600">${esc(p.role)}</div></div><button class="x" id="mx" aria-label="Close">×</button></div>
+ <div class="mbody"><div class="facts">${p.facts.map(([k,v])=>`<div><small>${esc(k)}</small><b>${esc(v)}</b></div>`).join('')}</div>
+ <p>${esc(p.bio)}</p><p>${esc(p.more)}</p>
+ <h3 class="disp" style="font-size:22px;margin-top:18px">What people say</h3><div class="op"><div><b>Supporters say</b>${esc(p.fans)}</div><div><b>Critics say</b>${esc(p.critics)}</div></div><p class="note">A fair summary of common opinion — not quotes.</p></div>`;
+ $('#scrim').classList.add('on');$('#mx').focus();$('#mx').onclick=closeModal}
+function bindSearch(){const q=$('#q');
+ q.addEventListener('input',()=>{sSel=0;q.closest('.search').classList.toggle('has',!!q.value);renderSugg()});
+ q.addEventListener('focus',()=>{if(q.value.trim())renderSugg()});
+ q.addEventListener('keydown',e=>{if($('#sugg').hidden&&e.key!=='Escape')return;
+  if(e.key==='ArrowDown'){e.preventDefault();sSel=Math.min(sSel+1,sItems.length-1);renderSugg()}
+  else if(e.key==='ArrowUp'){e.preventDefault();sSel=Math.max(sSel-1,0);renderSugg()}
+  else if(e.key==='Enter'){e.preventDefault();pickSugg(sSel)}
+  else if(e.key==='Escape'){closeSugg();q.blur()}});
+ $('#sugg').addEventListener('mousedown',e=>e.preventDefault());
+ $('#sugg').addEventListener('click',e=>{const b=e.target.closest('[data-si]');if(b)pickSugg(+b.dataset.si)});
+ document.addEventListener('click',e=>{if(!e.target.closest('.search'))closeSugg()});
+ document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();q.focus()}});
+}
+
+/* ---------- Rankings ---------- */
+function renderRankings(){
+ const opts=[{id:'p4p',name:'Pound-for-pound',limit:'Best fighters in any weight class'},...D.divisions];
+ const list=opts.map(o=>`<button class="divbtn" data-div="${o.id}" aria-pressed="${o.id===div}">${esc(o.name)}<small>${esc(o.limit)}</small></button>`).join('');
+ let body;
+ if(div==='p4p'){
+  body=`<h3 class="disp" style="font-size:28px">Men's pound-for-pound</h3><p class="note">Who'd win if everyone were the same size? Official UFC list, ${esc(fmtDate(D.p4pAsOf))}.</p>
+  <ul class="rows">${D.p4p.map(r=>`<li><button class="row" data-f="${esc(r.n)}"><span class="rk">${r.r}</span><span class="fl">${flag(r.cc)}</span><span class="nm">${esc(r.n)} ${/champion/.test(r.div)?belt(14):''}<span class="sub">${esc(r.div)}</span></span><span class="rec"><b>${esc(r.rec)}</b><small>${esc(recWords(r.rec))}</small></span></button></li>`).join('')}</ul>`;
+ }else{
+  const d=D.divisions.find(x=>x.id===div);
+  body=`<button class="champ" data-f="${esc(d.champ.n)}">${av(d.champ.n,'r','width:76px')}<div><div class="t">${belt(16)} ${esc(d.name.toUpperCase())} CHAMPION</div><div class="nm">${esc(d.champ.n)}</div><div style="color:#bdbdc4;font-size:14px">${flag(d.champ.cc)} ${esc(CN[d.champ.cc]||'')} · ${esc(d.champ.rec)} (${esc(recWords(d.champ.rec))})</div></div></button>
+  <p class="note" style="margin:10px 0 0">Official UFC rankings, updated ${esc(fmtDate(d.asOf||D.rankingsAsOf))}.</p><ul class="rows">${d.ranked.map((r,i)=>{const tie=d.ranked.some((x,j)=>j!==i&&x.r===r.r);return`<li><button class="row" data-f="${esc(r.n)}"><span class="rk">${r.r}${tie?'<small style="font-size:11px">=</small>':''}</span><span class="fl" title="${esc(CN[r.cc]||'')}">${flag(r.cc)}</span><span class="nm">${esc(r.n)}<span class="sub">${esc(CN[r.cc]||'')}</span></span><span class="rec"><b>${esc(r.rec)}</b><small>${esc(recWords(r.rec))}</small></span></button></li>`}).join('')}</ul>`;
+ }
+ $('#v-rankings').innerHTML=`<h2>Rankings</h2><p class="lede">Tap any fighter for their profile. A record like <b>29-1</b> means 29 wins and 1 loss (a third number is draws). These are the official UFC rankings (the same as UFC.com). Add fighter photos in bulk from <a href="#profile">your Profile</a>.</p>
+ <div class="grid2"><div class="divlist">${list}</div><div>${body}</div></div>`;
+}
+
+
+/* ---------- Title picture ---------- */
+const tiDiv=(ti,name)=>String(ti||'').toLowerCase().replace(/^interim /,'')===name.toLowerCase()+' title';
+const daysAgo=d=>Math.floor((Date.now()-new Date(d+'T12:00:00Z'))/864e5);
+function lastFightOf(n){const f=D.fighters[n];const pf=fightsOf(n)[0];const h=f&&f.hist&&f.hist[0];
+ if(pf&&(!h||pf.e.date>=h[0]))return{date:pf.e.date,opp:pf.b.w===n?pf.b.l:pf.b.w,res:pf.b.draw?'D':pf.b.w===n?'W':'L',ev:pf.e.name.split(':')[0]};
+ if(h)return{date:h[0],opp:h[1],res:h[2],ev:h[6]||''};return null}
+function renderTitles(){
+ const cards=D.divisions.map(d=>{const c=d.champ.n;
+  let last=null;for(const e of D.past){const b=e.bouts.find(b=>tiDiv(b.ti,d.name)&&!/interim/i.test(b.ti)&&b.w===c);if(b){last={e,b};break}}
+  const lf=lastFightOf(c);
+  const nextT=[];for(const e of liveEvents())for(const b of e.bouts)if(b.title&&tiDiv(b.title,d.name))nextT.push({e,b});
+  const reign=last?`<div class="tp-l"><span>Last title win</span>Beat ${esc(last.b.l)} — ${esc(last.e.name.split(':')[0])}, ${esc(fmtDate(last.e.date))} <i>${daysAgo(last.e.date)} days ago</i></div>`:lf?`<div class="tp-l"><span>Last fight</span>${lf.res==='W'?'Beat':lf.res==='L'?'Lost to':'vs'} ${esc(lf.opp)} — ${esc(lf.ev)}, ${esc(fmtDate(lf.date.length===7?lf.date+'-15':lf.date))} <i>${daysAgo(lf.date.length===7?lf.date+'-15':lf.date)} days ago</i></div>`:'';
+  const nx=nextT.length?nextT.map(({e,b})=>`<a class="tp-next" href="#e-${esc(e.id)}"><span class="pill ${b.interim?'interim':'title'}">${belt(10)} ${esc(b.title)}</span><b>${esc(b.a)} vs ${esc(b.b)}</b><small>${esc(e.name.split(':')[0])} · ${evStart(e)?esc(fmtDay(evStart(e))):'Date TBC'}</small></a>`).join(''):`<div class="tp-none">No title fight booked yet${d.ranked[0]?` — <b>${esc(d.ranked[0].n)}</b> is the #1 contender`:''}.</div>`;
+  return`<article class="tp">
+   <div class="tp-h"><h3>${esc(d.name)}</h3><span>${esc(d.limit)}</span></div>
+   <button class="tp-champ" data-f="${esc(c)}">${av(c,'r')}<div><div class="t">${belt(14)} CHAMPION</div><b>${esc(c)}</b><small>${flag(d.champ.cc)} ${esc(d.champ.rec)}</small></div></button>
+   ${d.interim?`<button class="tp-champ int" data-f="${esc(d.interim.n)}">${av(d.interim.n,'b')}<div><div class="t">INTERIM CHAMPION</div><b>${esc(d.interim.n)}</b><small>${esc(d.interim.rec||'')}</small></div></button>`:''}
+   ${reign}
+   <div class="tp-sec">Next title fight</div>${nx}
+   <div class="tp-sec">Top contenders</div>
+   <ol class="tp-c">${d.ranked.slice(0,3).map(r=>{const n2=nextOf(r.n);return`<li><button data-f="${esc(r.n)}"><span class="rk">#${r.r}</span>${flag(r.cc)} ${esc(r.n)} <span class="note">${esc(r.rec)}</span></button>${n2?`<span class="note tp-b">Booked: vs ${esc(n2.b.a===r.n?n2.b.b:n2.b.a)}, ${esc(evStart(n2.e)?fmtDay(evStart(n2.e)):n2.e.name.split(':')[0])}</span>`:''}</li>`}).join('')}</ol>
+  </article>`});
+ const bh=bmfHolder();let bmfNext=null;for(const e of liveEvents())for(const b of e.bouts)if(/BMF/.test(b.title||''))bmfNext={e,b};
+ if(bh)cards.push(`<article class="tp bmf"><div class="tp-h"><h3>BMF</h3><span>Ceremonial belt</span></div>
+  <button class="tp-champ" data-f="${esc(bh)}">${av(bh,'r')}<div><div class="t">${bmfBelt(14)} BMF HOLDER</div><b>${esc(bh)}</b></div></button>
+  <div class="tp-sec">Next BMF fight</div>${bmfNext?`<a class="tp-next" href="#e-${esc(bmfNext.e.id)}"><b>${esc(bmfNext.b.a)} vs ${esc(bmfNext.b.b)}</b><small>${esc(bmfNext.e.name.split(':')[0])} · ${evStart(bmfNext.e)?esc(fmtDay(evStart(bmfNext.e))):''}</small></a>`:'<div class="tp-none">Not booked.</div>'}
+  <p class="note">The BMF belt isn't an official title — it's a one-off belt for the sport's most exciting fighters.</p></article>`);
+ $('#v-titles').innerHTML=`<h2>Title picture</h2><p class="lede">Every men's belt at a glance: who holds it, when they last won or defended it, the next title fight and who's lining up. Tap any fighter for their profile.</p><div class="tpg">${cards.join('')}</div>`;
+}
+
+/* ---------- Upcoming ---------- */
+function boutRow(b){
+ const prio=!!b.title&&!/BMF/.test(b.title);const res=b.res||null;
+ const tags=[b.title?`<span class="pill ${b.interim?'interim':'title'}">${prio?belt(11)+' ':''}${esc(b.title)}</span>`:'',b.tag?`<span class="pill ${b.tag==='Main event'?'main':'tag'}">${esc(b.tag)}</span>`:''].join(' ');
+ const nm=(n,rt)=>{const r=findRank(n);const isC=b.champ===n||(r&&r.champ);const st=res&&res.w?(res.w===n?'won':'lost'):'';return`<button class="side ${rt?'rt':''} ${st}" data-f="${esc(n)}">${st==='won'?'<i class="wtag">WIN</i> ':''}${flag(ccOf(n))} ${esc(n)} ${isC?belt(12):''}<span class="note" style="display:block;font-weight:400">${r?esc(r.rec)+(r.rank?` · #${r.rank} ${esc(r.d.name)}`:r.champ?' · champion':''):''}</span></button>`};
+ const rl=res?(res.cancelled?'<b class="rline">Cancelled</b>':`<b class="rline">${res.draw?'Draw · ':res.nc?'No contest · ':''}${esc(res.m||'')}${res.r?` · R${esc(res.r)}`:''}${res.t?` ${esc(res.t)}`:''}</b>${res.sc?`<br><span class="note">Judges: ${res.sc.map(esc).join(' · ')}</span>`:''}`):'';
+ return`<div class="bout ${prio?'prio':''} ${res?'done':''}">${nm(b.a)}<div class="mid">${tags}<br>${esc(b.wc)} · ${b.rds} rds${rl?'<br>'+rl:''}</div>${nm(b.b,1)}</div>`}
+function renderUpcoming(){
+ const evs=liveEvents();
+ $('#v-upcoming').innerHTML=`<h2>Upcoming events</h2><p class="lede">Every announced UFC event — numbered events and Fight Nights. Tap one to see the whole card. Times are Sydney time; US Saturday-night events are usually Sunday for us.</p>
+ <div class="chips" style="padding-top:0"><button class="chip" data-uf="all" aria-pressed="${upFilter==='all'}">All</button><button class="chip" data-uf="num" aria-pressed="${upFilter==='num'}">Numbered events</button><button class="chip" data-uf="fn" aria-pressed="${upFilter==='fn'}">Fight Nights</button></div>
+ <div class="evlist">${evs.filter(e=>upFilter==='all'||(upFilter==='num')===isNum(e)).map(evCard).join('')||'<div class="empty">Nothing announced yet.</div>'}</div>`;
+}
+function renderPastEvent(e){
+ $('#v-event').innerHTML=`<p><a href="#past">← Results</a></p>${typeTag(e)} <span class="pill tag">Result</span>
+ <h2 style="font-size:clamp(30px,4.6vw,46px);margin-top:10px">${esc(e.name)}</h2>
+ <p class="lede">${esc(e.city||'')} · ${esc(fmtDate(e.date,{weekday:'short',day:'numeric',month:'short',year:'numeric'}))} (US date)${e.cards?` · <a href="${esc(safeUrl(e.cards))}" target="_blank" rel="noopener">Official scorecards ↗</a>`:''}</p>
+ <div class="card">${e.bouts.map(resRow).join('')}</div>
+ ${e.bouts.length<3&&!e.num?'<p class="note">Only the headline fights are saved for Fight Nights.</p>':''}`}
+const SEGS=[['main','Main card'],['prelims','Prelims'],['early','Early prelims'],['tbc','Rest of the card']];
+function renderEvent(id){
+ const e=D.upcoming.find(x=>x.id===id);
+ if(!e){const pe=D.past.find(x=>x.id===id);if(pe){renderPastEvent(pe);return}$('#v-event').innerHTML='<p><a href="#upcoming">← Upcoming events</a></p><div class="empty">This event has finished or was removed. Check <a href="#past">Results</a>.</div>';return}
+ const tm=Object.fromEntries(e.times.map(t=>[t.seg,t]));
+ const order=b=>b.tag==='Main event'?0:b.tag==='Co-main event'?1:2;
+ const segHtml=SEGS.map(([k,l])=>{const bs=e.bouts.filter(b=>(b.seg||'main')===k).sort((x,y)=>order(x)-order(y));if(!bs.length)return'';const t=tm[l];
+  return`<div class="seg"><h3>${k==='tbc'?'Rest of the card':esc(l)} <small>${k==='tbc'?'Order not confirmed yet — the UFC hasn\'t said which of these are main card or prelims':t?`${esc(fmtDay(t.utc))}, ${esc(fmtTime(t.utc))} ${esc(tzName(t.utc))}${t.approx?' (approx)':''}`:'Time TBC'}</small></h3>
+  ${bs.map(b=>{const row=boutRow(b);return b.tag==='Main event'?row.replace('class="bout','class="bout mainev'):row}).join('')}</div>`}).join('');
+ $('#v-event').innerHTML=`<p><a href="#upcoming">← Upcoming events</a></p>
+ ${typeTag(e)} <h2 style="font-size:clamp(30px,4.6vw,46px);margin-top:10px">${esc(e.name)}</h2>
+ <p class="lede">${esc(e.venue)}${evStart(e)?` · ${esc(fmtDay(evStart(e)))} (Sydney time)`:e.dateLocal?` · ${esc(fmtDate(e.dateLocal,{weekday:'short',day:'numeric',month:'short'}))} (US date)`:''}</p>
+ <div class="times">${e.times.map(t=>`<div class="time">${esc(t.seg)}<b>${esc(fmtTime(t.utc))} ${esc(tzName(t.utc))}</b></div>`).join('')}</div>
+ ${e.live||e.finished||e.bouts.some(b=>b.res)?`<div class="livebar ${e.live?'on':''}">${e.live?'<b>Live now</b> — results update about every hour. ':e.finished?'<b>Event finished.</b> It moves to Results with full scorecards by tomorrow morning. ':''}${esc(resCount(e))}</div>`:''}
+ ${segHtml||'<div class="empty">No fights announced yet.</div>'}
+ ${e.note?`<p class="note" style="margin-top:16px">${esc(e.note)}</p>`:''}
+ <p style="margin-top:20px"><a href="#profile"><b>Make your picks for this card →</b></a></p>`;
+}
+
+/* ---------- News ---------- */
+function renderNews(){
+ const tags=['All',...new Set(D.news.map(n=>n.tag))];
+ const items=D.news.filter(n=>newsTag==='All'||n.tag===newsTag);
+ $('#v-news').innerHTML=`<h2>Latest news</h2><p class="lede">The big stories: signings, title fights, doping cases, legal trouble and health updates. Each one links to where it was reported.</p>
+ <div class="chips" style="padding-top:0">${tags.map(t=>`<button class="chip" data-tag="${esc(t)}" aria-pressed="${t===newsTag}">${esc(t)}</button>`).join('')}</div>
+ ${items.map(n=>`<article class="newsi"><time datetime="${esc(n.d)}">${n.approxDate?'2026':esc(fmtDate(n.d,{day:'numeric',month:'short'}))}</time><div><span class="pill tag">${esc(n.tag)}</span><h3>${esc(n.h)}</h3><p>${esc(n.s)}</p><a class="note" href="${esc(safeUrl(n.u))}" target="_blank" rel="noopener">Source: ${esc(n.src)} ↗</a></div></article>`).join('')||'<div class="empty">Nothing in this category right now.</div>'}`;
+}
+
+/* ---------- Past fights ---------- */
+function verdict(b){
+ if(b.draw)return'Draw — the judges couldn\'t split them.';
+ if(!b.sc)return'';
+ const fav=b.sc.filter(s=>{const[a,c]=s.split('-').map(Number);return a>c}).length;
+ return fav===3?`All 3 judges scored it for ${b.w}.`:`${fav} of 3 judges scored it for ${b.w} — a split or majority decision.`}
+function resRow(b){
+ const who=b.draw?`<span>${esc(b.w)}</span> drew with <span>${esc(b.l)}</span>`:`<span class="w">${esc(b.w)}</span> beat ${esc(b.l)}`;
+ return`<div class="res">${b.ti?`<span class="pill title">${/BMF/.test(b.ti)?'':belt(11)+' '}${esc(b.ti)}</span> `:''}<span class="note">${esc(b.wc)}</span>
+ <div class="who">${flag(ccOf(b.w))} ${who} ${flag(ccOf(b.l))}</div>
+ <div class="meta">${esc(b.m)}${b.r?` · Round ${b.r}`:''}${b.t?` at ${esc(b.t)}`:''}</div>
+ ${b.sc?`<div class="cards" aria-label="Judges' scorecards">${b.sc.map((s,i)=>`<span title="Judge ${i+1}">${esc(s)}</span>`).join('')}</div><div class="note">${esc(verdict(b))}</div>`:''}
+ <div class="links"><a href="${ytUrl(b.w,b.l)}" target="_blank" rel="noopener">Watch on UFC's YouTube ↗</a><a href="${FP}" target="_blank" rel="noopener">UFC Fight Pass ↗</a></div></div>`}
+function renderPast(){
+ const cut=new Date(Date.now()-365*864e5).toISOString().slice(0,10);
+ const evs=D.past.filter(e=>e.date>=cut).sort((a,b)=>b.date.localeCompare(a.date));
+ const months=[...new Set(evs.map(e=>e.date.slice(0,7)))];
+ const q=($('#pq')?.value||'').trim().toLowerCase(), mon=$('#pm')?.value||'', tOnly=$('#pt')?.checked||false;
+ const shown=evs.filter(e=>(!mon||e.date.startsWith(mon))).map(e=>({e,bouts:e.bouts.filter(b=>(!q||(b.w+' '+b.l).toLowerCase().includes(q))&&(!tOnly||b.ti))})).filter(x=>x.bouts.length);
+ const html=shown.map(({e,bouts},i)=>{const top=e.bouts[0];return`<details class="evd" ${i<1||q?'open':''}><summary><span class="n">${esc(e.name)}</span><span class="d">${esc(fmtDate(e.date))}</span><span class="m">${esc(e.city)} · ${top.draw?'Draw':esc(top.w)+' def. '+esc(top.l)} (${esc(top.m)})</span></summary>
+ ${bouts.map(resRow).join('')}
+ ${e.cards?`<div class="res"><a href="${esc(safeUrl(e.cards))}" target="_blank" rel="noopener">Official round-by-round scorecards on UFC.com ↗</a></div>`:''}
+ ${e.note?`<div class="res note">${esc(e.note)}</div>`:''}
+ ${!e.num?`<div class="res note">Fight Night: main event shown. Full results are on UFC.com.</div>`:''}</details>`}).join('');
+ const keepFocus=document.activeElement?.id;
+ $('#v-past').innerHTML=`<h2>Past fights</h2><p class="lede">Every UFC event from the last 12 months (from ${esc(fmtDate(cut))}). Older events drop off automatically.</p>
+ <div class="explain"><b>How to read judges' scorecards:</b> each judge scores every round, usually 10-9 to the round winner (10-8 if it was one-sided). The totals are added up. In a 5-round fight, <b>49-46</b> means that judge gave the winner 4 rounds and the loser 1. If all three judges agree it's a unanimous decision; if they disagree it's a split.</div>
+ <div class="ctrl"><input type="search" id="pq" placeholder="Search a fighter, e.g. Volkanovski" value="${esc(q)}" aria-label="Search fighter"><select id="pm" aria-label="Month"><option value="">All months</option>${months.map(m=>`<option value="${m}" ${m===mon?'selected':''}>${esc(fmtDate(m+'-15',{month:'long',year:'numeric'}))}</option>`).join('')}</select><label><input type="checkbox" id="pt" ${tOnly?'checked':''}> Title fights only</label></div>
+ ${html||'<div class="empty">No fights match that search.</div>'}
+ <p class="note">Replays: links search the UFC's official YouTube channel. The UFC posts many full fights there for free, usually a while after the event; if a fight isn't there, it's on UFC Fight Pass (paid). Unofficial uploads aren't linked.</p>`;
+ if(keepFocus){const el=document.getElementById(keepFocus);if(el){el.focus();if(el.type==='search'){const v=el.value;el.setSelectionRange(v.length,v.length)}}}
+}
+
+/* ---------- Classics ---------- */
+function renderClassics(){
+ const q=($('#cq')?.value||'').trim().toLowerCase();
+ const words=q.split(/\s+/).filter(Boolean);
+ const hits=D.classics.filter(c=>!words.length||words.every(w=>(c.t+' '+c.e+' '+c.tags).toLowerCase().includes(w)));
+ const keep=document.activeElement?.id==='cq';
+ $('#v-classics').innerHTML=`<h2>Classic fights</h2><p class="lede">Search famous fights from any year — like <i>Khabib McGregor</i> or <i>UFC 300</i>. </p>
+ <div class="ctrl"><input type="search" id="cq" placeholder="Search fighters or event" value="${esc(q)}" aria-label="Search classic fights"><button class="btn" id="askc" ${sample?'':'hidden'}>Ask Claude about it</button></div>
+ <div id="aiout"></div>
+ ${hits.map(c=>{const [a,b]=c.t.replace(/ \d$/,'').split(' vs. ');return`<article class="card"><div class="evh"><h3>${esc(c.t)}</h3><span class="note">${esc(c.e)} · ${esc(fmtDate(c.d))}</span></div><p style="margin:6px 0"><b>Result:</b> ${esc(c.res)}</p><p style="margin:0 0 6px">${esc(c.s)}</p><div class="links"><a href="${ytUrl(a,b)}" target="_blank" rel="noopener">Find it on UFC's YouTube ↗</a><a href="${FP}" target="_blank" rel="noopener">UFC Fight Pass ↗</a></div></article>`}).join('')||'<div class="empty">Not in the list yet — try "Ask Claude about it".</div>'}`;
+ if(keep){const el=$('#cq');el.focus();el.setSelectionRange(el.value.length,el.value.length)}
+}
+async function askClassic(){
+ const q=$('#cq').value.trim();const out=$('#aiout');if(!q){out.innerHTML='<p class="note">Type a fight first.</p>';return}
+ out.innerHTML='<div class="ai">Thinking…</div>';const box=out.firstChild;
+ try{await sample(`You are helping a 14-year-old UFC fan in Australia. Give a short, factual overview (under 150 words) of this UFC fight: "${q}". Include: event name and date, the result (winner, method, round and time), judges' scorecards if it went to a decision, and 2-3 sentences on why the fight is famous. Plain text, no markdown. If you are not sure the fight happened or don't know details, say so plainly instead of guessing. Do not include any links.`,{modelTier:'quick',onText:({text})=>{box.textContent=text}});
+  out.insertAdjacentHTML('beforeend','<p class="note">Answer written by Claude from what it knows — it can be out of date for very recent fights.</p>')}
+ catch(e){box.textContent=e&&e.code==='rate_limited'?'Too many questions at once — try again in a minute.':'Claude couldn\'t answer right now.'}
+}
+
+/* ---------- Fighter modal ---------- */
+function openFighter(n){
+ const f=D.fighters[n]||{},r=findRank(n),cc=f.cc||(r&&r.cc)||'';const rec=f.rec||(r&&r.rec)||'';
+ const fights=fightsOf(n).slice(0,5),nx=nextOf(n);
+ const age=f.born?Math.floor((Date.now()-new Date(f.born+'T00:00:00Z'))/31557600000):null;
+ const rankTxt=ranksText(n)||f.div||(legendInfo[n]?legendInfo[n].t:'');
+ $('#modal').innerHTML=`<div class="mhead">${av(n)}<div><h2 id="mtitle">${esc(n)} ${r&&r.champ?belt(20):''}${bmfHolder()===n?bmfBelt(20):''}</h2>${f.nick?`<div style="color:#bdbdc4">"${esc(f.nick)}"</div>`:''}<div style="color:#ffb3b0;font-weight:600">${esc(rankTxt)}</div></div><button class="x" id="mx" aria-label="Close">×</button></div>
+ <div class="mbody">
+  <div class="facts">
+   <div><small>Record (${wlnc(rec,f.nc).lab})</small><b>${esc(rec?wlnc(rec,f.nc).txt:'—')}</b><div class="note">${rec?esc(recWords(rec))+(f.nc?` · ${f.nc} no contest`:''):''}</div></div>
+   <div><small>From</small><b>${flag(cc)} ${esc(f.from||CN[cc]||'—')}</b></div>
+   ${age?`<div><small>Age</small><b>${age}</b></div>`:''}
+   ${f.style?`<div style="grid-column:1/-1"><small>Fighting style</small>${esc(f.style)}</div>`:''}
+  </div>
+  ${f.status?`<p><b>Right now:</b> ${esc(f.status)}</p>`:''}
+  ${f.bio?`<p>${esc(f.bio)}</p>`:''}
+  ${nx?`<p><b>Next fight:</b> vs ${esc(nx.b.a===n?nx.b.b:nx.b.a)} — ${esc(nx.e.name)}${evStart(nx.e)?`, ${esc(fmtDay(evStart(nx.e)))} (Sydney)`:''}</p>`:f.next?`<p><b>Next:</b> ${esc(f.next)}</p>`:''}
+  ${f.hist?`<p><b>Last fight:</b> ${(h=>`${h[2]==='W'?'Beat':h[2]==='L'?'Lost to':'No contest vs'} ${esc(h[1])} — ${esc(h[3])}${h[4]?`, R${h[4]}`:''} (${esc(h[6]||'')}, ${esc(fmtHist(h[0]))})`)(f.hist[0])}</p>`:''}
+  ${f.fans?`<h3 class="disp" style="font-size:22px;margin-top:18px">What people say</h3><div class="op"><div><b>Fans love</b>${esc(f.fans)}</div><div><b>Critics say</b>${esc(f.critics)}</div><div><b>The big debate</b>${esc(f.debate)}</div></div><p class="note">A fair summary of common fan and media opinion — not quotes.</p>`:''}
+  ${fights.length&&!f.hist?`<h3 class="disp" style="font-size:22px;margin-top:18px">Recent UFC fights</h3>${fights.map(({e,b})=>`<div class="res" style="padding-inline:0"><b style="color:${b.draw?'inherit':b.w===n?'var(--good)':'var(--bad)'}">${b.draw?'DRAW':b.w===n?'WIN':'LOSS'}</b> vs ${esc(b.w===n?b.l:b.w)} · ${esc(b.m)}${b.r?`, R${b.r}`:''}<div class="note">${esc(e.name)} · ${esc(fmtDate(e.date))}</div></div>`).join('')}`:''}
+  <div id="faiout"></div>
+  <div style="margin-top:16px"><button class="btn" id="fullbtn">Show full fighter profile →</button></div>
+  <div class="links" style="margin-top:14px"><a href="${ufcUrl(n)}" target="_blank" rel="noopener">Official UFC profile ↗</a>${sample&&!f.bio?'<button class="btn ghost" id="faskbtn">Ask Claude for a quick profile</button>':''}</div>
+ </div>`;
+ $('#scrim').classList.add('on');$('#mx').focus();
+ $('#mx').onclick=closeModal;
+ $('#fullbtn').onclick=()=>{closeModal();location.hash='f-'+slug(n)};
+ const ab=$('#faskbtn');if(ab)ab.onclick=async()=>{const out=$('#faiout');out.innerHTML='<div class="ai">Thinking…</div>';const box=out.firstChild;
+  try{await sample(`Write a short profile (under 120 words) of UFC fighter ${n} for a 14-year-old fan: where they're from, fighting style, best wins, and what fans generally think of them. Plain text, no markdown. Their current record is ${rec||'unknown'}${rankTxt?` and they are ranked ${rankTxt}`:''}. Don't invent details; if unsure, say so.`,{modelTier:'quick',onText:({text})=>{box.textContent=text}});
+   out.insertAdjacentHTML('beforeend','<p class="note">Written by Claude — may be out of date.</p>')}catch(e){box.textContent='Claude couldn\'t answer right now.'}};
+}
+function closeModal(){$('#scrim').classList.remove('on')}
+
+/* ---------- Full fighter profile ---------- */
+const fmtHist=d=>d.length===7?fmtDate(d+'-15',{month:'short',year:'numeric'}):fmtDate(d);
+function nameFromSlug(sl){const a=allNames().find(n=>slug(n)===sl);if(a)return a;if(!SIDX)buildIndex();const it=SIDX.items.find(x=>x.type==='fighter'&&slug(x.n)===sl);return it?it.n:null}
+function meter(label,val,unit,max,ex){if(val==null)return'';const pct=Math.max(2,Math.min(100,val/max*100));return`<div class="meter"><div class="lab"><span>${esc(label)}</span><b>${esc(val)}${esc(unit)}</b></div><div class="bar"><i style="width:${pct}%"></i></div><div class="ex">${esc(ex)}</div></div>`}
+function renderFighterPage(n){
+ const f=D.fighters[n]||{},r=findRank(n),cc=ccOf(n),rec=f.rec||(r&&r.rec)||'',R2=wlnc(rec,f.nc),pr=parseRec(rec,f.nc);
+ const rankTxt=ranksText(n)||f.div||'';
+ const age=f.born?Math.floor((Date.now()-new Date(f.born+'T00:00:00Z'))/31557600000):null;
+ const p=photoUrl(n);
+ const tabs=[['overview','Overview'],['fights','Fights'],['stats','Stats & records']];
+ let body='';
+ if(fpTab==='overview'){
+  body=`<div class="facts">
+   <div><small>Record</small><b>${esc(rec||'—')} (W-L-D)</b><div class="note">${rec?esc(recWords(rec)):''}${f.nc?` · ${f.nc} no contest`:''}</div></div>
+   ${f.ufcRec?`<div><small>In the UFC</small><b>${esc(f.ufcRec)}</b></div>`:''}
+   <div><small>From</small><b>${flag(cc)} ${esc(f.from||CN[cc]||'—')}</b></div>
+   ${age?`<div><small>Age</small><b>${age}</b></div>`:''}
+   ${f.ht?`<div><small>Height</small><b>${esc(f.ht)}</b></div>`:''}${f.reach?`<div><small>Reach</small><b>${esc(f.reach)}</b></div>`:''}
+   ${f.stance?`<div><small>Stance</small><b>${esc(f.stance)}</b></div>`:''}${f.team?`<div><small>Team</small><b>${esc(f.team)}</b></div>`:''}
+   ${f.streak?`<div><small>Current streak</small><b>${esc(f.streak)}</b></div>`:''}
+  </div>
+  ${f.style?`<p><b>Fighting style:</b> ${esc(f.style)}</p>`:''}${f.status?`<p><b>Right now:</b> ${esc(f.status)}</p>`:''}${f.bio?`<p>${esc(f.bio)}</p>`:''}
+  ${f.fans?`<h3 class="disp" style="font-size:24px;margin-top:20px">What people say</h3><div class="op"><div><b>Fans love</b>${esc(f.fans)}</div><div><b>Critics say</b>${esc(f.critics)}</div><div><b>The big debate</b>${esc(f.debate)}</div></div><p class="note">A fair summary of common fan and media opinion — not quotes.</p>`:''}
+  ${!f.bio?`<div class="empty">A full write-up for ${esc(n)} hasn't been added yet — the daily update adds new fighter profiles every day.${sample?' <br><br><button class="btn ghost" id="fpask">Ask Claude for a quick profile now</button>':''}</div><div id="fpai"></div>`:''}`;
+ }else if(fpTab==='fights'){
+  const nx=nextOf(n);const pastW=fightsOf(n);
+  const hist=f.hist||pastW.map(({e,b})=>[e.date,b.w===n?b.l:b.w,b.draw?'D':b.w===n?'W':'L',b.m,b.r,b.t,e.name]);
+  const cardsFor=(opp,date)=>{for(const e of D.past)if(e.date===date)for(const b of e.bouts)if((b.w===n&&b.l===opp)||(b.l===n&&b.w===opp))return b.sc;return null};
+  body=`<h3 class="disp" style="font-size:24px">Upcoming</h3>
+  ${nx?`<div class="card" style="margin-top:10px">${boutRow(nx.b)}<p class="note" style="margin:8px 0 0">${esc(nx.e.name)} · ${evStart(nx.e)?esc(fmtDay(evStart(nx.e)))+', '+esc(fmtTime(evStart(nx.e)))+' (Sydney, main card)':esc(nx.e.venue)}</p></div>`:`<p class="note">${esc(f.next||'No fight booked right now.')}</p>`}
+  <h3 class="disp" style="font-size:24px;margin-top:22px">Fight history ${f.hist?'':'(last 12 months)'}</h3>
+  <p class="note">Newest first. ${f.hist?'UFC fights'+(n==='Charles Oliveira'?' (most recent 10)':'')+'.':'Older fights get added as this fighter\'s full profile is written.'}</p>
+  ${hist.length?`<ul class="hist">${hist.map(h=>{const sc=cardsFor(h[1],h[0]);return`<li><div class="rchip ${esc(h[2])}">${esc(h[2])}</div><div><b>${h[2]==='W'?'Beat':h[2]==='L'?'Lost to':h[2]==='NC'?'No contest vs':'Drew with'} ${flag(ccOf(h[1]))} ${esc(h[1])}</b><div class="meta note">${esc(h[3])}${h[4]?` · Round ${h[4]}`:''}${h[5]?` at ${esc(h[5])}`:''}</div><div class="note">${esc(h[6]||'')}${h[6]?' · ':''}${esc(fmtHist(h[0]))}</div>${sc?`<div class="cards">${sc.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}</div><div class="links"><a href="${ytUrl(n,h[1])}" target="_blank" rel="noopener">Replay ↗</a></div></li>`}).join('')}</ul>`:'<div class="empty">No fights on record here yet.</div>'}`;
+ }else{
+  const st=f.stats||{},wm=f.wm,lm=f.lm;
+  let methods='';
+  if(wm){const t=wm.ko+wm.sub+wm.dec||1;const pc=x=>Math.round(100*x/t);
+   methods=`<div class="card"><h3 class="disp" style="font-size:24px">How ${esc(n.split(' ')[0])} wins</h3><p class="note">${esc(wm.scope)} wins: ${wm.ko+wm.sub+wm.dec}</p>
+   <div class="methods">${wm.ko?`<div class="mko" style="width:${pc(wm.ko)}%">${pc(wm.ko)>9?'KO/TKO':''}</div>`:''}${wm.sub?`<div class="msub" style="width:${pc(wm.sub)}%">${pc(wm.sub)>9?'SUB':''}</div>`:''}${wm.dec?`<div class="mdec" style="width:${pc(wm.dec)}%">${pc(wm.dec)>9?'DEC':''}</div>`:''}</div>
+   <div class="rates"><div><b>${pc(wm.ko+wm.sub)}%</b>Finish rate</div><div><b>${pc(wm.ko)}%</b>KO/TKO (${wm.ko})</div><div><b>${pc(wm.sub)}%</b>Submission (${wm.sub})</div><div><b>${pc(wm.dec)}%</b>Decision (${wm.dec})</div></div>
+   <p class="note">Finish rate = wins by KO or submission (the fight was stopped before the judges were needed).</p>
+   ${lm?`<p style="margin:6px 0 0"><b>Losses:</b> ${[['KO/TKO',lm.ko],['submission',lm.sub],['decision',lm.dec],['disqualification',lm.dq]].filter(x=>x[1]).map(x=>`${x[1]} by ${x[0]}`).join(', ')||'none'}</p>`:''}</div>`}
+  body=`${f.recs?`<div class="card"><h3 class="disp" style="font-size:24px">Records & milestones</h3><ul class="recs">${f.recs.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
+  ${f.goat?`<div class="card"><h3 class="disp" style="font-size:24px">The GOAT debate</h3><p style="margin:8px 0 0">${esc(f.goat)}</p></div>`:''}
+  ${methods}
+  ${Object.keys(st).length?`<div class="statgrid"><div class="card"><h3 class="disp" style="font-size:24px">Striking</h3>
+   ${meter('Significant strikes landed',st.slpm,' / min',9,`Lands about ${st.slpm} real strikes (not light taps) every minute.`)}
+   ${meter('Striking accuracy',st.acc,'%',100,`${st.acc} of every 100 significant strikes thrown land.`)}
+   ${meter('Strikes absorbed',st.sapm,' / min',9,'How many significant strikes they get hit with per minute — lower is better.')}
+   ${meter('Strike defence',st.df,'%',100,'% of opponents\' significant strikes they avoid.')}
+   ${meter('Knockdowns',st.kd,' / 15 min',3.5,'Knockdowns scored per 15 minutes of fighting.')}</div>
+   <div class="card"><h3 class="disp" style="font-size:24px">Grappling</h3>
+   ${meter('Takedowns',st.td,' / 15 min',7,'Takedowns landed per 15 minutes (one 3-round fight).')}
+   ${meter('Takedown accuracy',st.tdacc,'%',100,'% of takedown attempts that work.')}
+   ${meter('Takedown defence',st.tddef,'%',100,'% of opponents\' takedowns they stop.')}
+   ${meter('Submission attempts',st.sub,' / 15 min',3,'How often they go for a choke or joint lock.')}
+   ${meter('Ground control time',st.ctrl,'%',100,'% of total fight time spent controlling the opponent (on top or holding position).')}
+   ${st.aft?`<p class="note" style="margin-top:10px"><b>Average fight length:</b> ${esc(st.aft)}</p>`:''}</div></div>
+   <p class="note">Stats are from UFC fights only (UFC Stats via AgentMMA).</p>`:`<div class="empty">Detailed stats for ${esc(n)} haven't been added yet — the daily update fills them in over time.</div>`}`;
+ }
+ $('#pg-fighter').innerHTML=`<div class="fp-top"><div class="wrap">
+  <button class="back" id="fpback">← Back</button>
+  <div class="fp-grid">
+   <div><div class="fp-photo" id="fpph" style="${flagBg(cc)}">${p?`<img src="${esc(p)}" alt="${esc(n)}" ${cuts[slug(n)]?'class="cut"':''}>`:`<div class="fpcard"><span>${esc(initials(n))}</span><small>${esc(r?(r.champ?'CHAMPION':r.rank?'#'+r.rank+' '+r.d.name.toUpperCase():''):(f.div||'').toUpperCase())}</small><small>${flag(cc)} ${esc(rec)}</small></div>`}</div>
+    ${assets&&db&&!p?`<div class="phbtns"><button class="btn" id="phadd">Add photo</button><input type="file" id="phfile" accept="image/*" hidden></div><div class="note" style="color:#a3a3ad;max-width:220px;margin-top:6px">Or drag an image onto the circle, or copy one and press ⌘V here.</div><div id="phmsg" class="note" style="color:#ffb3b0"></div>`:''}</div>
+   <div><div class="fp-sub">${flag(cc)} ${esc(CN[cc]||'')}${f.nick?` · "${esc(f.nick)}"`:''}</div><h1 class="fp-name">${esc(n)} ${r&&r.champ?belt(30):''}${bmfHolder()===n?bmfBelt(30):''}</h1><div style="color:#ffb3b0;font-weight:700;margin-top:6px">${esc(rankTxt)}</div></div>
+   <div class="bigrec"><b>${esc(rec?R2.txt:'—')}</b><small>${R2.lab}</small><div class="note" style="color:#bdbdc4">${pr.w} win${pr.w===1?'':'s'} · ${pr.l} loss${pr.l===1?'':'es'} · ${pr.nc} no contest${pr.nc===1?'':'s'}${pr.d?` · ${pr.d} draw${pr.d===1?'':'s'}`:''}</div></div>
+  </div></div></div>
+  <div class="wrap"><div class="subtabs">${tabs.map(([k,l])=>`<button class="chip" data-fptab="${k}" aria-pressed="${k===fpTab}">${l}</button>`).join('')}</div>${body}
+  <div class="links" style="margin:24px 0 48px"><a href="${ufcUrl(n)}" target="_blank" rel="noopener">Official UFC.com profile ↗</a></div></div>`;
+ $('#fpback').onclick=()=>{history.length>1?history.back():location.hash='rankings'};
+ const ask=$('#fpask');if(ask)ask.onclick=async()=>{const out=$('#fpai');out.innerHTML='<div class="ai">Thinking…</div>';const box=out.firstChild;
+  try{await sample(`Write a short profile (under 150 words) of UFC fighter ${n} for a 14-year-old fan: where they're from, fighting style, best wins, and what fans generally think of them. Plain text, no markdown. Their record is ${rec||'unknown'}${rankTxt?`, ranked ${rankTxt}`:''}. Don't invent details; if unsure, say so.`,{modelTier:'quick',onText:({text})=>{box.textContent=text}});out.insertAdjacentHTML('beforeend','<p class="note">Written by Claude — may be out of date.</p>')}catch{box.textContent='Claude couldn\'t answer right now.'}};
+ if(assets&&db&&!p){
+  const ph=$('#fpph'),fi=$('#phfile');
+  $('#phadd').onclick=()=>fi.click();
+  fi.onchange=()=>{if(fi.files[0])uploadPhoto(n,fi.files[0])};
+   ph.ondragover=e=>{e.preventDefault();ph.classList.add('drop')};ph.ondragleave=()=>ph.classList.remove('drop');
+  ph.ondrop=e=>{e.preventDefault();ph.classList.remove('drop');const fl=[...e.dataTransfer.files].find(x=>x.type.startsWith('image/'));if(fl)uploadPhoto(n,fl)};
+ }
+}
+async function isCutout(file){
+ if(!/png|webp|gif/.test(file.type))return false;
+ try{const bm=await createImageBitmap(file);const c=document.createElement('canvas');c.width=64;c.height=64;const x=c.getContext('2d');x.drawImage(bm,0,0,64,64);
+  const d=x.getImageData(0,0,64,64).data;let clear=0;const pts=[[1,1],[62,1],[1,62],[62,62],[32,1],[1,32],[62,32]];
+  for(const[px,py]of pts)if(d[(py*64+px)*4+3]<20)clear++;return clear>=3}catch{return false}}
+async function savePhoto(n,file){
+ if(!file.type.startsWith('image/'))throw{code:'not an image'};
+ if(file.size>8e6)throw{code:'over 8 MB'};
+ const cut=await isCutout(file);
+ const a=await assets.upload(file);const k=slug(n);const old=photos[k];
+ await db.doc('photos/'+k).set({id:a.id,name:n,cut,at:new Date().toISOString()});photos[k]=a.id;cuts[k]=cut;
+ if(old){try{await assets.delete(old)}catch{}}
+}
+async function uploadPhoto(n,file){
+ if(photos[slug(n)])return;
+ const msg=$('#phmsg')||{};msg.textContent='Uploading…';
+ try{await savePhoto(n,file);renderAll()}catch(e){msg.textContent='Couldn\'t save the photo ('+(e&&e.code||'error')+').'}
+}
+/* ---- bulk photo matching ---- */
+function matchFile(fname){
+ const base=fname.replace(/^.*[\/]/,'').replace(/\.[a-z0-9]+$/i,'').replace(/[_ ]+/g,'-');const s=slug(base);if(!s)return null;
+ const names=allNames();const bySlug=new Map(names.map(n=>[slug(n),n]));
+ if(bySlug.has(s))return bySlug.get(s);
+ const rev=s.split('-').reverse().join('-');if(bySlug.has(rev))return bySlug.get(rev);
+ const parts=s.split('-').filter(p=>p.length>2);
+ const hits=names.filter(n=>{const ns=slug(n).split('-');return parts.length&&parts.every(p=>ns.includes(p))});
+ if(hits.length===1)return hits[0];
+ return null}
+let bulkBusy=false;
+async function bulkUpload(files){
+ if(bulkBusy)return;const out=$('#bulkout');files=[...files].filter(f=>f.type.startsWith('image/'));
+ if(!files.length){out.innerHTML='<p class="note">No image files found there.</p>';return}
+ const plan=files.map(f=>({f,n:matchFile(f.webkitRelativePath||f.name)}));
+ const locked=plan.filter(p=>p.n&&photos[slug(p.n)]);const ok=plan.filter(p=>p.n&&!photos[slug(p.n)]),bad=plan.filter(p=>!p.n);
+ bulkBusy=true;let done=0;const fails=[];
+ for(const p of ok){out.innerHTML=`<p><b>Uploading ${done+1} of ${ok.length}…</b> ${esc(p.n)}</p>`;
+  try{await savePhoto(p.n,p.f)}catch(e){fails.push([p.f.name,e&&e.code||'error'])}done++}
+ bulkBusy=false;renderAll();
+ const o=$('#bulkout');if(o)o.innerHTML=`<p><b>Added ${ok.length-fails.length} photo${ok.length-fails.length===1?'':'s'}.</b></p>
+  ${locked.length?`<p class="note">Skipped ${locked.length} fighter${locked.length===1?'':'s'} who already ${locked.length===1?'has':'have'} a photo — those are locked.</p>`:''}
+  ${bad.length?`<p class="note">Couldn't match these file names to a fighter — rename them like <code>islam-makhachev.jpg</code> and try again:</p><div class="fnames">${bad.map(p=>`<code>${esc(p.f.name)}</code>`).join('')}</div>`:''}
+  ${fails.length?`<p class="note">These didn't upload: ${fails.map(x=>esc(x[0])+' ('+esc(x[1])+')').join(', ')}</p>`:''}`;
+}
+let missDiv='all';
+function photoSection(){
+ const names=missDiv==='all'?allNames():missDiv==='favs'?(prof.favs||D.favourites):(()=>{const d=D.divisions.find(x=>x.id===missDiv);return[d.champ.n,...d.ranked.map(r=>r.n)]})();
+ const have=allNames().filter(n=>photos[slug(n)]).length,miss=names.filter(n=>!photos[slug(n)]);
+ if(!(assets&&db))return`<p class="note">Sign in at the top of your Profile page to add fighter photos.</p>`;
+ return`<p class="note">${have} of ${allNames().length} fighters have a photo. Fighters without one get a card in their country's flag colours.</p>
+ <div class="drop" id="bulkdrop"><p style="margin:0 0 10px"><b>Drop lots of photos (or a whole folder) here</b><br><span class="note">Name each file after the fighter, e.g. <code>islam-makhachev.jpg</code> or <code>Islam Makhachev.png</code>. The dashboard matches them automatically. Fighters who already have a photo are locked, so they're skipped.<br><b>Tip:</b> cut-out photos look best — on your Mac, select the images in Finder, right-click → <b>Quick Actions → Remove Background</b>, then drop the new PNGs here. They'll stand in front of the flag colours.</span></p>
+ <button class="btn" id="bulkpick">Choose photos</button> <button class="btn ghost" id="bulkdir">Choose a folder</button>
+ <input type="file" id="bulkfiles" accept="image/*" multiple hidden><input type="file" id="bulkfolder" webkitdirectory multiple hidden></div>
+ <div id="bulkout"></div>
+ <h4 style="margin:18px 0 6px">Still missing a photo</h4>
+ <div class="ctrl"><select id="missdiv" aria-label="Which fighters"><option value="all">All fighters</option><option value="favs" ${missDiv==='favs'?'selected':''}>My favourites</option>${D.divisions.map(d=>`<option value="${d.id}" ${missDiv===d.id?'selected':''}>${esc(d.name)}</option>`).join('')}</select><button class="btn ghost" id="copynames">Copy file names</button><span class="note" id="copymsg"></span></div>
+ ${miss.length?`<div class="fnames">${miss.map(n=>`<code>${esc(slug(n))}.jpg</code>`).join('')}</div>`:'<p class="note">Everyone here has a photo.</p>'}`}
+function bindPhotoSection(){
+ const dz=$('#bulkdrop');if(!dz)return;
+ $('#bulkpick').onclick=()=>$('#bulkfiles').click();$('#bulkdir').onclick=()=>$('#bulkfolder').click();
+ $('#bulkfiles').onchange=e=>bulkUpload(e.target.files);$('#bulkfolder').onchange=e=>bulkUpload(e.target.files);
+ dz.ondragover=e=>{e.preventDefault();dz.classList.add('on')};dz.ondragleave=()=>dz.classList.remove('on');
+ dz.ondrop=async e=>{e.preventDefault();dz.classList.remove('on');const files=[];const items=[...(e.dataTransfer.items||[])];
+  const walk=en=>new Promise(res=>{if(en.isFile)en.file(f=>{files.push(f);res()},()=>res());else if(en.isDirectory){const rd=en.createReader();const all=[];const read=()=>rd.readEntries(async es=>{if(!es.length){for(const x of all)await walk(x);res()}else{all.push(...es);read()}},()=>res());read()}else res()});
+  const ents=items.map(i=>i.webkitGetAsEntry&&i.webkitGetAsEntry()).filter(Boolean);
+  if(ents.length){for(const en of ents)await walk(en)}else files.push(...e.dataTransfer.files);
+  bulkUpload(files)};
+ $('#missdiv').onchange=e=>{missDiv=e.target.value;renderProfile()};
+ $('#copynames').onclick=async()=>{const txt=[...document.querySelectorAll('#v-profile .fnames code')].map(c=>c.textContent).join('\n');try{await navigator.clipboard.writeText(txt);$('#copymsg').textContent='Copied!'}catch{$('#copymsg').textContent='Couldn\'t copy — select the names instead.'}};
+}
+async function removePhoto(n){const k=slug(n),old=photos[k];if(!old)return;try{await db.doc('photos/'+k).delete();delete photos[k];try{await assets.delete(old)}catch{}renderAll()}catch{$('#phmsg').textContent='Couldn\'t remove it.'}}
+document.addEventListener('paste',e=>{if($('#pg-fighter').hidden||!assets||!db)return;const it=[...(e.clipboardData?.items||[])].find(x=>x.type.startsWith('image/'));if(!it)return;const n=nameFromSlug(location.hash.slice(3));if(n){e.preventDefault();uploadPhoto(n,it.getAsFile())}});
+
+/* ---------- Profile ---------- */
+function gradePicks(){let right=0,wrong=0,open=0;const results={};
+ for(const e of D.upcoming)for(const b of e.bouts)if(b.id&&b.res&&!b.res.cancelled&&!b.res.nc)results[b.id]={w:b.res.w,l:b.res.w===b.a?b.b:b.a,m:b.res.m,draw:!!b.res.draw,live:true};
+ for(const e of D.past)for(const b of e.bouts)if(b.id&&!b.nc)results[b.id]=b;
+ const voids=new Set();for(const e of [...D.upcoming,...D.past])for(const b of e.bouts)if(b.nc||(b.res&&(b.res.nc||b.res.cancelled)))voids.add(b.id);
+ for(const [id,p] of Object.entries(picks)){if(voids.has(id))continue;const r=results[id];if(!r)open++;else if(!r.draw&&r.w===p.pick)right++;else wrong++}
+ return{right,wrong,open,results}}
+let favEdit=false,pfSub='',h2h=[null,null];
+const TIERS=[[0,'Rookie'],[5,'Prospect'],[15,'Contender'],[30,'Title challenger'],[50,'Champion']];
+function tierOf(n){let t=0;TIERS.forEach((x,i)=>{if(n>=x[0])t=i});return{i:t,name:TIERS[t][1],next:TIERS[t+1]}}
+function myAvatar(sz=96){const nm=prof.name||'Kian';return prof.avatar?`<div class="me" style="width:${sz}px;height:${sz}px"><img src="${esc(blobUrl(prof.avatar))}" alt=""></div>`:`<div class="me" style="width:${sz}px;height:${sz}px;font-size:${sz*.45}px">${esc(nm[0].toUpperCase())}</div>`}
+function badges(g){const made=Object.keys(picks).length,favs=(prof.favs||D.favourites).length,ph=allNames().filter(n=>photos[slug(n)]).length,watched=Object.values(prof.watch||{}).filter(x=>x.w).length;
+ let full=false,perfect=false,upset=false;
+ for(const e of [...D.upcoming,...D.past]){const ids=e.bouts.map(b=>b.id).filter(Boolean);if(ids.length>=3&&ids.every(id=>picks[id]))full=true}
+ for(const e of D.past){const mine=e.bouts.filter(b=>picks[b.id]);if(mine.length>=3&&mine.every(b=>!b.draw&&picks[b.id].pick===b.w))perfect=true;
+  for(const b of mine){if(!b.draw&&picks[b.id].pick===b.w){const rw=findRank(b.w),rl=findRank(b.l);const wr=rw?(rw.champ?0:rw.rank):99,lr=rl?(rl.champ?0:rl.rank):99;if(wr>lr+2)upset=true}}}
+ return[['🥊','First pick','Make your first fight pick',made>=1],['📋','Full card','Pick every fight on a card',full],['🎯','Sharp eye','Get 5 picks right',g.right>=5],['🔮','Oracle','Get 20 picks right',g.right>=20],['💯','Perfect night','Get every pick right at an event (3+ picks)',perfect],['⚡','Upset caller','Pick a lower-ranked fighter who wins',upset],['⭐','Fan club','Follow 10 favourite fighters',favs>=10],['📸','Photographer','Add 25 fighter photos',ph>=25],['📼','Historian','Watch 5 classic fights from your watchlist',watched>=5]]}
+function favCard(n){const f=D.fighters[n]||{},r=findRank(n),nx=nextOf(n);const rec=f.rec||r?.rec||'';
+ const rk=r?(r.champ?`${r.d.name} champ`:r.rank?`#${r.rank} ${r.d.name}`:''):f.div||legendInfo[n]?.t||'';const p=photoUrl(n);
+ return`<div class="fc">${favEdit?`<button class="rm" data-rmfav="${esc(n)}" aria-label="Remove ${esc(n)}">×</button>`:''}<button class="fcin" data-f="${esc(n)}"><div class="fcpic" style="${flagBg(ccOf(n))}">${p?`<img src="${esc(p)}" alt="" ${cuts[slug(n)]?'class="cut"':''}>`:`<span>${esc(initials(n))}</span>`}${(r&&r.champ)||bmfHolder()===n?`<i class="fcbelt">${r&&r.champ?belt(16):''}${bmfHolder()===n?bmfBelt(16):''}</i>`:''}<i class="fcfl">${flag(ccOf(n))}</i></div>
+ <div class="fct"><b>${esc(n)}</b><small>${esc(rk)}</small><small class="fcrec">${esc(rec)}</small>${nx?`<span class="fcnx">${esc(evStart(nx.e)?fmtDay(evStart(nx.e)):'Booked')}</span>`:''}</div></button></div>`}
+function pfBand(){const g=gradePicks(),t=tierOf(g.right),acc=g.right+g.wrong?Math.round(100*g.right/(g.right+g.wrong))+'%':'—';
+ const nm=prof.name||'Kian';const dv=D.divisions.find(d=>d.id===prof.fdiv);
+ const prog=t.next?Math.round(100*(g.right-TIERS[t.i][0])/(t.next[0]-TIERS[t.i][0])):100;
+ return`<div class="wrap pbw"><div class="pid">${myAvatar(104)}<div><span class="pill tag" style="background:#fff3;color:#fff">Fan profile</span><h1 class="evtitle" style="margin:8px 0 2px">${esc(nm)}</h1>${prof.nick?`<div class="pnick">"${esc(prof.nick)}"</div>`:''}
+ <p class="meta">${dv?`Favourite division: <b>${esc(dv.name)}</b> · `:''}${(prof.favs||D.favourites).length} favourite fighters</p><div class="hbtns"><button class="btn light" id="editme">Edit profile</button></div></div></div>
+ <div class="tape precord"><div class="lab">PICK'EM RECORD</div><div class="big">${g.right}-${g.wrong}</div><div class="when">${acc} accuracy · ${g.open} waiting on results</div>
+ <div class="tier"><div class="tn"><span>${esc(t.name)}</span><span>${t.next?esc(t.next[1])+' at '+t.next[0]+' right':'Top rank!'}</span></div><div class="bar"><i style="width:${Math.max(3,prog)}%"></i></div></div></div></div>`}
+function renderProfile(){
+ const sub=pfSub;$('#pfband').hidden=!!sub;
+ if(sub==='picks')return renderPicksPage();if(sub==='photos')return renderPhotosPage();if(sub==='h2h')return renderH2H();if(sub==='watch')return renderWatch();
+ $('#pfband').innerHTML=pfBand();$('#editme').onclick=editProfile;
+ const favs=prof.favs||D.favourites,g=gradePicks();
+ const upcomingFav=[];for(const e of liveEvents())for(const b of e.bouts){const f=[b.a,b.b].filter(n=>favs.includes(n));if(f.length)upcomingFav.push({e,b,f})}
+ const nxE=liveEvents().find(e=>e.bouts.length);const nPicked=nxE?nxE.bouts.filter(b=>picks[b.id]).length:0;
+ const bd=badges(g),got=bd.filter(x=>x[3]).length;
+ const ws=Object.entries(prof.watch||{});const ph=allNames().filter(n=>photos[slug(n)]).length;
+ $('#v-profile').innerHTML=`${acctBox()}
+ <div class="phd"><h2>My fighters</h2><button class="btn ghost sm" id="favedit">${favEdit?'Done':'Edit'}</button></div>
+ ${favEdit?`<div class="pfadd"><div class="search light"><input id="favin" type="text" autocomplete="off" placeholder="Add a fighter — start typing a name…" aria-label="Add a favourite fighter"><div id="favsugg" class="sugg" hidden></div></div></div>`:''}
+ <div class="fcs">${favs.map(favCard).join('')}</div>
+ <div class="pgrid">
+  <div class="pcol">
+   <section class="pbox"><h3>Coming up for your fighters</h3>${upcomingFav.length?upcomingFav.slice(0,5).map(({e,b,f})=>{const st=evStart(e);const days=st?Math.max(0,Math.ceil((new Date(st)-Date.now())/864e5)):null;
+    return`<a class="tl" href="#e-${esc(e.id)}"><div class="tld">${st?`<b>${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric'}).format(new Date(st)))}</b><small>${esc(new Intl.DateTimeFormat('en-AU',{...SYD,month:'short'}).format(new Date(st)))}</small>`:'<b>?</b><small>TBC</small>'}</div><div><b>${esc(b.a)} vs ${esc(b.b)}</b><small>${esc(e.name.split(':')[0])}${b.tag?' · '+esc(b.tag):''}${b.title?' · '+esc(b.title):''}</small></div><span class="tlc">${days==null?'':days===0?'Today':days===1?'Tomorrow':'in '+days+' days'}</span></a>`}).join(''):'<p class="note">None of your fighters are booked yet.</p>'}</section>
+   <section class="pbox"><h3>Pick'em</h3>${nxE?`<p class="note" style="margin-top:0">Next up: <b>${esc(nxE.name)}</b></p><div class="pbar"><i style="width:${Math.round(100*nPicked/nxE.bouts.length)}%"></i></div><p class="note">${nPicked} of ${nxE.bouts.length} fights picked</p>`:'<p class="note">No cards to pick yet.</p>'}<a class="btn" href="#picks">${nPicked?'Keep picking':'Make your picks'} →</a> <a class="btn ghost" href="#picks">My results (${g.right}-${g.wrong})</a></section>
+  </div>
+  <div class="pcol">
+   <section class="pbox"><h3>Badges <small>${got} of ${bd.length}</small></h3><div class="bdg">${bd.map(([ic,t,h,ok])=>`<div class="bd ${ok?'on':''}" title="${esc(h)}"><span>${ic}</span><b>${esc(t)}</b><small>${ok?'Unlocked':esc(h)}</small></div>`).join('')}</div></section>
+  </div>
+ </div>
+ <h2 style="margin-top:28px">More for you</h2>
+ <div class="tools">
+  <a class="tool" href="#h2h"><span class="ti">⚔️</span><b>Head-to-head</b><small>Put any two fighters side by side and compare them.</small></a>
+  <a class="tool" href="#watch"><span class="ti">📼</span><b>Watchlist</b><small>${ws.length?`${ws.filter(x=>x[1].w).length} of ${ws.length} classic fights watched`:'Save classic fights to watch and tick them off.'}</small></a>
+  <a class="tool" href="#photos"><span class="ti">📸</span><b>Fighter photos</b><small>${ph} of ${allNames().length} fighters have a photo. Add more in bulk.</small></a>
+ </div>
+ <p class="note" style="margin-top:18px">${esc(storeNote)}</p>`;
+ if(favEdit)bindFavAdd();
+ bindAcct();
+}
+const back='<p><a href="#profile">← Profile</a></p>';
+function renderPicksPage(){const g=gradePicks();const now=Date.now();
+ const pickable=D.upcoming.filter(e=>{const s=evStart(e);return e.bouts.length&&(!s||new Date(s).getTime()>now)});
+ const done=Object.entries(picks).filter(([id])=>g.results[id]).sort((a,b)=>(b[1].at||'').localeCompare(a[1].at||''));
+ const ord=b=>b.tag==='Main event'?0:b.tag==='Co-main event'?1:2;
+ $('#v-profile').innerHTML=`${back}<h2>Fight picks</h2><p class="lede">Tap who you think wins. Picks save straight away and get marked once the results are in. Record so far: <b>${g.right}-${g.wrong}</b>.</p>
+ ${pickable.map((e,i)=>{const n=e.bouts.filter(b=>picks[b.id]).length;return`<details class="pcard" ${i===0?'open':''}><summary><span><b>${esc(e.name)}</b><small>${evStart(e)?esc(fmtDay(evStart(e))):'Date TBC'}</small></span><span class="cnt ${n===e.bouts.length?'all':''}">${n}/${e.bouts.length} picked</span></summary>
+  ${[...e.bouts].sort((x,y)=>ord(x)-ord(y)).map(b=>{const p=picks[b.id]?.pick;const lk=b.res?'disabled':'';return`<div class="pkrow">${b.tag?`<span class="pktag">${esc(b.tag)}</span>`:''}<button class="pk" ${lk} data-pick="${esc(b.id)}" data-n="${esc(b.a)}" data-e="${esc(e.name)}" aria-pressed="${p===b.a}">${esc(b.a)}</button><span class="note">vs</span><button class="pk" ${lk} data-pick="${esc(b.id)}" data-n="${esc(b.b)}" data-e="${esc(e.name)}" aria-pressed="${p===b.b}">${esc(b.b)}</button></div>`}).join('')}</details>`}).join('')||'<div class="empty">No upcoming fights to pick yet.</div>'}
+ ${done.length?`<h3 class="pfh">Your results</h3><div class="card">${done.map(([id,p])=>{const r=g.results[id];const ok=!r.draw&&r.w===p.pick;return`<div class="pres"><span class="dot ${ok?'ok':'no'}">${ok?'✔':'✘'}</span><div><b>${esc(p.pick)}</b> <span class="note">— ${r.draw?'it was a draw':esc(r.w)+' won by '+esc(r.m)}</span><div class="note">${esc(p.event||'')}</div></div></div>`}).join('')}</div>`:''}`}
+function renderPhotosPage(){$('#v-profile').innerHTML=`${back}<h2>Fighter photos</h2>${photoSection()}`;bindPhotoSection()}
+function cmpRows(a,b){const fa=D.fighters[a]||{},fb=D.fighters[b]||{},sa=fa.stats||{},sb=fb.stats||{};
+ const age=f=>f.born?Math.floor((Date.now()-new Date(f.born+'T00:00:00Z'))/31557600000):null;
+ const rec=n=>(D.fighters[n]||{}).rec||findRank(n)?.rec||'—';
+ const rows=[['Record',rec(a),rec(b)],['Ranking',ranksText(a)||fa.div||legendInfo[a]?.t||'Unranked',ranksText(b)||fb.div||legendInfo[b]?.t||'Unranked'],['Age',age(fa),age(fb),0],['Height',fa.ht,fb.ht],['Reach',fa.reach,fb.reach],['Stance',fa.stance,fb.stance],['Streak',fa.streak,fb.streak]];
+ const num=[['Strikes landed / min','slpm',1],['Striking accuracy %','acc',1],['Strikes absorbed / min','sapm',-1],['Strike defence %','df',1],['Takedowns / 15 min','td',1],['Takedown defence %','tddef',1],['Submission attempts / 15 min','sub',1],['Knockdowns / 15 min','kd',1]];
+ let h=rows.filter(r=>r[1]||r[2]).map(r=>`<tr><td>${esc(r[1]??'—')}</td><th>${esc(r[0])}</th><td>${esc(r[2]??'—')}</td></tr>`).join('');
+ const ns=num.filter(([,k])=>sa[k]!=null||sb[k]!=null);
+ if(ns.length)h+=`<tr class="sep"><td></td><th>UFC stats</th><td></td></tr>`+ns.map(([l,k,dir])=>{const x=sa[k],y=sb[k];const w=x!=null&&y!=null&&x!==y?((x>y)===(dir>0)?'a':'b'):'';return`<tr><td class="${w==='a'?'win':''}">${x??'—'}</td><th>${esc(l)}</th><td class="${w==='b'?'win':''}">${y??'—'}</td></tr>`}).join('');
+ const wm=f=>f.wm?`${f.wm.ko} KO · ${f.wm.sub} SUB · ${f.wm.dec} DEC`:null;if(wm(fa)||wm(fb))h+=`<tr><td>${esc(wm(fa)||'—')}</td><th>Wins by method</th><td>${esc(wm(fb)||'—')}</td></tr>`;
+ const form=f=>(f.hist||[]).slice(0,5).map(x=>`<i class="fm ${x[2]}">${esc(x[2])}</i>`).join('');if(fa.hist||fb.hist)h+=`<tr><td>${form(fa)||'—'}</td><th>Last 5 fights</th><td>${form(fb)||'—'}</td></tr>`;
+ return h}
+function renderH2H(){const favs=prof.favs||D.favourites;if(!h2h[0])h2h=[favs[0],favs[1]||favs[0]];const [a,b]=h2h;
+ const side=(n,i)=>`<div class="hside"><div class="hpic" style="${flagBg(ccOf(n))}">${photoUrl(n)?`<img src="${esc(photoUrl(n))}" alt="" ${cuts[slug(n)]?'class="cut"':''}>`:`<span>${esc(initials(n))}</span>`}</div><b>${esc(n)}</b><div class="search light"><input data-h2h="${i}" type="text" autocomplete="off" placeholder="Change fighter…" aria-label="Choose fighter ${i+1}"><div class="sugg" data-h2hs="${i}" hidden></div></div></div>`;
+ $('#v-profile').innerHTML=`${back}<h2>Head-to-head</h2><p class="lede">Pick any two fighters to compare them. Green shows who's better on each stat.</p>
+ <div class="hvs">${side(a,0)}<div class="vsmark" style="color:var(--red)">VS</div>${side(b,1)}</div>
+ <table class="cmp">${cmpRows(a,b)}</table>
+ ${!D.fighters[a]||!D.fighters[b]?'<p class="note">Full stats are only saved for fighters with a complete profile — more get added every day.</p>':''}
+ ${sample?`<div style="margin-top:16px"><button class="btn" id="h2hask">Ask Claude: who wins and why?</button></div><div id="h2hout"></div>`:''}`;
+ document.querySelectorAll('[data-h2h]').forEach(inp=>{const i=+inp.dataset.h2h,box=document.querySelector(`[data-h2hs="${i}"]`);let list=[],sel=0;
+  const draw=()=>{const q=inp.value.trim();if(!q){box.hidden=true;return}list=runSearch(q).people.filter(p=>p.it.type==='fighter').slice(0,6).map(p=>p.it.n);
+   box.innerHTML=list.length?list.map((n,k)=>`<button class="sg" data-hk="${k}" aria-selected="${k===sel}">${av(n)}<span><b>${hl(n,q)}</b><small>${esc(subOf(n))}</small></span><span></span></button>`).join(''):'<div class="snone">No fighter found.</div>';box.hidden=false};
+  const pick=k=>{if(list[k]){h2h[i]=list[k];renderH2H()}};
+  inp.oninput=()=>{sel=0;draw()};inp.onkeydown=e=>{if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(sel+1,list.length-1);draw()}else if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(0,sel-1);draw()}else if(e.key==='Enter'){e.preventDefault();pick(sel)}else if(e.key==='Escape')box.hidden=true};
+  box.onmousedown=e=>e.preventDefault();box.onclick=e=>{const t=e.target.closest('[data-hk]');if(t)pick(+t.dataset.hk)}});
+ const ab=$('#h2hask');if(ab)ab.onclick=async()=>{const out=$('#h2hout');out.innerHTML='<div class="ai">Thinking…</div>';const box=out.firstChild;
+  const info=n=>{const f=D.fighters[n]||{};return`${n}: record ${f.rec||findRank(n)?.rec||'unknown'}${ranksText(n)?', '+ranksText(n):''}${f.style?', style: '+f.style:''}${f.stats?`, UFC stats ${JSON.stringify(f.stats)}`:''}`};
+  try{await sample(`A 14-year-old UFC fan wants a fun but fair breakdown of a hypothetical fight. ${info(a)}. ${info(b)}. In under 150 words: the key matchup (striking vs grappling etc.), each fighter's best path to victory, and your pick with how you think it ends. Plain text, no markdown. Be honest that it's a prediction. If one fighter is retired or they're in very different weight classes, mention it.`,{modelTier:'quick',onText:({text})=>{box.textContent=text}});
+   out.insertAdjacentHTML('beforeend','<p class="note">Just Claude\'s prediction — anything can happen in a fight.</p>')}catch{box.textContent='Claude couldn\'t answer right now.'}};
+}
+function renderWatch(){const W=prof.watch||{};const saved=D.classics.filter(c=>W[c.t]),rest=D.classics.filter(c=>!W[c.t]);
+ const item=(c,on)=>{const [a,b]=c.t.replace(/ \d$/,'').split(' vs. ');return`<div class="wi ${on?'':'add'} ${on&&W[c.t].w?'seen':''}">${on?`<button class="wchk" data-wseen="${esc(c.t)}" aria-pressed="${W[c.t].w}" aria-label="Mark watched">${W[c.t].w?'✔':''}</button>`:''}<div><b>${esc(c.t)}</b><small>${esc(c.e)} · ${esc(fmtDate(c.d,{month:'short',year:'numeric'}))}</small><small>${esc(c.s)}</small>${on?`<a href="${ytUrl(a,b)}" target="_blank" rel="noopener">Find it on UFC's YouTube ↗</a>`:''}</div>${on?`<button class="btn ghost sm" data-wdel="${esc(c.t)}">Remove</button>`:`<button class="btn sm" data-wadd="${esc(c.t)}">+ Add</button>`}</div>`};
+ $('#v-profile').innerHTML=`${back}<h2>Watchlist</h2><p class="lede">Classic fights you want to watch. Tick them off as you go — watch 5 to unlock the Historian badge.</p>
+ <div class="card">${saved.length?saved.map(c=>item(c,1)).join(''):'<p class="note">Nothing saved yet — add some fights below.</p>'}</div>
+ <h3 class="pfh">Add classic fights</h3><div class="card">${rest.map(c=>item(c,0)).join('')||'<p class="note">You\'ve added every classic!</p>'}</div>`}
+function editProfile(){
+ $('#modal').innerHTML=`<div class="mhead">${myAvatar(64)}<div><h2 id="mtitle">Edit profile</h2></div><button class="x" id="mx" aria-label="Close">×</button></div>
+ <div class="mbody"><div class="form">
+  <label>Name<input id="pn" maxlength="30" value="${esc(prof.name||'Kian')}"></label>
+  <label>Fighter nickname <span class="note">(just for fun)</span><input id="pk" maxlength="30" value="${esc(prof.nick)}" placeholder="e.g. The Sydney Strangler"></label>
+  <label>Favourite division<select id="pd"><option value="">None</option>${D.divisions.map(d=>`<option value="${d.id}" ${prof.fdiv===d.id?'selected':''}>${esc(d.name)}</option>`).join('')}</select></label>
+  ${assets&&db?`<div><span class="lab2">Profile picture</span><div class="ctrl"><button class="btn ghost" id="pav">Upload a picture</button>${prof.avatar?'<button class="btn ghost" id="pavx">Remove</button>':''}<input type="file" id="pavf" accept="image/*" hidden><span class="note" id="pavm"></span></div></div>`:''}
+  <div><button class="btn" id="psave">Save</button></div></div></div>`;
+ $('#scrim').classList.add('on');$('#mx').onclick=closeModal;$('#pn').focus();
+ $('#psave').onclick=()=>{prof.name=$('#pn').value.trim().slice(0,30);prof.nick=$('#pk').value.trim().slice(0,30);prof.fdiv=$('#pd').value;saveProf();closeModal();renderProfile()};
+ const pb=$('#pav');if(pb){pb.onclick=()=>$('#pavf').click();$('#pavf').onchange=async e=>{const f=e.target.files[0];if(!f)return;if(!f.type.startsWith('image/')||f.size>8e6){$('#pavm').textContent='Use an image under 8 MB.';return}
+  $('#pavm').textContent='Uploading…';try{const a=await assets.upload(f);const old=prof.avatar;prof.avatar=a.id;saveProf();if(old){try{await assets.delete(old)}catch{}}$('#pavm').textContent='Done!';renderProfile();editProfile()}catch{$('#pavm').textContent='Couldn\'t upload that.'}}}
+ const px=$('#pavx');if(px)px.onclick=async()=>{const old=prof.avatar;prof.avatar='';saveProf();if(old){try{await assets.delete(old)}catch{}}renderProfile();editProfile()};
+}
+function bindFavAdd(){const inp=$('#favin'),box=$('#favsugg');if(!inp)return;let sel=0,list=[];
+ const draw=()=>{const q=inp.value.trim();if(!q){box.hidden=true;return}const favs=prof.favs||D.favourites;
+  list=runSearch(q).people.filter(p=>p.it.type==='fighter'&&!favs.includes(p.it.n)).slice(0,6).map(p=>p.it.n);
+  box.innerHTML=list.length?list.map((n,i)=>`<button class="sg" data-fi="${i}" aria-selected="${i===sel}">${av(n)}<span><b>${hl(n,q)}</b><small>${esc(subOf(n))}</small></span><span class="tail">+ Add</span></button>`).join(''):'<div class="snone">No fighter found — check the spelling.</div>';box.hidden=false};
+ const add=i=>{const n=list[i];if(!n)return;const f=[...(prof.favs||D.favourites)];f.push(n);prof.favs=f;saveProf();SIDX=null;renderProfile();const ni=$('#favin');if(ni)ni.focus()};
+ inp.oninput=()=>{sel=0;draw()};
+ inp.onkeydown=e=>{if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(sel+1,list.length-1);draw()}else if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(0,sel-1);draw()}else if(e.key==='Enter'){e.preventDefault();add(sel)}else if(e.key==='Escape')box.hidden=true};
+ box.onmousedown=e=>e.preventDefault();box.onclick=e=>{const b=e.target.closest('[data-fi]');if(b)add(+b.dataset.fi)};
+}
+
+/* ---------- storage ---------- */
+const LS={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let profBusy=Promise.resolve();
+function cleanProf(v){v=v||{};const w={};if(v.watch&&typeof v.watch==='object')for(const [k,x] of Object.entries(v.watch))if(x&&typeof x==='object')w[String(k)]={w:x.w===true,at:String(x.at||'')};
+ return{favs:Array.isArray(v.favs)?v.favs.map(String):null,teams:Array.isArray(v.teams)?v.teams.map(String):[],name:String(v.name||'').slice(0,30),nick:String(v.nick||'').slice(0,30),fdiv:String(v.fdiv||''),avatar:/^[A-Za-z0-9_.:\/-]+$/.test(v.avatar||'')?v.avatar:'',watch:w}}
+function saveProf(){LS.set('hq-prof',prof);if(db)profBusy=profBusy.then(()=>db.doc('profile/main').set({favs:prof.favs||D.favourites,teams:prof.teams,name:prof.name,nick:prof.nick,fdiv:prof.fdiv,avatar:prof.avatar,watch:prof.watch})).catch(()=>{})}
+async function savePick(id,name,ev){
+ picks[id]={pick:name,event:ev,at:new Date().toISOString()};LS.set('hq-picks',picks);const open=[...document.querySelectorAll('#v-profile details')].map(d=>d.open);if(!$('#pg-profile').hidden)renderProfile();document.querySelectorAll('#v-profile details').forEach((d,i)=>{if(open[i]!=null)d.open=open[i]});
+ if(db){try{await db.doc('picks/'+id).set(picks[id])}catch{}}}
+
+/* ---------- routing ---------- */
+const PAGES=['home','upcoming','event','rankings','results','news','profile','fighter'];
+function show(){
+ const h=location.hash.slice(1)||'home';
+ let page='home';
+ const fn=h.startsWith('f-')?nameFromSlug(h.slice(2)):null;
+ if(fn)page='fighter';else if(h.startsWith('e-'))page='event';
+ else if(h==='past'||h==='classics'||h==='results')page='results';
+ else if(['picks','photos','h2h','watch'].includes(h))page='profile';
+ else if(h==='titles')page='rankings';
+ else if(PAGES.includes(h))page=h;
+ for(const p of PAGES)$('#pg-'+p).hidden=p!==page;
+ const cur=page==='event'?'upcoming':page==='results'?'past':page;
+ document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-current',t.dataset.go===cur?'page':'false'));
+ if(page==='fighter'){if(show.last!==fn){fpTab='overview';window.scrollTo(0,0)}show.last=fn;renderFighterPage(fn)}else{if(show.last!==h)window.scrollTo(0,0);show.last=h}
+ if(page==='event')renderEvent(h.slice(2));
+ if(page==='results'){const rv=h==='classics'?'classics':'past';$('#v-past').hidden=rv!=='past';$('#v-classics').hidden=rv!=='classics';document.querySelectorAll('#resnav .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.go===rv))}
+ if(page==='rankings'){const t=h==='titles';$('#v-rankings').hidden=t;$('#v-titles').hidden=!t;if(t)renderTitles();document.querySelectorAll('#rknav .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.go===(t?'titles':'rankings')))}
+ if(page==='profile'){pfSub=['picks','photos','h2h','watch'].includes(h)?h:'';renderProfile()}
+}
+function renderAll(){SIDX=null;renderHome();renderRankings();renderUpcoming();renderNews();renderPast();renderClassics();show();
+ $('#foot').innerHTML=`Data updated ${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(D.updated)))} (Sydney) and refreshed automatically every day. Fighter photos are ones you add yourself on each full profile. Sources: ${D.sources.map(s=>`<a href="${esc(safeUrl(s.u))}" target="_blank" rel="noopener">${esc(s.n)}</a>`).join(' · ')}, plus the outlets linked on each story.`}
+
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button,a');if(!t)return;
+ if(t.dataset.go){location.hash=t.dataset.go;return}
+ if(t.dataset.uf){upFilter=t.dataset.uf;renderUpcoming();return}
+ if(t.dataset.div){div=t.dataset.div;renderRankings();return}
+ if(t.dataset.tag){newsTag=t.dataset.tag;renderNews();return}
+ if(t.dataset.fptab){fpTab=t.dataset.fptab;show();return}
+ if(t.dataset.f){openFighter(t.dataset.f);return}
+ if(t.dataset.pick){savePick(t.dataset.pick,t.dataset.n,t.dataset.e);return}
+ if(t.dataset.rmfav){prof.favs=(prof.favs||D.favourites).filter(n=>n!==t.dataset.rmfav);saveProf();SIDX=null;renderProfile();return}
+ if(t.dataset.wadd){prof.watch={...prof.watch,[t.dataset.wadd]:{w:false,at:new Date().toISOString()}};saveProf();renderWatch();return}
+ if(t.dataset.wdel){const w={...prof.watch};delete w[t.dataset.wdel];prof.watch=w;saveProf();renderWatch();return}
+ if(t.dataset.wseen){const k=t.dataset.wseen;prof.watch={...prof.watch,[k]:{...prof.watch[k],w:!prof.watch[k].w}};saveProf();renderWatch();return}
+ if(t.id==='favedit'){favEdit=!favEdit;renderProfile();if(favEdit){const i=$('#favin');if(i)i.focus()}return}
+ if(t.id==='askc'){askClassic();return}
+});
+$('#scrim').addEventListener('click',e=>{if(e.target.id==='scrim')closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if(e.key==='Enter'&&e.target.id==='cq'&&sample)askClassic()});
+document.addEventListener('input',e=>{if(e.target.id==='pq')renderPast();if(e.target.id==='cq')renderClassics()});
+document.addEventListener('change',e=>{if(e.target.id==='pm'||e.target.id==='pt')renderPast()});
+window.addEventListener('hashchange',show);
+
+/* ---------- boot ---------- */
+picks=LS.get('hq-picks')||{};const lp=LS.get('hq-prof');if(lp)prof=cleanProf(lp);
+storeNote='Saved on this device. Sign in to sync.';
+bindSearch();
+function eventWindowNow(){if(!D)return false;const now=Date.now();return D.upcoming.some(e=>{if(e.live)return true;const ts=e.times.map(t=>new Date(t.utc).getTime());if(!ts.length)return false;const m=new Date(evStart(e)).getTime();return now>Math.min(...ts)-36e5&&now<m+8*36e5})}
+setInterval(()=>{if(!eventWindowNow()||document.hidden)return;fetch('data.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.updated!==D.updated){D=j;renderAll()}}).catch(()=>{})},180000);
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;renderAll()}).catch(()=>{$('#v-rankings').innerHTML='<div class="empty">Couldn\'t load the UFC data. Refresh the page to try again.</div>'});
+/* ---------- Supabase: sign-in + saving ---------- */
+let sb=null,user=null;
+try{if(window.supabase)sb=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storageKey:'fhq-auth'}})}catch(e){sb=null}
+const T='fhq_docs';
+function mkDb(){return{
+ doc(p){const [c,id]=p.split('/');return{
+  async get(){const {data,error}=await sb.from(T).select('data').eq('coll',c).eq('id',id).maybeSingle();if(error)throw error;return{exists:!!data,data:()=>data&&data.data}},
+  async set(v){const {error}=await sb.from(T).upsert({user_id:user.id,coll:c,id,data:v,updated_at:new Date().toISOString()});if(error)throw error},
+  async delete(){const {error}=await sb.from(T).delete().eq('coll',c).eq('id',id);if(error)throw error}}},
+ collection(c){return{async get(){const {data,error}=await sb.from(T).select('id,data').eq('coll',c).limit(5000);if(error)throw error;return{docs:(data||[]).map(r=>({id:r.id,exists:true,data:()=>r.data}))}}}}}}
+function mkAssets(){return{
+ async upload(file){const ext=(file.type.split('/')[1]||'png').replace('jpeg','jpg');const path=user.id+'/'+(crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2))+'.'+ext;
+  const {error}=await sb.storage.from('fhq-photos').upload(path,file,{contentType:file.type,cacheControl:'31536000',upsert:false});if(error)throw{code:error.message||'upload failed'};return{id:path}},
+ async delete(id){if(id&&id.includes('/'))await sb.storage.from('fhq-photos').remove([id])}}}
+const acct={mode:'in',msg:'',err:false,busy:false,email:''};
+function acctBox(){
+ if(user)return`<div class="acct"><span>Signed in as <b>${esc(user.email||'')}</b></span><button class="btn ghost sm" id="signout">Sign out</button></div>`;
+ if(!sb)return`<div class="acct"><span>Can't reach the server right now, so your picks are saved on this device only.</span></div>`;
+ const up=acct.mode==='up';
+ return`<section class="pbox acctf"><h3>${up?'Create your account':'Sign in to save your picks'}</h3>
+ <p class="note" style="margin-top:0">Same account as Daily Check. Your picks, favourites and fighter photos sync to every device.</p>
+ ${acct.msg?`<p class="note" style="color:${acct.err?'var(--bad)':'var(--good)'}">${esc(acct.msg)}</p>`:''}
+ <form id="af" novalidate><input id="em" type="email" autocomplete="email" inputmode="email" placeholder="Email" value="${esc(acct.email)}" aria-label="Email">
+ <input id="pw" type="password" autocomplete="${up?'new-password':'current-password'}" placeholder="Password" aria-label="Password">
+ <button class="btn" type="submit" ${acct.busy?'disabled':''}>${acct.busy?'One sec…':up?'Create account':'Sign in'}</button></form>
+ <p class="note"><a href="#" id="aswap">${up?'Already have an account? Sign in':'New here? Create an account'}</a> · <a href="#" id="aforgot">Forgot password</a></p></section>`}
+function bindAcct(){
+ const so=$('#signout');if(so)so.onclick=async()=>{try{await sb.auth.signOut()}catch{}};
+ const f=$('#af');if(!f)return;
+ $('#aswap').onclick=e=>{e.preventDefault();acct.mode=acct.mode==='up'?'in':'up';acct.msg='';renderProfile()};
+ $('#aforgot').onclick=async e=>{e.preventDefault();const em=$('#em').value.trim();acct.email=em;if(!em){acct.msg='Type your email first, then tap Forgot password.';acct.err=true;return renderProfile()}
+  const {error}=await sb.auth.resetPasswordForEmail(em,{redirectTo:location.origin+location.pathname});acct.msg=error?'Couldn\'t send it: '+error.message:'If that email has an account, a reset link is on its way.';acct.err=!!error;renderProfile()};
+ f.onsubmit=async e=>{e.preventDefault();const em=$('#em').value.trim(),pw=$('#pw').value;acct.email=em;
+  if(!/^\S+@\S+\.\S+$/.test(em)){acct.msg='Type a valid email.';acct.err=true;return renderProfile()}
+  if(pw.length<6){acct.msg='Password needs at least 6 characters.';acct.err=true;return renderProfile()}
+  acct.busy=true;acct.msg='';renderProfile();
+  try{if(acct.mode==='up'){const {data,error}=await sb.auth.signUp({email:em,password:pw,options:{emailRedirectTo:location.origin+location.pathname}});if(error)throw error;
+    if(!data.session){acct.mode='in';acct.msg='Account made. Tap the confirmation link in your email, then sign in here.';acct.err=false}}
+   else{const {error}=await sb.auth.signInWithPassword({email:em,password:pw});if(error)throw error}}
+  catch(er){const m=er&&er.message||'';acct.msg=/confirm/i.test(m)?'Confirm your email first. Check your inbox (and junk).':/invalid/i.test(m)?'Wrong email or password.':/already/i.test(m)?'That email already has an account. Sign in instead.':'Something went wrong: '+m;acct.err=true}
+  acct.busy=false;if(D&&!$('#pg-profile').hidden)renderProfile()};
+}
+async function loadCloud(){
+ db=mkDb();assets=mkAssets();storeNote='Syncing…';
+ try{const [ps,pk,pf]=await Promise.all([db.collection('photos').get(),db.collection('picks').get(),db.doc('profile/main').get()]);
+  photos={};cuts={};ps.docs.forEach(x=>{const v=x.data();if(v&&typeof v.id==='string'){photos[x.id]=v.id;cuts[x.id]=v.cut===true}});
+  const remote={};pk.docs.forEach(x=>remote[x.id]=x.data());
+  // first sign-in on this device: send up any picks made before signing in
+  for(const [id,v] of Object.entries(picks))if(!remote[id]){remote[id]=v;db.doc('picks/'+id).set(v).catch(()=>{})}
+  picks=remote;LS.set('hq-picks',picks);
+  if(pf.exists)prof=cleanProf(pf.data());else if(prof.favs||prof.name)saveProf();
+  LS.set('hq-prof',prof);storeNote='Saved to your account, so it syncs across devices.'}
+ catch{storeNote='Couldn\'t reach your account. Picks are saved on this device for now.'}
+ if(D){SIDX=null;renderAll()}}
+if(sb){
+ sb.auth.onAuthStateChange((ev,session)=>{const u=session&&session.user||null;const changed=(u&&u.id)!==(user&&user.id);user=u;
+  if(!changed)return;
+  if(user)setTimeout(loadCloud,0);
+  else{db=null;assets=null;photos={};cuts={};storeNote='Saved on this device. Sign in to sync.';if(D)renderAll()}});
+}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
