@@ -39,7 +39,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .ufcmark{display:inline-block;font-family:Oswald,Impact,sans-serif;font-weight:700;font-size:32px;line-height:1;color:var(--red);letter-spacing:.04em;transform:skewX(-12deg)}
 .tabs{overflow-x:auto;flex-wrap:nowrap!important;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
 .tab{flex:none}
-.hqmark{margin-left:-6px;font-family:Oswald,Impact,sans-serif;font-weight:600;font-size:22px;color:#fff;letter-spacing:.06em;white-space:nowrap}
+.hqmark{margin-left:-6px;font-family:Oswald,Impact,sans-serif;font-weight:600;font-size:22px;color:#fff;letter-spacing:.06em;white-space:nowrap;display:inline-flex;align-items:flex-end;gap:6px}
+.hqco,.hqtx{line-height:.72}
+.fightbox{display:inline-flex;flex-direction:column;align-items:stretch}
+.fighttx{font-size:.68em;line-height:.72}
+.fightbar{height:.14em;margin-top:.09em;background:var(--red);border-radius:1px}
 .crest{flex:none}
 @media(max-width:420px){.hqmark{font-size:19px}.crest{width:28px;height:28px}}
 .search{position:relative;flex:1 1 220px;max-width:400px;margin-right:auto}
@@ -392,7 +396,7 @@ body{padding-bottom:env(safe-area-inset-bottom)}
 </head>
 <body>
 <header class="top"><div class="wrap">
- <a class="brand" href="#home" aria-label="UFC: FIGHT HQ — home"><svg class="crest" width="34" height="34" viewBox="0 0 1024 1024" aria-hidden="true"><polygon points="410,150 614,150 758,294 758,498 614,642 410,642 266,498 266,294" fill="#d20a0a" stroke="#fff" stroke-width="40"></polygon><polygon points="432,206 592,206 702,316 702,476 592,586 432,586 322,476 322,316" fill="#0b0b0c"></polygon><polygon points="512,276 545,362 635,362 563,414 590,500 512,446 434,500 461,414 389,362 479,362" fill="#fff"></polygon><path d="M150 700 L874 700 L830 790 L874 880 L150 880 L194 790 Z" fill="#fff"></path></svg><span class="ufcmark">UFC</span><span class="hqmark">: FIGHT HQ</span></a>
+ <a class="brand" href="#home" aria-label="UFC: FIGHT HQ — home"><svg class="crest" width="34" height="34" viewBox="0 0 1024 1024" aria-hidden="true"><polygon points="410,150 614,150 758,294 758,498 614,642 410,642 266,498 266,294" fill="#d20a0a" stroke="#fff" stroke-width="40"></polygon><polygon points="432,206 592,206 702,316 702,476 592,586 432,586 322,476 322,316" fill="#0b0b0c"></polygon><polygon points="512,276 545,362 635,362 563,414 590,500 512,446 434,500 461,414 389,362 479,362" fill="#fff"></polygon><path d="M150 700 L874 700 L830 790 L874 880 L150 880 L194 790 Z" fill="#fff"></path></svg><span class="ufcmark">UFC</span><span class="hqmark"><span class="hqco">:</span><span class="fightbox"><span class="fighttx">FIGHT</span><i class="fightbar"></i></span><span class="hqtx">HQ</span></span></a>
  <nav class="tabs" aria-label="Sections">
   <button class="tab" data-go="home">Home</button>
   <button class="tab" data-go="upcoming">Upcoming</button>
