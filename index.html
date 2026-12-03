@@ -45,6 +45,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .fightbox{display:inline-flex;flex-direction:column;align-items:stretch}
 .fighttx{line-height:.72}
 .fightbar{height:.14em;margin-top:.09em;background:var(--red);border-radius:1px}
+@supports (text-box: trim-both cap alphabetic){
+ .hqco,.hqtx,.fighttx{line-height:1;text-box:trim-both cap alphabetic}
+ .hqtx{font-size:1.34em}
+ .fightbar{height:.2cap;margin-top:.14cap}
+}
 .crest{flex:none}
 @media(max-width:420px){.hqmark{font-size:19px}.crest{width:28px;height:28px}}
 .search{position:relative;flex:1 1 220px;max-width:400px;margin-right:auto}
