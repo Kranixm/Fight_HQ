@@ -1274,6 +1274,30 @@ if(sb){
   if(user)setTimeout(loadCloud,0);
   else{db=null;assets=null;photos={};cuts={};storeNote='Saved on this device. Sign in to sync.';if(D)renderAll()}});
 }
+/* ---------- auto-update: new app code and data load by themselves when the app comes back on screen ---------- */
+const PAGE_URL=location.pathname.replace(/[^/]*$/,'')+'index.html';
+async function pageTag(){
+ try{const r=await fetch(PAGE_URL,{method:'HEAD',cache:'no-store'});if(!r.ok)return null;
+  const t=r.headers.get('etag')||r.headers.get('last-modified');if(t)return t;
+  const g=await fetch(PAGE_URL,{cache:'no-store'});const x=await g.text();let h=0;for(let i=0;i<x.length;i++)h=(h*31+x.charCodeAt(i))|0;return x.length+':'+h}
+ catch{return null}}
+let codeTag=null,lastCheck=0;
+pageTag().then(t=>{codeTag=t});
+async function checkUpdates(){
+ const now=Date.now();if(now-lastCheck<15000)return;lastCheck=now;
+ const t=await pageTag();
+ if(t&&codeTag&&t!==codeTag){
+  let last=0;try{last=+sessionStorage.getItem('fhq-reload')||0}catch{}
+  if(now-last>120000){try{sessionStorage.setItem('fhq-reload',now)}catch{};location.reload();return}
+ }
+ if(t)codeTag=t;
+ try{const j=await fetch('data.json',{cache:'no-store'}).then(r=>r.ok?r.json():null);if(j&&D&&j.updated!==D.updated){D=j;SIDX=null;renderAll()}}catch{}
+ try{const reg=navigator.serviceWorker&&await navigator.serviceWorker.getRegistration();if(reg)reg.update()}catch{}
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdates()});
+window.addEventListener('focus',checkUpdates);
+window.addEventListener('pageshow',e=>{if(e.persisted)checkUpdates()});
+setInterval(()=>{if(!document.hidden)checkUpdates()},600000);
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>
