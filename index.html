@@ -764,8 +764,8 @@ function renderRankHist(){const H=D.rankHistory.find(h=>h.year===rkYear),P=D.ran
    :`<div class="champ"><div><div class="t">${esc(dn.name.toUpperCase())} TITLE</div><div class="nm">Vacant</div><div style="color:#bdbdc4;font-size:14px">No champion at the end of ${H.year}</div></div></div>`;
   body=`${ch}<p class="note" style="margin:10px 0 0">${esc(dn.name)} at the end of ${H.year}: official UFC rankings from ${esc(fmtDate(H.asOf))}.${since}</p>
   <ul class="rows">${d.ranked.map(([r,n])=>row(r,n,toPrev(pd&&pd.ranked),pd&&pd.champ,n===d.ic?'Interim champion':'')).join('')}</ul>`}
- $('#v-rankings').innerHTML=`<h2>Rankings</h2><p class="lede">How the official UFC rankings looked at the end of ${H.year}. Tap <b>Now</b> to go back to the current rankings.</p>${yearBar()}
- <div class="grid2"><div class="divlist">${list}</div><div>${body}</div></div>`}
+ const _sx=saveX('#v-rankings');$('#v-rankings').innerHTML=`<h2>Rankings</h2><p class="lede">How the official UFC rankings looked at the end of ${H.year}. Tap <b>Now</b> to go back to the current rankings.</p>${yearBar()}
+ <div class="grid2"><div class="divlist">${list}</div><div>${body}</div></div>`;restoreX('#v-rankings',_sx);}
 function renderRankings(){
  if(rkYear&&(D.rankHistory||[]).some(h=>h.year===rkYear))return renderRankHist();
  const opts=[{id:'p4p',name:'Pound-for-pound',limit:'Best fighters in any weight class'},...D.divisions];
@@ -779,11 +779,14 @@ function renderRankings(){
   body=`<button class="champ" data-f="${esc(d.champ.n)}">${av(d.champ.n,'r','width:76px')}<div><div class="t">${belt(16)} ${esc(d.name.toUpperCase())} CHAMPION${d.prev&&d.prev.champ&&d.prev.champ!==d.champ.n?'<i class="mv">NEW</i>':''}</div><div class="nm">${esc(d.champ.n)}</div><div style="color:#bdbdc4;font-size:14px">${flag(d.champ.cc)} ${esc(CN[d.champ.cc]||'')} · ${esc(d.champ.rec)} (${esc(recWords(d.champ.rec))})</div></div></button>
   <p class="note" style="margin:10px 0 0">Official UFC rankings, updated ${esc(fmtDate(d.asOf||D.rankingsAsOf))}.${d.prev&&d.prev.asOf?` Arrows show moves since ${esc(fmtDate(d.prev.asOf))}.`:''}</p><ul class="rows">${d.ranked.map((r,i)=>{const tie=d.ranked.some((x,j)=>j!==i&&x.r===r.r);return`<li><button class="row" data-f="${esc(r.n)}"><span class="rk">${r.r}${tie?'<small style="font-size:11px">=</small>':''}${mvTag(d.prev&&d.prev.ranked,r.n,r.r,d.prev&&d.prev.champ)}</span>${rav(r.n,r.cc)}<span class="nm">${esc(r.n)}<span class="sub">${esc(CN[r.cc]||'')}</span></span><span class="rec"><b>${esc(r.rec)}</b><small>${esc(recWords(r.rec))}</small></span></button></li>`}).join('')}</ul>`;
  }
- $('#v-rankings').innerHTML=`<h2>Rankings</h2><p class="lede">Tap any fighter for their profile. A record like <b>29-1</b> means 29 wins and 1 loss (a third number is draws). These are the official UFC rankings (the same as UFC.com). Add fighter photos in bulk from <a href="#profile">your Profile</a>.</p>${yearBar()}
- <div class="grid2"><div class="divlist">${list}</div><div>${body}</div></div>`;
+ const _sx=saveX('#v-rankings');$('#v-rankings').innerHTML=`<h2>Rankings</h2><p class="lede">Tap any fighter for their profile. A record like <b>29-1</b> means 29 wins and 1 loss (a third number is draws). These are the official UFC rankings (the same as UFC.com). Add fighter photos in bulk from <a href="#profile">your Profile</a>.</p>${yearBar()}
+ <div class="grid2"><div class="divlist">${list}</div><div>${body}</div></div>`;restoreX('#v-rankings',_sx);;
 }
 
 
+function saveX(sel){const h=document.querySelector(sel);return h?[...h.querySelectorAll('.divlist,.yrbar,.chips,.fcs')].map(e=>e.scrollLeft):[]}
+function restoreX(sel,xs){const h=document.querySelector(sel);if(!h||!xs.length)return;const els=[...h.querySelectorAll('.divlist,.yrbar,.chips,.fcs')];
+ const go=()=>els.forEach((e,i)=>{if(xs[i])e.scrollLeft=xs[i]});go();requestAnimationFrame(go)}
 /* ---------- Title picture ---------- */
 const tiDiv=(ti,name)=>String(ti||'').toLowerCase().replace(/^interim /,'')===name.toLowerCase()+' title';
 const daysAgo=d=>Math.floor((Date.now()-new Date(d+'T12:00:00Z'))/864e5);
@@ -811,7 +814,7 @@ function renderTitles(){
   <button class="tp-champ" data-f="${esc(bh)}">${av(bh,'r')}<div><div class="t">${bmfBelt(14)} BMF HOLDER</div><b>${esc(bh)}</b></div></button>
   <div class="tp-sec">Next BMF fight</div>${bmfNext?`<a class="tp-next" href="#e-${esc(bmfNext.e.id)}"><b>${esc(bmfNext.b.a)} vs ${esc(bmfNext.b.b)}</b><small>${esc(bmfNext.e.name.split(':')[0])} · ${evStart(bmfNext.e)?esc(fmtDay(evStart(bmfNext.e))):''}</small></a>`:'<div class="tp-none">Not booked.</div>'}
   <p class="note">The BMF belt isn't an official title — it's a one-off belt for the sport's most exciting fighters.</p></article>`);
- $('#v-titles').innerHTML=`<h2>Title picture</h2><p class="lede">Every men's belt at a glance: who holds it, when they last won or defended it, the next title fight and who's lining up. Tap any fighter for their profile.</p><div class="tpg">${cards.join('')}</div>`;
+ const _sx=saveX('#v-titles');$('#v-titles').innerHTML=`<h2>Title picture</h2><p class="lede">Every men's belt at a glance: who holds it, when they last won or defended it, the next title fight and who's lining up. Tap any fighter for their profile.</p><div class="tpg">${cards.join('')}</div>`;restoreX('#v-titles',_sx);;
 }
 
 /* ---------- Upcoming ---------- */
