@@ -433,6 +433,10 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%}
 .rav i{position:absolute;right:-5px;bottom:-3px;font-size:15px;line-height:1;font-style:normal}
 @media(max-width:760px){.rav{width:40px;height:40px}.rav i{font-size:14px}}
 
+.gl{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-decoration:underline dotted;text-underline-offset:3px;text-decoration-thickness:1.5px;cursor:pointer}
+.jr svg{width:100%;max-width:560px;display:block;margin-top:8px;overflow:visible}.jg{stroke:var(--line);stroke-width:1}.jt{font-size:11px;fill:var(--mute)}.jp{fill:none;stroke:var(--red);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}.jd{fill:var(--red)}.jc{fill:#d4a017;stroke:#fff;stroke-width:1.5}.jl{font-size:11px;font-weight:700;fill:currentColor}
+.rcp{margin:0 0 22px}.rcp .rch{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.rcr{display:grid;gap:12px;margin-top:14px}.rcr>div{display:flex;gap:10px;align-items:flex-start}.rcr .ri{font-size:20px;line-height:1.2;width:26px;flex:none;text-align:center}.rcr small{display:block;color:var(--mute);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.gterm{padding:12px 0;border-bottom:1px solid var(--line)}.gterm p{margin:4px 0 0}
 .yrbar .chip{flex-shrink:0}.yrbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 16px}.yrbar span{flex-shrink:0;font-size:13px;font-weight:700;color:var(--mute);margin-right:4px}
 .rcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:8px 0 22px}
 .rcard{display:flex;flex-direction:column;gap:2px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;color:inherit}
@@ -596,7 +600,7 @@ function renderHome(){
   <div class="vs">${side(b.a,'r')}<div class="vsmark">VS</div>${side(b.b,'b')}</div>
   <div style="text-align:center;margin-bottom:10px">${b.title?`<span class="pill title">${/BMF/.test(b.title)?'':belt(12)} ${esc(b.title)}</span> `:''}<span class="pill main">${esc(b.wc)} · ${b.rds} rounds</span></div>
   ${tapeTable(b,e)}
-  ${b.res&&b.res.w?`<div class="hres"><span>RESULT</span><b>${esc(b.res.w)}</b> wins by ${esc(b.res.m||'')}${b.res.r?`, R${esc(b.res.r)}`:''}</div>`:`<div class="count" id="cd"></div><div class="when">Main card starts ${esc(fmtTime(start))} ${esc(tzName(start))}</div>`}${e.live||resCount(e)?`<div class="when" style="margin-top:6px">${esc(resCount(e))}</div>`:''}</div></div>`;
+  ${b.res&&b.res.w?`<div class="hres"><span>RESULT</span><b>${esc(b.res.w)}</b> wins by ${glo(b.res.m||'')}${b.res.r?`, R${esc(b.res.r)}`:''}</div>`:`<div class="count" id="cd"></div><div class="when">Main card starts ${esc(fmtTime(start))} ${esc(tzName(start))}</div>`}${e.live||resCount(e)?`<div class="when" style="margin-top:6px">${esc(resCount(e))}</div>`:''}</div></div>`;
  const tick=()=>{const ms=new Date(start)-Date.now();const el=$('#cd');if(!el)return;if(ms<=0){el.innerHTML='<div><b>LIVE</b><small>or finished</small></div>';return}
   const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4),s=Math.floor(ms%6e4/1e3);
   el.innerHTML=[[d,'days'],[h,'hours'],[m,'mins'],[s,'secs']].map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('')};
@@ -604,7 +608,9 @@ function renderHome(){
  const after=liveEvents().filter(x=>x!==e).slice(0,3);
  const favs=(prof.favs||D.favourites).map(n=>({n,nx:nextOf(n)})).filter(x=>x.nx);
  const news=[...D.news].sort((a,b)=>b.d.localeCompare(a.d)).slice(0,4);
+ const RC=latestDone();
  $('#v-home').innerHTML=`<div class="hgrid"><div>
+  ${RC&&Date.now()-RC.ts<4*864e5&&Date.now()>=RC.ts?recapHtml(RC,true):''}
   ${co?`<h2>Co-main event</h2><div class="card" style="margin-top:10px">${boutRow(co)}</div>`:''}
   <h2 style="margin-top:${co?'26px':'12px'}">Important news</h2>
   ${news.map(n=>`<article class="newsi"><time datetime="${esc(n.d)}">${n.approxDate?'2026':esc(fmtDate(n.d,{day:'numeric',month:'short'}))}</time><div><span class="pill tag">${esc(n.tag)}</span><h3>${esc(n.h)}</h3><p>${esc(n.s)}</p></div></article>`).join('')}
@@ -835,6 +841,8 @@ function renderPastEvent(e){
  $('#v-event').innerHTML=`<p><a href="#past">← Results</a></p>${typeTag(e)} <span class="pill tag">Result</span>
  <h2 style="font-size:clamp(30px,4.6vw,46px);margin-top:10px">${esc(e.name)}</h2>
  <p class="lede">${esc(e.city||'')} · ${esc(fmtDate(e.date,{weekday:'short',day:'numeric',month:'short',year:'numeric'}))} (US date)${e.cards?` · <a href="${esc(safeUrl(e.cards))}" target="_blank" rel="noopener">Official scorecards ↗</a>`:''}</p>
+ ${recapHtml(recapFor(e.id))}
+ <h3 class="disp" style="font-size:26px">All results</h3>
  <div class="card">${e.bouts.map(resRow).join('')}</div>
  ${e.bouts.length<3&&!e.num?'<p class="note">Only the headline fights are saved for Fight Nights.</p>':''}`}
 const SEGS=[['main','Main card'],['prelims','Prelims'],['early','Early prelims'],['tbc','Rest of the card']];
@@ -851,6 +859,7 @@ function renderEvent(id){
  <p class="lede">${esc(e.venue)}${evStart(e)?` · ${esc(fmtDay(evStart(e)))} (Sydney time)`:e.dateLocal?` · ${esc(fmtDate(e.dateLocal,{weekday:'short',day:'numeric',month:'short'}))} (US date)`:''}</p>
  <div class="times">${e.times.map(t=>`<div class="time">${esc(t.seg)}<b>${esc(fmtTime(t.utc))} ${esc(tzName(t.utc))}</b></div>`).join('')}</div>
  ${e.live||e.finished||e.bouts.some(b=>b.res)?`<div class="livebar ${e.live?'on':''}">${e.live?'<b>Live now</b> — results update about every hour. ':e.finished?'<b>Event finished.</b> It moves to Results with full scorecards by tomorrow morning. ':''}${esc(resCount(e))}</div>`:''}
+ ${recapHtml(recapFor(e.id))}
  ${segHtml||'<div class="empty">No fights announced yet.</div>'}
  ${e.note?`<p class="note" style="margin-top:16px">${esc(e.note)}</p>`:''}
  <p style="margin-top:20px"><a href="#profile"><b>Make your picks for this card →</b></a></p>`;
@@ -875,7 +884,7 @@ function resRow(b){
  const who=b.draw?`<span>${esc(b.w)}</span> drew with <span>${esc(b.l)}</span>`:`<span class="w">${esc(b.w)}</span> beat ${esc(b.l)}`;
  return`<div class="res">${b.ti?`<span class="pill title">${/BMF/.test(b.ti)?'':belt(11)+' '}${esc(b.ti)}</span> `:''}<span class="note">${esc(b.wc)}</span>
  <div class="who">${flag(ccOf(b.w))} ${who} ${flag(ccOf(b.l))}</div>
- <div class="meta">${esc(b.m)}${b.r?` · Round ${b.r}`:''}${b.t?` at ${esc(b.t)}`:''}</div>
+ <div class="meta">${glo(b.m)}${b.r?` · Round ${b.r}`:''}${b.t?` at ${esc(b.t)}`:''}</div>
  ${b.sc?`<div class="cards" aria-label="Judges' scorecards">${b.sc.map((s,i)=>`<span title="Judge ${i+1}">${esc(s)}</span>`).join('')}</div><div class="note">${esc(verdict(b))}</div>`:''}
  <div class="links"><a href="${ytUrl(b.w,b.l)}" target="_blank" rel="noopener">Watch on UFC's YouTube ↗</a><a href="${FP}" target="_blank" rel="noopener">UFC Fight Pass ↗</a></div></div>`}
 function renderPast(){
@@ -886,6 +895,7 @@ function renderPast(){
  const shown=evs.filter(e=>(!mon||e.date.startsWith(mon))).map(e=>({e,bouts:e.bouts.filter(b=>(!q||(b.w+' '+b.l).toLowerCase().includes(q))&&(!tOnly||b.ti))})).filter(x=>x.bouts.length);
  const html=shown.map(({e,bouts},i)=>{const top=e.bouts[0];return`<details class="evd" ${i<1||q?'open':''}><summary><span class="n">${esc(e.name)}</span><span class="d">${esc(fmtDate(e.date))}</span><span class="m">${esc(e.city)} · ${top.draw?'Draw':esc(top.w)+' def. '+esc(top.l)} (${esc(top.m)})</span></summary>
  ${bouts.map(resRow).join('')}
+ <div class="res"><a href="#e-${esc(e.id)}"><b>Event recap →</b></a></div>
  ${e.cards?`<div class="res"><a href="${esc(safeUrl(e.cards))}" target="_blank" rel="noopener">Official round-by-round scorecards on UFC.com ↗</a></div>`:''}
  ${e.note?`<div class="res note">${esc(e.note)}</div>`:''}
  ${!e.num?`<div class="res note">Fight Night: main event shown. Full results are on UFC.com.</div>`:''}</details>`}).join('');
@@ -973,6 +983,7 @@ function renderFighterPage(n){
    ${f.streak?`<div><small>Current streak</small><b>${esc(f.streak)}</b></div>`:''}
   </div>
   ${f.style?`<p><b>Fighting style:</b> ${esc(f.style)}</p>`:''}${f.status?`<p><b>Right now:</b> ${esc(f.status)}</p>`:''}${f.bio?`<p>${esc(f.bio)}</p>`:''}
+  ${journeyHtml(n)}
   ${f.fans?`<h3 class="disp" style="font-size:24px;margin-top:20px">What people say</h3><div class="op"><div><b>Fans love</b>${esc(f.fans)}</div><div><b>Critics say</b>${esc(f.critics)}</div><div><b>The big debate</b>${esc(f.debate)}</div></div><p class="note">A fair summary of common fan and media opinion — not quotes.</p>`:''}
   ${!f.bio?`<div class="empty">A full write-up for ${esc(n)} hasn't been added yet — the daily update adds new fighter profiles every day.${sample?' <br><br><button class="btn ghost" id="fpask">Ask Claude for a quick profile now</button>':''}</div><div id="fpai"></div>`:''}`;
  }else if(fpTab==='fights'){
@@ -983,7 +994,7 @@ function renderFighterPage(n){
   ${nx?`<div class="card" style="margin-top:10px">${boutRow(nx.b)}<p class="note" style="margin:8px 0 0">${esc(nx.e.name)} · ${evStart(nx.e)?esc(fmtDay(evStart(nx.e)))+', '+esc(fmtTime(evStart(nx.e)))+' (Sydney, main card)':esc(nx.e.venue)}</p></div>`:`<p class="note">${esc(f.next||'No fight booked right now.')}</p>`}
   <h3 class="disp" style="font-size:24px;margin-top:22px">Fight history ${f.hist?'':'(last 12 months)'}</h3>
   <p class="note">Newest first. ${f.hist?'UFC fights'+(n==='Charles Oliveira'?' (most recent 10)':'')+'.':'Older fights get added as this fighter\'s full profile is written.'}</p>
-  ${hist.length?`<ul class="hist">${hist.map(h=>{const sc=cardsFor(h[1],h[0]);return`<li><div class="rchip ${esc(h[2])}">${esc(h[2])}</div><div><b>${h[2]==='W'?'Beat':h[2]==='L'?'Lost to':h[2]==='NC'?'No contest vs':'Drew with'} ${flag(ccOf(h[1]))} ${esc(h[1])}</b><div class="meta note">${esc(h[3])}${h[4]?` · Round ${h[4]}`:''}${h[5]?` at ${esc(h[5])}`:''}</div><div class="note">${esc(h[6]||'')}${h[6]?' · ':''}${esc(fmtHist(h[0]))}</div>${sc?`<div class="cards">${sc.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}</div><div class="links"><a href="${ytUrl(n,h[1])}" target="_blank" rel="noopener">Replay ↗</a></div></li>`}).join('')}</ul>`:'<div class="empty">No fights on record here yet.</div>'}`;
+  ${hist.length?`<ul class="hist">${hist.map(h=>{const sc=cardsFor(h[1],h[0]);return`<li><div class="rchip ${esc(h[2])}">${esc(h[2])}</div><div><b>${h[2]==='W'?'Beat':h[2]==='L'?'Lost to':h[2]==='NC'?'No contest vs':'Drew with'} ${flag(ccOf(h[1]))} ${esc(h[1])}</b><div class="meta note">${glo(h[3])}${h[4]?` · Round ${h[4]}`:''}${h[5]?` at ${esc(h[5])}`:''}</div><div class="note">${esc(h[6]||'')}${h[6]?' · ':''}${esc(fmtHist(h[0]))}</div>${sc?`<div class="cards">${sc.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}</div><div class="links"><a href="${ytUrl(n,h[1])}" target="_blank" rel="noopener">Replay ↗</a></div></li>`}).join('')}</ul>`:'<div class="empty">No fights on record here yet.</div>'}`;
  }else{
   const st=f.stats||{},wm=f.wm,lm=f.lm;
   let methods='';
@@ -1226,7 +1237,7 @@ function pfBand(){const g=gradePicks(),t=tierOf(g.right),acc=g.right+g.wrong?Mat
  <div class="tier"><div class="tn"><span>${esc(t.name)}</span><span>${t.next?esc(t.next[1])+' at '+t.next[0]+' right':'Top rank!'}</span></div><div class="bar"><i style="width:${Math.max(3,prog)}%"></i></div></div></div></div>`}
 function renderProfile(){
  const sub=pfSub;$('#pfband').hidden=!!sub;
- if(sub==='picks')return renderPicksPage();if(sub==='photos')return renderPhotosPage();if(sub==='h2h')return renderH2H();if(sub==='watch')return renderWatch();if(sub==='fantasy')return renderFantasy();
+ if(sub==='picks')return renderPicksPage();if(sub==='photos')return renderPhotosPage();if(sub==='h2h')return renderH2H();if(sub==='watch')return renderWatch();if(sub==='fantasy')return renderFantasy();if(sub==='glossary')return renderGlossary();
  $('#pfband').innerHTML=pfBand();$('#editme').onclick=editProfile;
  const favs=prof.favs||D.favourites,g=gradePicks();
  const upcomingFav=[];for(const e of liveEvents())for(const b of e.bouts){const f=[b.a,b.b].filter(n=>favs.includes(n));if(f.length)upcomingFav.push({e,b,f})}
@@ -1251,6 +1262,7 @@ function renderProfile(){
  <h2 style="margin-top:28px">More for you</h2>
  <div class="tools">
   <a class="tool" href="#fantasy"><span class="ti">🏆</span><b>Fantasy UFC</b><small>${(()=>{const k=sydMonth(new Date().toISOString()),t=fantasy[k];return t&&t.team&&t.team.length?`${esc(monthName(k))}: ${fTotal(t)} pts with ${t.team.length} of 5 fighters`:"Pick 5 fighters for the month and score points as they fight."})()}</small></a>
+  <a class="tool" href="#glossary"><span class="ti">📖</span><b>MMA glossary</b><small>What every fight word means, from kimura to split decision.</small></a>
   <a class="tool" href="#h2h"><span class="ti">⚔️</span><b>Head-to-head</b><small>Put any two fighters side by side and compare them.</small></a>
   <a class="tool" href="#watch"><span class="ti">📼</span><b>Watchlist</b><small>${ws.length?`${ws.filter(x=>x[1].w).length} of ${ws.length} classic fights watched`:'Save classic fights to watch and tick them off.'}</small></a>
   <a class="tool" href="#photos"><span class="ti">📸</span><b>Fighter photos</b><small>${ph} of ${allNames().length} fighters have a photo. Add more in bulk.</small></a>
@@ -1261,6 +1273,168 @@ function renderProfile(){
  bindNotif();
 }
 const back='<p><a href="#profile">← Profile</a></p>';
+/* ---------- Ranking journey ---------- */
+const DIVN={flw:'Flyweight',bw:'Bantamweight',fw:'Featherweight',lw:'Lightweight',ww:'Welterweight',mw:'Middleweight',lhw:'Light heavyweight',hw:'Heavyweight'};
+function journeyPts(n){
+ const H=(D.rankHistory||[]).slice().sort((a,b)=>a.year-b.year);if(!H.length)return null;
+ const k=nrm(n),same=x=>!!x&&nrm(x)===k;
+ const pts=H.map(h=>{let best=null;
+  for(const [id,d] of Object.entries(h.div||{})){let v=null;
+   if(same(d.champ))v=0;else if(same(d.ic))v=.5;else{const r=(d.ranked||[]).find(x=>same(x[1]));if(r)v=r[0]}
+   if(v!=null&&(!best||v<best.v))best={v,d:DIVN[id]||id}}
+  const p=(h.p4p||[]).find(x=>same(x[1]));
+  return{lab:"'"+String(h.year).slice(2),yr:String(h.year),...(best||{}),p4p:p?p[0]:null}});
+ let now=null;
+ for(const d of D.divisions){let v=null;
+  if(same(d.champ&&d.champ.n))v=0;else if(d.interim&&same(d.interim.n||d.interim))v=.5;else{const r=d.ranked.find(x=>same(x.n));if(r)v=r.r}
+  if(v!=null&&(!now||v<now.v))now={v,d:d.name}}
+ const p4=D.p4p.find(x=>same(x.n));
+ pts.push({lab:'Now',yr:'Now',...(now||{}),p4p:p4?p4.r:null});
+ return pts.some(p=>p.v!=null)?pts:null}
+function journeyHtml(n){
+ const pts=journeyPts(n);if(!pts)return'';
+ const W=360,T=22,B=168,L=34,R=14,N=pts.length;
+ const x=i=>L+i*(W-L-R)/(N-1),y=v=>T+v/15*(B-T);
+ const grid=[[0,'C'],[5,'5'],[10,'10'],[15,'15']].map(([v,t])=>`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="jg"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end" class="jt">${t}</text>`).join('');
+ let path='',pen=false;pts.forEach((p,i)=>{if(p.v==null){pen=false;return}path+=(pen?'L':'M')+x(i).toFixed(1)+' '+y(p.v).toFixed(1)+' ';pen=true});
+ const lab=v=>v===0?'C':v===.5?'IC':'#'+v;
+ const dots=pts.map((p,i)=>p.v==null?'':`<circle cx="${x(i)}" cy="${y(p.v)}" r="${p.v<1?6:4.5}" class="${p.v<1?'jc':'jd'}"><title>${esc(p.yr)}: ${esc(lab(p.v))} ${esc(p.d)}</title></circle><text x="${x(i)}" y="${y(p.v)-10}" text-anchor="middle" class="jl">${lab(p.v)}</text>`).join('');
+ const xs=pts.map((p,i)=>`<text x="${x(i)}" y="${B+22}" text-anchor="middle" class="jt">${p.lab}</text>`).join('');
+ const runs=[];pts.forEach((p,i)=>{if(!p.d)return;const r=runs[runs.length-1],q=pts[i-1];if(r&&q&&q.d===p.d)r.to=p.yr;else runs.push({d:p.d,from:p.yr,to:p.yr})});
+ const yrs=r=>r.from===r.to?r.from:`${r.from}–${r.to}`;
+ const pb=pts.filter(p=>p.p4p).sort((a,b)=>a.p4p-b.p4p)[0];
+ const ranked=pts.filter(p=>p.v!=null).length,titles=pts.filter(p=>p.v===0).length;
+ return`<div class="card jr"><h3 class="disp" style="font-size:24px">Ranking journey</h3>
+ <p class="note" style="margin:4px 0 0">Where ${esc(n.split(' ')[0])} was ranked at the end of each year since 2016, and right now. Higher on the chart is better.</p>
+ <svg viewBox="0 0 ${W} ${B+30}" role="img" aria-label="Ranking at the end of each year for ${esc(n)}">${grid}<path d="${path}" class="jp"/>${dots}${xs}</svg>
+ <p style="margin:6px 0 0"><b>${ranked}</b> of ${N} seasons ranked${titles?` · <b>${titles}</b> as champion`:''}${pb?` · best pound-for-pound: <b>#${pb.p4p}</b> (${esc(pb.yr)})`:''}</p>
+ <p class="note" style="margin:4px 0 0">${runs.map(r=>`${esc(r.d)} ${esc(yrs(r))}`).join(' · ')}. C = champion, IC = interim champion. A gap means unranked that year (or not in the UFC yet). End-of-year lists are the official UFC rankings from mid to late December.</p></div>`}
+
+/* ---------- Event recap ---------- */
+function upShape(e){const bs=e.bouts.filter(b=>b.res&&!b.res.cancelled),live=e.bouts.filter(b=>!(b.res&&b.res.cancelled));
+ if(!bs.length||!(e.finished||bs.length===live.length))return null;const st=evStart(e);
+ return{id:e.id,name:e.name,ts:Date.parse(st||e.dateLocal+'T12:00:00Z'),date:st||e.dateLocal,syd:!!st,
+  bouts:bs.map(b=>({id:b.id,wc:b.wc,ti:b.title,w:b.res.w||b.a,l:b.res.w?(b.res.w===b.a?b.b:b.a):b.b,m:b.res.m||'',r:b.res.r,t:b.res.t,draw:!!b.res.draw,nc:!!b.res.nc,main:b.tag==='Main event'}))}}
+const pastShape=e=>({id:e.id,name:e.name,ts:Date.parse(e.date+'T23:00:00Z'),date:e.date,syd:false,bouts:e.bouts.map((b,i)=>({...b,main:i===0}))});
+function latestDone(){return[...D.upcoming.map(upShape).filter(Boolean),...D.past.map(pastShape)].sort((a,b)=>b.ts-a.ts)[0]||null}
+function recapFor(id){const u=D.upcoming.find(e=>e.id===id);if(u)return upShape(u);const e=D.past.find(x=>x.id===id);return e?pastShape(e):null}
+function recapHtml(R,compact){
+ if(!R||!R.bouts.length)return'';
+ const B=R.bouts,real=B.filter(b=>!b.nc);
+ const ko=real.filter(b=>/KO|TKO/i.test(b.m)).length,sub=real.filter(b=>/^Sub|Submission/i.test(b.m)).length,dec=real.filter(b=>/Decision|Draw/i.test(b.m)||b.draw).length;
+ const secs=b=>{if(!b.r||!b.t)return null;const[m,s]=String(b.t).split(':').map(Number);return isNaN(m)?null:(b.r-1)*300+m*60+(s||0)};
+ const fast=real.filter(b=>!b.draw&&!/Decision/i.test(b.m)&&secs(b)!=null).sort((a,b)=>secs(a)-secs(b))[0];
+ const day=String(R.date).slice(0,10);
+ const rk=n=>{let best=99;for(const d of D.divisions){const pv=d.prev&&d.prev.asOf&&d.asOf>day&&d.prev.asOf<=day?d.prev:null;
+   const ch=pv?pv.champ:d.champ&&d.champ.n,lst=pv?pv.ranked:d.ranked;
+   if(ch===n)return 0;const r=(lst||[]).find(x=>x.n===n);if(r&&r.r<best)best=r.r}return best};
+ const ups=real.filter(b=>!b.draw&&rk(b.l)<99&&rk(b.w)>rk(b.l)).sort((a,b)=>(rk(b.w)-rk(b.l))-(rk(a.w)-rk(a.l)))[0];
+ const rt=n=>{const v=rk(n);return v===0?'champion':v<99?'#'+v:'unranked'};
+ const main=B.find(b=>b.main)||B[0];
+ const favs=new Set(prof.favs||D.favourites);const fv=B.filter(b=>favs.has(b.w)||favs.has(b.l));
+ const mine=B.filter(b=>b.id&&picks[b.id]&&!b.nc),right=mine.filter(b=>!b.draw&&picks[b.id].pick===b.w).length;
+ const res=b=>b.draw?`${esc(b.w)} and ${esc(b.l)} drew`:b.nc?`${esc(b.w)} vs ${esc(b.l)}: no contest`:`<b>${esc(b.w)}</b> beat ${esc(b.l)}`;
+ const how=b=>`${glo(b.m)}${b.r?`, R${esc(b.r)}`:''}${b.t?` ${esc(b.t)}`:''}`;
+ const when=R.syd?fmtDay(R.date)+' (Sydney)':fmtDate(String(R.date).slice(0,10))+' (US date)';
+ const rows=[
+  ['🏆','Main event',`${res(main)} · ${how(main)}`],
+  ...B.filter(b=>b.ti&&b!==main).map(b=>['🥇',esc(b.ti),`${res(b)} · ${how(b)}`]),
+  fast?['⚡','Fastest finish',`<b>${esc(fast.w)}</b> stopped ${esc(fast.l)} · ${how(fast)}`]:null,
+  ['😮','Biggest upset',ups?`<b>${esc(ups.w)}</b> (${rt(ups.w)}) beat ${esc(ups.l)} (${rt(ups.l)})`:'None. No ranked fighter lost to someone ranked below them.'],
+  fv.length?['⭐','Your fighters',fv.map(b=>{const me=favs.has(b.w)?b.w:b.l;return`${esc(me)}: <b>${b.draw?'draw':b.nc?'no contest':me===b.w?'won':'lost'}</b>`}).join(' · ')]:null,
+  ['🎯','Your picks',mine.length?`<b>${right} of ${mine.length}</b> right${mine.length===B.length&&right===mine.length?' — a perfect card!':''}`:'You didn\'t pick any fights on this card.']
+ ].filter(Boolean);
+ return`<section class="card rcp"><div class="rch"><span class="pill tag">Event recap</span><span class="note">${esc(when)}</span></div>
+ <h3 class="disp" style="font-size:26px;margin:6px 0 10px">${esc(R.name)}</h3>
+ <div class="pst"><div><b>${B.length}</b><small>fights</small></div><div><b>${ko}</b><small>KO/TKOs</small></div><div><b>${sub}</b><small>submissions</small></div><div><b>${dec}</b><small>decisions</small></div></div>
+ <div class="rcr">${rows.map(([i,t,v])=>`<div><span class="ri">${i}</span><div><small>${t}</small><div>${v}</div></div></div>`).join('')}</div>
+ ${compact?`<p style="margin:12px 0 0"><a href="#e-${esc(R.id)}"><b>All results →</b></a></p>`:''}
+ <p class="note" style="margin:8px 0 0">Upsets compare the men's UFC rankings from just before the event (women's rankings aren't in the app).${R.bouts.length<4?' Only the headline fights are saved for this event.':''}</p></section>`}
+
+/* ---------- Glossary ---------- */
+const GLOSS=[
+ // [key, title, match pattern (case-insensitive) or '', category, explanation]
+ ['kotko','KO/TKO','KO\\/TKO','How fights end','The UFC puts knockouts and technical knockouts together in one group. Either way, the fight was stopped because of strikes.'],
+ ['ko','KO (knockout)','\\bKO\\b','How fights end','A strike leaves a fighter unconscious or unable to carry on, so the fight ends straight away.'],
+ ['tko','TKO (technical knockout)','\\bTKO\\b','How fights end','The referee stops the fight because a fighter is taking too much damage and can\'t defend themselves properly, even though they\'re still conscious.'],
+ ['doctor','Doctor stoppage','doctor stoppage','How fights end','The doctor at the side of the cage ends the fight because of an injury, often a bad cut near the eye. It counts as a TKO.'],
+ ['corner','Corner stoppage','corner stoppage','How fights end','The fighter\'s own coaches stop the fight between rounds to protect them. It counts as a TKO.'],
+ ['injury','Injury stoppage','injury','How fights end','The fight is stopped because a fighter is hurt (a broken arm, a knee injury) and can\'t continue. It counts as a TKO win for the other fighter.'],
+ ['sub','Submission','Submission','How fights end','A fighter gives up because of a choke or a joint lock, usually by tapping the opponent or the mat. If they pass out or the referee steps in first, it\'s still a submission win.'],
+ ['tap','Tap out','tap(?:ped)? out','How fights end','Tapping your opponent or the mat (or saying so) to give up. Fighters tap to stop a choke or joint lock before they get hurt.'],
+ ['dec','Decision','Decision','How fights end','The fight lasts the full distance, so the three judges decide the winner from their scorecards.'],
+ ['ud','Unanimous decision','unanimous','How fights end','All three judges scored the fight for the same fighter.'],
+ ['sd','Split decision','split','How fights end','Two judges scored it for one fighter and the third judge scored it for the other. These are often close, controversial fights.'],
+ ['md','Majority decision','majority','How fights end','Two judges scored it for one fighter and the third had it as a draw. If two judges have it a draw, it\'s a majority draw.'],
+ ['draw','Draw','Draw','How fights end','Nobody wins. The judges\' cards come out even overall, for example one for each fighter and one tied.'],
+ ['nc','No contest','no contest','How fights end','The result is wiped out, so it counts as neither a win nor a loss. It happens after an accidental foul ends the fight early, or when a winner later fails a drug test.'],
+ ['dq','Disqualification (DQ)','disqualification|\\bDQ\\b','How fights end','A fighter loses for breaking the rules on purpose or for a foul so bad the opponent can\'t continue, such as an illegal knee to a downed opponent.'],
+ ['must','10-point must system','','Judges & scoring','How judges score each round. The winner of the round gets 10 points and the loser gets 9 or fewer. Every round is scored on its own, then the totals are added up.'],
+ ['108','10-8 round','','Judges & scoring','A round where one fighter was so dominant (knockdowns, huge damage, total control) that the judge takes away an extra point. 10-7 rounds are very rare.'],
+ ['champrounds','Championship rounds','','Judges & scoring','Rounds 4 and 5. Main events and title fights go five rounds instead of three, and those extra rounds test a fighter\'s cardio and toughness.'],
+ ['distance','Going the distance','','Judges & scoring','When nobody gets knocked out or submitted and the fight lasts every round, so it goes to the judges.'],
+ ['sig','Significant strike','','Strikes','Strikes that UFC Stats counts as meaningful: every strike thrown from distance, plus power shots in the clinch and on the ground. Light pitter-patter shots don\'t count.'],
+ ['kd','Knockdown','knockdown','Strikes','A strike that drops a fighter to the mat, even for a moment. Judges love knockdowns.'],
+ ['headkick','Head kick','head kick','Strikes','A kick to the head. One of the most common ways to score a highlight knockout.'],
+ ['bodykick','Body kick','body kick','Strikes','A kick to the ribs or stomach. It drains the opponent\'s energy and can stop a fight if it lands on the liver.'],
+ ['legkick','Leg kick / calf kick','leg kicks?|calf kicks?','Strikes','Kicks to the thigh or lower leg. The calf kick in particular can leave fighters limping and unable to stand properly.'],
+ ['knee','Knee','knees?(?! to body)|knees? to (?:the )?body','Strikes','Striking with the knee, usually in the clinch or as a flying knee. Knees to the head of a downed opponent are illegal.'],
+ ['elbow','Elbow','elbows?','Strikes','Striking with the elbow. Elbows are short and sharp and often cause cuts. Straight down "12-6" elbows are illegal.'],
+ ['spin','Spinning back fist / elbow','spinning back (?:fist|elbow)','Strikes','The fighter spins all the way round and hits with the back of the fist or the elbow. Risky, but it can come out of nowhere.'],
+ ['gnp','Ground and pound','ground and pound|punches from (?:half guard|mount|guard)|from (?:half guard|mount)','Strikes','Punching or elbowing an opponent while on top of them on the ground. Wrestlers often win this way.'],
+ ['southpaw','Southpaw / orthodox / switch stance','','Strikes','Orthodox fighters stand with their left foot forward, southpaws with their right foot forward. Switch-stance fighters change between the two during a fight.'],
+ ['reach','Reach','','Strikes','The distance from fingertip to fingertip with arms stretched out sideways. A longer reach helps a fighter hit from further away.'],
+ ['td','Takedown','takedowns?','Grappling','Bringing the opponent from standing down to the mat, usually by grabbing their legs or body.'],
+ ['dleg','Double leg / single leg','double leg|single leg','Grappling','The two most common wrestling takedowns. A double leg grabs both of the opponent\'s legs; a single leg grabs one and drives or lifts it.'],
+ ['sprawl','Sprawl','sprawl','Grappling','How you stop a takedown: shoot your legs back and drop your hips onto your opponent\'s shoulders so they can\'t grab your legs.'],
+ ['clinch','Clinch','clinch','Grappling','Standing up but tied up with your opponent, holding the head, arms or body. Fighters land knees and elbows or set up takedowns from here.'],
+ ['guard','Guard / half guard','half guard|\\bguard\\b','Grappling','A ground position where the fighter on the bottom wraps their legs around the opponent (full guard) or one of their legs (half guard). It lets the bottom fighter defend or attack with submissions.'],
+ ['mount','Mount','\\bmount\\b','Grappling','Sitting on top of the opponent\'s chest or stomach. One of the most dominant positions, because the bottom fighter can hardly defend punches.'],
+ ['back','Back control','back control|back mount|taking the back','Grappling','Being behind the opponent with your legs hooked around them. It\'s the best position for the rear-naked choke.'],
+ ['ctrl','Control time','control time','Grappling','How long a fighter holds their opponent down or pinned. Judges reward it when the fighter on top is also doing damage or working for submissions.'],
+ ['scramble','Scramble','scrambles?','Grappling','A fast, messy exchange on the ground where both fighters fight for the better position.'],
+ ['rnc','Rear-naked choke','rear-naked choke|\\bRNC\\b','Submissions','Taken from behind: one arm wraps around the neck and the other locks it in place, cutting off blood to the brain. The most common submission in the UFC.'],
+ ['guillotine','Guillotine choke','guillotine','Submissions','A front choke where the arm wraps around the opponent\'s neck from the front, often caught when they shoot for a takedown.'],
+ ['arm-tri','Arm-triangle choke','arm[- ]triangle','Submissions','The attacker traps the opponent\'s own arm and shoulder against their neck, then squeezes. Usually done from on top.'],
+ ['triangle','Triangle choke','triangle(?: choke)?','Submissions','A choke with the legs. The attacker wraps their legs in a triangle around the opponent\'s head and one arm.'],
+ ['darce','D\'Arce choke','D\'Arce(?: choke)?','Submissions','A front choke where the arm goes under the opponent\'s armpit and around the neck. Often used when the opponent is on all fours.'],
+ ['anaconda','Anaconda choke','anaconda(?: choke)?','Submissions','Similar to the D\'Arce, but the arm goes in from the other side and the attacker rolls the opponent over to finish it.'],
+ ['armbar','Armbar','armbar','Submissions','The attacker straightens the opponent\'s arm and bends it backwards over their hips at the elbow. Tap, or the elbow gets hurt.'],
+ ['kimura','Kimura','kimura','Submissions','A shoulder lock where the attacker holds the opponent\'s wrist and twists the arm behind their back. Khabib and Islam have both finished fights with it.'],
+ ['heelhook','Heel hook','heel hook','Submissions','A leg lock that twists the foot and puts huge pressure on the knee. Very dangerous, so fighters tap early.'],
+ ['kneebar','Kneebar','kneebar','Submissions','Like an armbar, but on the leg. The knee gets bent the wrong way.'],
+ ['crank','Neck crank','neck crank','Submissions','Twisting or bending the opponent\'s neck rather than choking it. Painful rather than cutting off blood.'],
+ ['twister','Twister','twister','Submissions','A rare, spectacular submission that twists the spine from the back position, borrowed from wrestling. Only a handful have ever been done in the UFC.'],
+ ['p4p','Pound-for-pound (P4P)','','Rankings & the UFC','A ranking of the best fighters in any division, imagining they were all the same size. Until 2020 men and women shared one list.'],
+ ['interim','Interim champion','interim','Rankings & the UFC','A temporary champion crowned when the real (undisputed) champion is injured or out. The two usually fight to unify the belts.'],
+ ['undisputed','Undisputed champion','undisputed','Rankings & the UFC','The real, full champion of a division, as opposed to an interim champion.'],
+ ['defence','Title defence','title defen[cs]e','Rankings & the UFC','When a champion beats a challenger and keeps the belt.'],
+ ['vacate','Vacant title','vacant|vacated','Rankings & the UFC','A belt with no champion, often because the champion retired or moved up a division. Two contenders then fight for it.'],
+ ['shortnotice','Short notice','short notice','Rankings & the UFC','Taking a fight with only days or a couple of weeks to prepare, usually as a replacement for an injured fighter.'],
+ ['weight','Missing weight','missed weight','Rankings & the UFC','A fighter weighs more than the division limit at the official weigh-ins. They usually lose part of their pay to the opponent and can\'t win a title.'],
+ ['weighin','Weigh-ins','weigh-ins?','Rankings & the UFC','The official weigh-in the day before the fight. Non-title fights get 1 extra pound of leeway; title fights must be at or under the limit.'],
+ ['numbered','Numbered event vs Fight Night','','Rankings & the UFC','Numbered events (like UFC 334) are the big pay-per-view cards, usually with title fights. Fight Nights are smaller events, still with ranked fighters.'],
+ ['potn','Performance / Fight of the Night','performance of the night|fight of the night','Rankings & the UFC','Bonus money (usually $50,000) for the best finishes and the most exciting fight on each card.'],
+ ['bmf','BMF title','\\bBMF\\b','Rankings & the UFC','A one-off "Baddest Motherf***er" belt for exciting fan favourites. It isn\'t a real division title.'],
+ ['dwcs','Dana White\'s Contender Series','contender series|\\bDWCS\\b','Rankings & the UFC','A show where up-and-coming fighters fight for a UFC contract. Win impressively and Dana White might sign you on the spot.']
+];
+const GL=Object.fromEntries(GLOSS.map(g=>[g[0],g]));
+const GLM=GLOSS.filter(g=>g[2]).map(g=>({k:g[0],re:new RegExp('^(?:'+g[2]+')$','i'),src:g[2]}));
+const GLRE=new RegExp('('+GLM.map(g=>g.src).sort((a,b)=>b.length-a.length).join('|')+')','gi');
+function glo(s){s=String(s??'');if(!s)return'';const parts=s.split(GLRE);
+ return parts.map((p,i)=>{if(i%2===0||!p)return esc(p);const g=GLM.find(x=>x.re.test(p));return g?`<button class="gl" data-gl="${g.k}">${esc(p)}</button>`:esc(p)}).join('')}
+function openGloss(k){const g=GL[k];if(!g)return;
+ $('#modal').innerHTML=`<div class="mhead"><div><div style="color:#ffb3b0;font-weight:700;font-size:13px;letter-spacing:.04em">${esc(g[3].toUpperCase())}</div><h2 id="mtitle">${esc(g[1])}</h2></div><button class="x" id="mx" aria-label="Close">×</button></div>
+ <div class="mbody"><p style="font-size:17px;margin-top:0">${esc(g[4])}</p><p><a href="#glossary" id="glall"><b>See all MMA terms →</b></a></p></div>`;
+ $('#scrim').classList.add('on');$('#mx').focus();$('#mx').onclick=closeModal;$('#glall').onclick=()=>closeModal()}
+function renderGlossary(){const cats=[...new Set(GLOSS.map(g=>g[3]))];
+ $('#v-profile').innerHTML=`${back}<h2>MMA glossary</h2><p class="lede">What all the fight words mean. Tip: words with a dotted underline in results (like <i>rear-naked choke</i> or <i>split</i>) open these explanations when you tap them.</p>
+ <div class="ctrl"><input type="search" id="glq" placeholder="Search a term, e.g. kimura" aria-label="Search terms"></div>
+ ${cats.map(c=>`<section class="glc"><h3 class="disp" style="font-size:24px;margin-top:22px">${esc(c)}</h3>${GLOSS.filter(g=>g[3]===c).map(g=>`<div class="gterm" data-s="${esc((g[1]+' '+g[4]).toLowerCase())}"><b>${esc(g[1])}</b><p>${esc(g[4])}</p></div>`).join('')}</section>`).join('')}
+ <div class="empty" id="glnone" hidden>No term matches that search.</div>`;
+ const q=$('#glq');q.oninput=()=>{const v=q.value.trim().toLowerCase();let any=0;
+  document.querySelectorAll('.gterm').forEach(el=>{const on=!v||el.dataset.s.includes(v);el.hidden=!on;if(on)any++});
+  document.querySelectorAll('.glc').forEach(s=>{s.hidden=![...s.querySelectorAll('.gterm')].some(x=>!x.hidden)});$('#glnone').hidden=!!any}}
 function renderPicksPage(){const g=gradePicks();const now=Date.now();
  const pickable=D.upcoming.filter(e=>{const s=evStart(e);return e.bouts.length&&(!s||new Date(s).getTime()>now)});
  const done=Object.entries(picks).filter(([id])=>g.results[id]).sort((a,b)=>(b[1].at||'').localeCompare(a[1].at||''));
@@ -1346,7 +1520,7 @@ function show(){
  const fn=h.startsWith('f-')?nameFromSlug(h.slice(2)):null;
  if(fn)page='fighter';else if(h.startsWith('e-'))page='event';
  else if(h==='past'||h==='classics'||h==='results')page='results';
- else if(['picks','photos','h2h','watch','fantasy'].includes(h))page='profile';
+ else if(['picks','photos','h2h','watch','fantasy','glossary'].includes(h))page='profile';
  else if(h==='titles'||h==='records')page='rankings';
  else if(PAGES.includes(h))page=h;
  for(const p of PAGES)$('#pg-'+p).hidden=p!==page;
@@ -1356,9 +1530,9 @@ function show(){
  if(page==='event')renderEvent(h.slice(2));
  if(page==='results'){const rv=h==='classics'?'classics':'past';$('#v-past').hidden=rv!=='past';$('#v-classics').hidden=rv!=='classics';document.querySelectorAll('#resnav .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.go===rv))}
  if(page==='rankings'){const t=h==='titles',rc=h==='records';$('#v-rankings').hidden=t||rc;$('#v-titles').hidden=!t;$('#v-records').hidden=!rc;if(t)renderTitles();if(rc)renderRecords();document.querySelectorAll('#rknav .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.go===(t?'titles':rc?'records':'rankings')))}
- if(page==='profile'){pfSub=['picks','photos','h2h','watch','fantasy'].includes(h)?h:'';renderProfile()}
+ if(page==='profile'){pfSub=['picks','photos','h2h','watch','fantasy','glossary'].includes(h)?h:'';renderProfile()}
 }
-const APPV='2026.12.05-7';
+const APPV='2026.12.05-8';
 function renderAll(){SIDX=null;renderHome();renderRankings();renderUpcoming();renderNews();renderPast();renderClassics();show();
  $('#foot').innerHTML=`Data updated ${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(D.updated)))} (Sydney) and refreshed automatically every day. Fighter photos are ones you add yourself on each full profile. Sources: ${D.sources.map(s=>`<a href="${esc(safeUrl(s.u))}" target="_blank" rel="noopener">${esc(s.n)}</a>`).join(' · ')}, plus the outlets linked on each story. · App version ${APPV}`}
 
@@ -1375,6 +1549,7 @@ document.addEventListener('click',()=>{
 },true);
 document.addEventListener('click',e=>{
  const t=e.target.closest('button,a');if(!t)return;
+ if(t.dataset.gl){e.preventDefault();openGloss(t.dataset.gl);return}
  if(t.dataset.go){location.hash=t.dataset.go;return}
  if(t.dataset.uf){upFilter=t.dataset.uf;renderUpcoming();return}
  if(t.dataset.div){div=t.dataset.div;renderRankings();return}
