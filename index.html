@@ -433,7 +433,7 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%}
 .rav i{position:absolute;right:-5px;bottom:-3px;font-size:15px;line-height:1;font-style:normal}
 @media(max-width:760px){.rav{width:40px;height:40px}.rav i{font-size:14px}}
 
-.yrbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 16px}.yrbar span{font-size:13px;font-weight:700;color:var(--mute);margin-right:4px}
+.yrbar .chip{flex-shrink:0}.yrbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 16px}.yrbar span{flex-shrink:0;font-size:13px;font-weight:700;color:var(--mute);margin-right:4px}
 .rcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:8px 0 22px}
 .rcard{display:flex;flex-direction:column;gap:2px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;color:inherit}
 .rcard small{font-size:12px;color:var(--mute);font-weight:600}.rcard b{font-family:Oswald,sans-serif;font-size:30px;line-height:1.1;color:var(--red)}.rcard span{font-weight:700}.rcard em{font-style:normal;font-size:12px;color:var(--mute)}
@@ -749,7 +749,7 @@ function renderRecords(){const R=D.records;if(!R){$('#v-records').innerHTML='<di
 let rkYear=0;
 function knownF(n){return !!(D.fighters[n]||findRank(n)||(typeof legendInfo!=='undefined'&&legendInfo[n]))}
 function yearBar(){const ys=(D.rankHistory||[]).map(h=>h.year).sort((a,b)=>b-a);if(!ys.length)return'';
- return`<div class="yrbar"><span>Season</span>${[0,...ys].map(y=>`<button class="chip" data-rky="${y}" aria-pressed="${y===rkYear}">${y?y:'Now'}</button>`).join('')}</div>`}
+ return`<div class="yrbar" style="flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px"><span>Season</span>${[0,...ys].map(y=>`<button class="chip" data-rky="${y}" aria-pressed="${y===rkYear}">${y?y:'Now'}</button>`).join('')}</div>`}
 function renderRankHist(){const H=D.rankHistory.find(h=>h.year===rkYear),P=D.rankHistory.find(h=>h.year===rkYear-1);
  const opts=[{id:'p4p',name:'Pound-for-pound',limit:'Best fighters in any weight class'},...D.divisions];
  const list=opts.map(o=>`<button class="divbtn" data-div="${o.id}" aria-pressed="${o.id===div}">${esc(o.name)}<small>${esc(o.limit)}</small></button>`).join('');
@@ -757,7 +757,7 @@ function renderRankHist(){const H=D.rankHistory.find(h=>h.year===rkYear),P=D.ran
  const row=(r,n,prev,pc,sub)=>{const tag=knownF(n)?'button':'div';return`<li><${tag} class="row" ${tag==='button'?`data-f="${esc(n)}"`:''}><span class="rk">${r}${mvTag(prev,n,r,pc)}</span>${rav(n)}<span class="nm">${esc(n)}<span class="sub">${esc(sub||CN[ccOf(n)]||'')}</span></span><span class="rec"></span></${tag}></li>`};
  const since=P?` Arrows show moves since the end of ${P.year}.`:'';
  let body;
- if(div==='p4p'){body=`<h3 class="disp" style="font-size:28px">Pound-for-pound · end of ${H.year}</h3><p class="note">Official UFC list from ${esc(fmtDate(H.asOf))}.${since}</p>
+ if(div==='p4p'){body=`<h3 class="disp" style="font-size:28px">Pound-for-pound · end of ${H.year}</h3><p class="note">Official UFC list from ${esc(fmtDate(H.asOf))}.${H.p4pMixed?' Back then the UFC had one pound-for-pound list for men and women together.':''}${since}</p>
   <ul class="rows">${H.p4p.map(([r,n])=>row(r,n,toPrev(P&&P.p4p),null)).join('')}</ul>`}
  else{const d=H.div[div],pd=P&&P.div[div],dn=D.divisions.find(x=>x.id===div);
   const ch=d.champ?`<${knownF(d.champ)?'button':'div'} class="champ" ${knownF(d.champ)?`data-f="${esc(d.champ)}"`:''}>${av(d.champ,'r','width:76px')}<div><div class="t">${belt(16)} ${esc(dn.name.toUpperCase())} CHAMPION${pd&&pd.champ&&pd.champ!==d.champ?'<i class="mv">NEW</i>':''}</div><div class="nm">${esc(d.champ)}</div>${d.ic?`<div style="color:#bdbdc4;font-size:14px">Interim champion: ${esc(d.ic)}</div>`:''}</div></${knownF(d.champ)?'button':'div'}>`
@@ -1363,7 +1363,7 @@ document.addEventListener('click',e=>{
  if(t.dataset.go){location.hash=t.dataset.go;return}
  if(t.dataset.uf){upFilter=t.dataset.uf;renderUpcoming();return}
  if(t.dataset.div){div=t.dataset.div;renderRankings();return}
- if(t.dataset.rky!==undefined){rkYear=+t.dataset.rky;renderRankings();return}
+ if(t.dataset.rky!==undefined){const bar=t.closest('.yrbar'),sx=bar?bar.scrollLeft:0;rkYear=+t.dataset.rky;renderRankings();const nb=document.querySelector('.yrbar');if(nb){nb.scrollLeft=sx;const on=nb.querySelector('[aria-pressed="true"]');on&&on.scrollIntoView({block:'nearest',inline:'nearest'})}return}
  if(t.dataset.fm){fMonth=t.dataset.fm;renderProfile();return}
  if(t.dataset.fadd){fAdd(fMonth,t.dataset.fid,t.dataset.fadd);return}
  if(t.dataset.frm){fRemove(fMonth,t.dataset.frm);return}
