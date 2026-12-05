@@ -432,6 +432,31 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%}
 .rav b{font-family:Oswald,sans-serif;font-size:15px;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6)}
 .rav i{position:absolute;right:-5px;bottom:-3px;font-size:15px;line-height:1;font-style:normal}
 @media(max-width:760px){.rav{width:40px;height:40px}.rav i{font-size:14px}}
+
+.yrbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 16px}.yrbar span{font-size:13px;font-weight:700;color:var(--mute);margin-right:4px}
+.rcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:8px 0 22px}
+.rcard{display:flex;flex-direction:column;gap:2px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;color:inherit}
+.rcard small{font-size:12px;color:var(--mute);font-weight:600}.rcard b{font-family:Oswald,sans-serif;font-size:30px;line-height:1.1;color:var(--red)}.rcard span{font-weight:700}.rcard em{font-style:normal;font-size:12px;color:var(--mute)}
+.rbgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.rrows{list-style:none;margin:0;padding:0}.rrow{display:grid;grid-template-columns:22px 44px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding:8px 2px;text-align:left;color:inherit;font:inherit}
+.rp{font-family:Oswald,sans-serif;color:var(--mute);text-align:right}.rn{font-weight:600;min-width:0}.rrow b{font-family:Oswald,sans-serif;font-size:20px}
+.ract{display:inline-block;margin-left:6px;font-size:10px;font-weight:800;color:var(--good);text-transform:uppercase;letter-spacing:.04em}
+.fhead{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.fhead div{background:#0d0d0f;color:#fff;border-radius:14px;padding:12px 6px;text-align:center}
+.fhead b{display:block;font-family:Oswald,sans-serif;font-size:28px;line-height:1.1}.fhead small{font-size:11px;color:#bdbdc4}
+.fslot{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.fslot.empty{display:block;color:var(--mute);font-size:14px;border:1px dashed var(--line);border-radius:12px;padding:14px;margin:8px 0;text-align:center}
+.fslot.cap .rav{border-color:var(--gold,#c9a227)}.fsi b{display:block}.fsi small{display:block;font-size:12px;color:var(--mute)}
+.cbadge{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--gold,#c9a227);color:#000;font-size:11px;font-style:normal;font-weight:800;vertical-align:1px}
+.flines{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.flines span{font-size:11px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:1px 7px}
+.fsr{display:flex;flex-direction:column;align-items:flex-end;gap:2px}.fpts{font-family:Oswald,sans-serif;font-size:24px;line-height:1}.fsr small{font-size:11px;color:var(--mute)}
+.lnk{background:none;border:0;color:var(--red);font:inherit;font-size:12px;font-weight:700;padding:2px 0;cursor:pointer}.lnk:disabled{color:var(--mute)}
+.good{color:var(--good);font-weight:700}.bad{color:var(--bad);font-weight:700}
+.fev h4{margin:16px 0 6px;font-size:15px}.fev h4 small{color:var(--mute);font-weight:500}
+.fpr{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;margin:6px 0}
+.fpk{display:flex;justify-content:space-between;gap:6px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 10px;font:inherit;font-size:13px;font-weight:600;color:inherit;text-align:left;min-width:0}
+.fpk span{line-height:1.2;min-width:0;overflow-wrap:anywhere}.fpk b{color:var(--red);flex:none}.fpk:disabled{opacity:.4}
+.fhow summary{cursor:pointer}.ftab{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}.ftab td{padding:6px 0;border-bottom:1px solid var(--line)}.ftab td:last-child{text-align:right;font-weight:700}
+.fwrap .pbox{margin:14px 0}
 </style>
 </head>
 <body>
@@ -459,7 +484,7 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%}
 </section>
 <section id="pg-upcoming" hidden><div class="wrap"><div class="sec" id="v-upcoming"></div></div></section>
 <section id="pg-event" hidden><div class="wrap"><div class="sec" id="v-event"></div></div></section>
-<section id="pg-rankings" hidden><div class="wrap"><div class="chips" id="rknav"><button class="chip" data-go="rankings">Rankings</button><button class="chip" data-go="titles">Title picture</button></div><div class="sec" id="v-rankings"></div><div class="sec" id="v-titles" hidden></div></div></section>
+<section id="pg-rankings" hidden><div class="wrap"><div class="chips" id="rknav"><button class="chip" data-go="rankings">Rankings</button><button class="chip" data-go="titles">Title picture</button><button class="chip" data-go="records">Records</button></div><div class="sec" id="v-rankings"></div><div class="sec" id="v-titles" hidden></div><div class="sec" id="v-records" hidden></div></div></section>
 <section id="pg-results" hidden><div class="wrap">
  <div class="chips" id="resnav"><button class="chip" data-go="past">Past fights</button><button class="chip" data-go="classics">Classic fights</button></div>
  <div class="sec" id="v-past"></div><div class="sec" id="v-classics" hidden></div>
@@ -711,10 +736,38 @@ function bindSearch(){const q=$('#q');
 }
 
 /* ---------- Rankings ---------- */
-function rav(n,cc){cc=cc||ccOf(n);const p=photoUrl(n);return`<span class="rav" style="${flagBg(cc)}" title="${esc(CN[cc]||'')}">${p?`<img src="${esc(p)}" alt="" loading="lazy" ${cuts[slug(n)]?'class="cut"':''}>`:`<b>${esc(initials(n))}</b>`}<i>${flag(cc)}</i></span>`}
+function rav(n,cc){cc=cc||ccOf(n);const p=photoUrl(n);return`<span class="rav" style="${flagBg(cc)||'background:#3a3a42'}" title="${esc(CN[cc]||'')}">${p?`<img src="${esc(p)}" alt="" loading="lazy" ${cuts[slug(n)]?'class="cut"':''}>`:`<b>${esc(initials(n))}</b>`}<i>${flag(cc)}</i></span>`}
 function mvTag(prev,n,r,pc){if(!prev||!prev.length)return'';if(pc&&pc===n)return'';const p=prev.find(x=>x.n===n);if(!p)return'<i class="mv new">NEW</i>';const d=p.r-r;
  return d>0?`<i class="mv up" aria-label="up ${d}">▲${d}</i>`:d<0?`<i class="mv dn" aria-label="down ${-d}">▼${-d}</i>`:''}
+function renderRecords(){const R=D.records;if(!R){$('#v-records').innerHTML='<div class="empty">Records are on the way.</div>';return}
+ const who=(n,inner,cls)=>knownF(n)?`<button class="${cls}" data-f="${esc(n)}">${inner}</button>`:`<div class="${cls}">${inner}</div>`;
+ $('#v-records').innerHTML=`<h2>UFC records</h2><p class="lede">The all-time UFC record holders. Fighters marked <b class="ract">Active</b> can still add to their numbers. Updated ${esc(fmtDate(R.asOf))}.</p>
+ <div class="rcgrid">${R.singles.map(x=>who(x.n,`<small>${esc(x.t)}</small><b>${esc(x.v)}</b><span>${esc(x.n)}</span>${x.note?`<em>${esc(x.note)}</em>`:''}`,'rcard')).join('')}</div>
+ <div class="rbgrid">${R.boards.map(b=>`<section class="pbox rboard"><h3>${esc(b.t)}</h3>${b.note?`<p class="note" style="margin-top:0">${esc(b.note)}</p>`:''}
+  <ol class="rrows">${b.rows.map(([n,v,a],i)=>`<li>${who(n,`<span class="rp">${i+1}</span>${rav(n)}<span class="rn">${esc(n)}${a?'<small class="ract">Active</small>':''}</span><b>${esc(String(v))}</b>`,'rrow')}</li>`).join('')}</ol></section>`).join('')}</div>
+ <p class="note">Source: ${esc(R.src)}.</p>`}
+let rkYear=0;
+function knownF(n){return !!(D.fighters[n]||findRank(n)||(typeof legendInfo!=='undefined'&&legendInfo[n]))}
+function yearBar(){const ys=(D.rankHistory||[]).map(h=>h.year).sort((a,b)=>b-a);if(!ys.length)return'';
+ return`<div class="yrbar"><span>Season</span>${[0,...ys].map(y=>`<button class="chip" data-rky="${y}" aria-pressed="${y===rkYear}">${y?y:'Now'}</button>`).join('')}</div>`}
+function renderRankHist(){const H=D.rankHistory.find(h=>h.year===rkYear),P=D.rankHistory.find(h=>h.year===rkYear-1);
+ const opts=[{id:'p4p',name:'Pound-for-pound',limit:'Best fighters in any weight class'},...D.divisions];
+ const list=opts.map(o=>`<button class="divbtn" data-div="${o.id}" aria-pressed="${o.id===div}">${esc(o.name)}<small>${esc(o.limit)}</small></button>`).join('');
+ const toPrev=a=>a?a.map(([r,n])=>({r,n})):null;
+ const row=(r,n,prev,pc,sub)=>{const tag=knownF(n)?'button':'div';return`<li><${tag} class="row" ${tag==='button'?`data-f="${esc(n)}"`:''}><span class="rk">${r}${mvTag(prev,n,r,pc)}</span>${rav(n)}<span class="nm">${esc(n)}<span class="sub">${esc(sub||CN[ccOf(n)]||'')}</span></span><span class="rec"></span></${tag}></li>`};
+ const since=P?` Arrows show moves since the end of ${P.year}.`:'';
+ let body;
+ if(div==='p4p'){body=`<h3 class="disp" style="font-size:28px">Pound-for-pound · end of ${H.year}</h3><p class="note">Official UFC list from ${esc(fmtDate(H.asOf))}.${since}</p>
+  <ul class="rows">${H.p4p.map(([r,n])=>row(r,n,toPrev(P&&P.p4p),null)).join('')}</ul>`}
+ else{const d=H.div[div],pd=P&&P.div[div],dn=D.divisions.find(x=>x.id===div);
+  const ch=d.champ?`<${knownF(d.champ)?'button':'div'} class="champ" ${knownF(d.champ)?`data-f="${esc(d.champ)}"`:''}>${av(d.champ,'r','width:76px')}<div><div class="t">${belt(16)} ${esc(dn.name.toUpperCase())} CHAMPION${pd&&pd.champ&&pd.champ!==d.champ?'<i class="mv">NEW</i>':''}</div><div class="nm">${esc(d.champ)}</div>${d.ic?`<div style="color:#bdbdc4;font-size:14px">Interim champion: ${esc(d.ic)}</div>`:''}</div></${knownF(d.champ)?'button':'div'}>`
+   :`<div class="champ"><div><div class="t">${esc(dn.name.toUpperCase())} TITLE</div><div class="nm">Vacant</div><div style="color:#bdbdc4;font-size:14px">No champion at the end of ${H.year}</div></div></div>`;
+  body=`${ch}<p class="note" style="margin:10px 0 0">${esc(dn.name)} at the end of ${H.year}: official UFC rankings from ${esc(fmtDate(H.asOf))}.${since}</p>
+  <ul class="rows">${d.ranked.map(([r,n])=>row(r,n,toPrev(pd&&pd.ranked),pd&&pd.champ,n===d.ic?'Interim champion':'')).join('')}</ul>`}
+ $('#v-rankings').innerHTML=`<h2>Rankings</h2><p class="lede">How the official UFC rankings looked at the end of ${H.year}. Tap <b>Now</b> to go back to the current rankings.</p>${yearBar()}
+ <div class="grid2"><div class="divlist">${list}</div><div>${body}</div></div>`}
 function renderRankings(){
+ if(rkYear&&(D.rankHistory||[]).some(h=>h.year===rkYear))return renderRankHist();
  const opts=[{id:'p4p',name:'Pound-for-pound',limit:'Best fighters in any weight class'},...D.divisions];
  const list=opts.map(o=>`<button class="divbtn" data-div="${o.id}" aria-pressed="${o.id===div}">${esc(o.name)}<small>${esc(o.limit)}</small></button>`).join('');
  let body;
@@ -726,7 +779,7 @@ function renderRankings(){
   body=`<button class="champ" data-f="${esc(d.champ.n)}">${av(d.champ.n,'r','width:76px')}<div><div class="t">${belt(16)} ${esc(d.name.toUpperCase())} CHAMPION${d.prev&&d.prev.champ&&d.prev.champ!==d.champ.n?'<i class="mv">NEW</i>':''}</div><div class="nm">${esc(d.champ.n)}</div><div style="color:#bdbdc4;font-size:14px">${flag(d.champ.cc)} ${esc(CN[d.champ.cc]||'')} · ${esc(d.champ.rec)} (${esc(recWords(d.champ.rec))})</div></div></button>
   <p class="note" style="margin:10px 0 0">Official UFC rankings, updated ${esc(fmtDate(d.asOf||D.rankingsAsOf))}.${d.prev&&d.prev.asOf?` Arrows show moves since ${esc(fmtDate(d.prev.asOf))}.`:''}</p><ul class="rows">${d.ranked.map((r,i)=>{const tie=d.ranked.some((x,j)=>j!==i&&x.r===r.r);return`<li><button class="row" data-f="${esc(r.n)}"><span class="rk">${r.r}${tie?'<small style="font-size:11px">=</small>':''}${mvTag(d.prev&&d.prev.ranked,r.n,r.r,d.prev&&d.prev.champ)}</span>${rav(r.n,r.cc)}<span class="nm">${esc(r.n)}<span class="sub">${esc(CN[r.cc]||'')}</span></span><span class="rec"><b>${esc(r.rec)}</b><small>${esc(recWords(r.rec))}</small></span></button></li>`}).join('')}</ul>`;
  }
- $('#v-rankings').innerHTML=`<h2>Rankings</h2><p class="lede">Tap any fighter for their profile. A record like <b>29-1</b> means 29 wins and 1 loss (a third number is draws). These are the official UFC rankings (the same as UFC.com). Add fighter photos in bulk from <a href="#profile">your Profile</a>.</p>
+ $('#v-rankings').innerHTML=`<h2>Rankings</h2><p class="lede">Tap any fighter for their profile. A record like <b>29-1</b> means 29 wins and 1 loss (a third number is draws). These are the official UFC rankings (the same as UFC.com). Add fighter photos in bulk from <a href="#profile">your Profile</a>.</p>${yearBar()}
  <div class="grid2"><div class="divlist">${list}</div><div>${body}</div></div>`;
 }
 
@@ -1077,6 +1130,75 @@ function pickStatsHtml(){const s=pickStats();
  <p class="note" style="margin:0">Current run: <b>${s.cur} ${s.curOk?'right':'wrong'} in a row</b>${s.bestEv?` · Best night: <b>${esc(s.bestEv.ev)}</b> (${s.bestEv.ok}/${s.bestEv.n})`:''}</p>
  <div class="psp">${s.splits.filter(([,v])=>v.n).map(([t,v])=>`<div class="psr"><span>${esc(t)}</span><span class="psb"><i style="width:${pct(v.ok,v.n)}%"></i></span><b>${pct(v.ok,v.n)}%</b><small>${v.ok}/${v.n}</small></div>`).join('')}</div>
  <h4 class="psh">By event</h4><div class="pse">${s.events.slice(0,10).map(e=>`<div><span>${esc(e.ev)}</span><b>${e.ok}/${e.n}</b></div>`).join('')}</div></section>`}
+/* ---------- Fantasy UFC ---------- */
+let fantasy={},fMonth=null,fQ='';
+const F_CAP=100,F_SIZE=5;
+const sydMonth=iso=>new Intl.DateTimeFormat('en-CA',{...SYD,year:'numeric',month:'2-digit'}).format(new Date(iso)).slice(0,7);
+const monthName=k=>new Intl.DateTimeFormat('en-AU',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(k+'-15T00:00:00Z'));
+function evFirst(e){const t=(e.times||[]).map(x=>x.utc).filter(Boolean).sort();return t[0]||null}
+function evMonth(e){const st=evFirst(e)||(e.times&&e.times.length?evStart(e):null);return st?sydMonth(st):String(e.date||e.dateLocal||'').slice(0,7)}
+const started=st=>!!st&&Date.parse(st)<=Date.now();
+const rkNum=n=>{const r=findRank(n);return r?(r.champ?0:(r.rank||99)):99};
+function fPrice(n){const k=rkNum(n);return k===0?30:k<=3?26:k<=7?22:k<=11?18:k<=15?15:10}
+function fPool(M){const out=[];for(const e of D.upcoming){if(evMonth(e)!==M)continue;const st=evFirst(e);
+  for(const b of e.bouts){if(b.res||!b.id)continue;for(const [n,o] of [[b.a,b.b],[b.b,b.a]])out.push({n,o,id:b.id,ev:e.id,en:e.name,st,tag:b.tag,title:b.title,price:fPrice(n)})}}return out}
+function fFind(x){for(const e of D.upcoming)for(const b of e.bouts)if(b.id===x.id)return{e,b,up:true};for(const e of D.past)for(const b of e.bouts)if(b.id===x.id)return{e,b,up:false};return null}
+function fLocked(x){const f=fFind(x);if(!f)return false;if(f.up&&f.b.res&&f.b.res.cancelled)return false;return !f.up||started(evFirst(f.e))}
+function fScore(x){const f=fFind(x);
+ if(!f)return started(x.st)?{st:'done',pts:0,lines:[['Result not found',0]]}:{st:'off',pts:0,lines:[]};
+ const {e,b,up}=f;let w,m,r,draw,nc,title,main;
+ if(up){if(!b.res)return{st:started(evFirst(e))?'live':'wait',pts:0,lines:[]};if(b.res.cancelled)return{st:'off',pts:0,lines:[]};
+  w=b.res.w;m=b.res.m||'';r=b.res.r;draw=b.res.draw;nc=b.res.nc;title=!!b.title;main=b.tag==='Main event'}
+ else{w=b.w;m=b.m||'';r=b.r;draw=b.draw;nc=b.nc;title=!!b.ti;main=e.bouts[0]===b}
+ const L=[];
+ if(nc)L.push(['No contest',0]);else if(draw)L.push(['Draw',3]);
+ else if(w===x.n){L.push(['Win',10]);const fin=/KO|TKO/i.test(m)?'KO/TKO':/sub/i.test(m)?'Submission':null;
+  if(fin){L.push([fin+' finish',8]);if(+r===1)L.push(['Round 1 finish',5]);else if(+r===2)L.push(['Round 2 finish',3])}
+  else if(!/split|majority/i.test(m))L.push(['Unanimous decision',2]);
+  if(title)L.push(['Title fight win',10]);if(main)L.push(['Main event win',3]);if((x.rk??99)>(x.ork??99))L.push(['Upset bonus',5])}
+ else L.push(['Loss',0]);
+ return{st:'done',pts:L.reduce((t,y)=>t+y[1],0),lines:L,won:w===x.n&&!draw&&!nc}}
+function fTeam(M){return fantasy[M]||{team:[],cap:null}}
+const fSpent=t=>t.team.reduce((a,x)=>a+x.price,0);
+const fTotal=t=>t.team.reduce((a,x)=>a+fScore(x).pts*(x.n===t.cap?2:1),0);
+function fSave(M){fantasy[M].at=new Date().toISOString();LS.set('hq-fantasy',fantasy);if(db)db.doc('fantasy/'+M).set(fantasy[M]).catch(()=>{})}
+function fAdd(M,id,n){const p=fPool(M).find(x=>x.id===id&&x.n===n);if(!p||started(p.st))return;const t=fantasy[M]=fTeam(M);
+ if(t.team.length>=F_SIZE||t.team.some(x=>x.id===p.id)||fSpent(t)+p.price>F_CAP)return;
+ t.team.push({n:p.n,o:p.o,id:p.id,ev:p.ev,en:p.en,st:p.st,price:p.price,rk:rkNum(p.n),ork:rkNum(p.o)});if(!t.cap)t.cap=p.n;fSave(M);renderProfile()}
+function fRemove(M,n){const t=fTeam(M),x=t.team.find(y=>y.n===n);if(!x||fLocked(x))return;t.team=t.team.filter(y=>y.n!==n);if(t.cap===n)t.cap=(t.team.find(y=>!fLocked(y))||t.team[0]||{}).n||null;fantasy[M]=t;fSave(M);renderProfile()}
+function fCap(M,n){const t=fTeam(M),x=t.team.find(y=>y.n===n),c=t.team.find(y=>y.n===t.cap);if(!x||fLocked(x)||(c&&fLocked(c)))return;t.cap=n;fSave(M);renderProfile()}
+const shortEvN=n=>n.replace(/^UFC Fight Night: /,'UFC FN: ');
+function renderFantasy(){const now=sydMonth(new Date().toISOString());
+ const months=new Set([now,...Object.keys(fantasy).filter(k=>fantasy[k].team&&fantasy[k].team.length)]);
+ const nxt=D.upcoming.map(evMonth).filter(m=>m>now).sort()[0];if(nxt)months.add(nxt);
+ if(!fMonth||!months.has(fMonth))fMonth=now;const M=fMonth,t=fTeam(M),left=F_CAP-fSpent(t),total=fTotal(t),past=M<now;
+ const full=t.team.length>=F_SIZE,taken=new Set(t.team.map(x=>x.id));
+ const capLocked=(()=>{const c=t.team.find(y=>y.n===t.cap);return c&&fLocked(c)})();
+ const slot=x=>{const sc=fScore(x),cap=x.n===t.cap,lk=fLocked(x),pts=sc.pts*(cap?2:1);
+  const stt=sc.st==='wait'?`Fights ${x.st?esc(fmtDay(x.st)):'date TBC'}`:sc.st==='live'?'Fighting now…':sc.st==='off'?'<span class="bad">Fight cancelled. Swap them out.</span>':sc.won?'<span class="good">Won</span>':esc(sc.lines[0]?sc.lines[0][0]:'');
+  return`<div class="fslot ${cap?'cap':''}">${rav(x.n)}<div class="fsi"><b>${esc(x.n)}${cap?' <i class="cbadge">C</i>':''}</b><small>vs ${esc(x.o)} · ${esc(shortEvN(x.en))}</small><small>${stt} · $${x.price}</small>
+   ${sc.st==='done'&&sc.lines.length?`<div class="flines">${sc.lines.map(([k,v])=>`<span>${esc(k)}${v?' +'+v:''}</span>`).join('')}${cap&&sc.pts?'<span>Captain ×2</span>':''}</div>`:''}</div>
+   <div class="fsr"><b class="fpts">${pts}</b><small>pts</small>${lk?'<small>🔒 Locked</small>':`${cap?'':`<button class="lnk" data-fcap="${esc(x.n)}" ${capLocked?'disabled':''}>Make captain</button>`}<button class="lnk" data-frm="${esc(x.n)}">Remove</button>`}</div></div>`};
+ const pool=past?[]:fPool(M).filter(p=>!started(p.st));
+ const evs=[];for(const p of pool){let g=evs.find(z=>z.ev===p.ev);if(!g){g={ev:p.ev,en:p.en,st:p.st,bouts:new Map()};evs.push(g)}if(!g.bouts.has(p.id))g.bouts.set(p.id,[]);g.bouts.get(p.id).push(p)}
+ const q=fQ.trim().toLowerCase();
+ const pk=p=>{const dis=full||taken.has(p.id)||p.price>left;return`<button class="fpk" data-fadd="${esc(p.n)}" data-fid="${esc(p.id)}" ${dis?'disabled':''}><span>${esc(p.n)}</span><b>$${p.price}</b></button>`};
+ const poolHtml=evs.map(g=>{const rows=[...g.bouts.values()].filter(ps=>!q||ps.some(p=>p.n.toLowerCase().includes(q)));if(!rows.length)return'';
+  return`<div class="fev"><h4>${esc(shortEvN(g.en))} <small>${g.st?esc(fmtDay(g.st)):'Date TBC'}</small></h4>${rows.map(ps=>`<div class="fpr">${pk(ps[0])}<span class="note">vs</span>${pk(ps[1])}</div>`).join('')}</div>`}).join('')||'<p class="note">No fighters match that search.</p>';
+ const hist=[...months].filter(k=>fantasy[k]&&fantasy[k].team&&fantasy[k].team.length).sort().reverse();
+ $('#v-profile').innerHTML=`<div class="fwrap">${back}<h2>Fantasy UFC</h2><p class="lede">Pick 5 fighters who fight this month, spending no more than $100. Your captain scores double. Points land as the results come in.</p>
+ <div class="chips">${[...months].sort().map(k=>`<button class="chip" data-fm="${k}" aria-pressed="${k===M}">${esc(monthName(k))}${k===now?' · now':''}</button>`).join('')}</div>
+ <div class="fhead"><div><b>${total}</b><small>points</small></div><div><b>$${left}</b><small>budget left</small></div><div><b>${t.team.length}/${F_SIZE}</b><small>fighters</small></div></div>
+ <section class="pbox"><h3>Your team · ${esc(monthName(M))}</h3>${t.team.length?t.team.map(slot).join(''):''}${past?'':Array.from({length:F_SIZE-t.team.length},()=>'<div class="fslot empty">Empty slot. Add a fighter below.</div>').join('')}</section>
+ ${past?'':pool.length?`<section class="pbox"><h3>Add fighters</h3><p class="note" style="margin-top:0">Prices: champion $30 · ranked #1-3 $26 · #4-7 $22 · #8-11 $18 · #12-15 $15 · unranked $10. A fighter locks when their event starts.</p>
+  <div class="search light"><input id="fq" type="text" autocomplete="off" placeholder="Search fighters…" value="${esc(fQ)}" aria-label="Search fighters"></div><div id="fpool">${poolHtml}</div></section>`
+  :'<section class="pbox"><p class="note" style="margin:0">There are no more fights left to pick this month. Check next month.</p></section>'}
+ <details class="pbox fhow"><summary><b>How scoring works</b></summary><table class="ftab">
+  <tr><td>Win</td><td>+10</td></tr><tr><td>Win by KO/TKO or submission</td><td>+8</td></tr><tr><td>Finish in round 1 / round 2</td><td>+5 / +3</td></tr><tr><td>Win by unanimous decision</td><td>+2</td></tr>
+  <tr><td>Win a title fight</td><td>+10</td></tr><tr><td>Win the main event</td><td>+3</td></tr><tr><td>Upset: beat a higher-ranked fighter</td><td>+5</td></tr><tr><td>Draw</td><td>+3</td></tr><tr><td>Loss or no contest</td><td>0</td></tr><tr><td>Captain</td><td>×2</td></tr></table>
+  <p class="note">You can swap fighters and change your captain until their event starts. If a fight gets cancelled, that fighter unlocks so you can swap them.</p></details>
+ ${hist.length?`<section class="pbox"><h3>Your months</h3><div class="pse">${hist.map(k=>`<div><span>${esc(monthName(k))}</span><b>${fTotal(fantasy[k])} pts</b></div>`).join('')}</div></section>`:''}</div>`;
+ const fq=$('#fq');if(fq)fq.oninput=()=>{fQ=fq.value;const pos=fq.selectionStart;renderFantasy();const n=$('#fq');if(n){n.focus();try{n.setSelectionRange(pos,pos)}catch{}}}}
 let favEdit=false,pfSub='',h2h=[null,null];
 const TIERS=[[0,'Rookie'],[5,'Prospect'],[15,'Contender'],[30,'Title challenger'],[50,'Champion']];
 function tierOf(n){let t=0;TIERS.forEach((x,i)=>{if(n>=x[0])t=i});return{i:t,name:TIERS[t][1],next:TIERS[t+1]}}
@@ -1100,7 +1222,7 @@ function pfBand(){const g=gradePicks(),t=tierOf(g.right),acc=g.right+g.wrong?Mat
  <div class="tier"><div class="tn"><span>${esc(t.name)}</span><span>${t.next?esc(t.next[1])+' at '+t.next[0]+' right':'Top rank!'}</span></div><div class="bar"><i style="width:${Math.max(3,prog)}%"></i></div></div></div></div>`}
 function renderProfile(){
  const sub=pfSub;$('#pfband').hidden=!!sub;
- if(sub==='picks')return renderPicksPage();if(sub==='photos')return renderPhotosPage();if(sub==='h2h')return renderH2H();if(sub==='watch')return renderWatch();
+ if(sub==='picks')return renderPicksPage();if(sub==='photos')return renderPhotosPage();if(sub==='h2h')return renderH2H();if(sub==='watch')return renderWatch();if(sub==='fantasy')return renderFantasy();
  $('#pfband').innerHTML=pfBand();$('#editme').onclick=editProfile;
  const favs=prof.favs||D.favourites,g=gradePicks();
  const upcomingFav=[];for(const e of liveEvents())for(const b of e.bouts){const f=[b.a,b.b].filter(n=>favs.includes(n));if(f.length)upcomingFav.push({e,b,f})}
@@ -1124,6 +1246,7 @@ function renderProfile(){
  </div>
  <h2 style="margin-top:28px">More for you</h2>
  <div class="tools">
+  <a class="tool" href="#fantasy"><span class="ti">🏆</span><b>Fantasy UFC</b><small>${(()=>{const k=sydMonth(new Date().toISOString()),t=fantasy[k];return t&&t.team&&t.team.length?`${esc(monthName(k))}: ${fTotal(t)} pts with ${t.team.length} of 5 fighters`:"Pick 5 fighters for the month and score points as they fight."})()}</small></a>
   <a class="tool" href="#h2h"><span class="ti">⚔️</span><b>Head-to-head</b><small>Put any two fighters side by side and compare them.</small></a>
   <a class="tool" href="#watch"><span class="ti">📼</span><b>Watchlist</b><small>${ws.length?`${ws.filter(x=>x[1].w).length} of ${ws.length} classic fights watched`:'Save classic fights to watch and tick them off.'}</small></a>
   <a class="tool" href="#photos"><span class="ti">📸</span><b>Fighter photos</b><small>${ph} of ${allNames().length} fighters have a photo. Add more in bulk.</small></a>
@@ -1219,8 +1342,8 @@ function show(){
  const fn=h.startsWith('f-')?nameFromSlug(h.slice(2)):null;
  if(fn)page='fighter';else if(h.startsWith('e-'))page='event';
  else if(h==='past'||h==='classics'||h==='results')page='results';
- else if(['picks','photos','h2h','watch'].includes(h))page='profile';
- else if(h==='titles')page='rankings';
+ else if(['picks','photos','h2h','watch','fantasy'].includes(h))page='profile';
+ else if(h==='titles'||h==='records')page='rankings';
  else if(PAGES.includes(h))page=h;
  for(const p of PAGES)$('#pg-'+p).hidden=p!==page;
  const cur=page==='event'?'upcoming':page==='results'?'past':page;
@@ -1228,8 +1351,8 @@ function show(){
  if(page==='fighter'){if(show.last!==fn){fpTab='overview';window.scrollTo(0,0)}show.last=fn;renderFighterPage(fn)}else{if(show.last!==h)window.scrollTo(0,0);show.last=h}
  if(page==='event')renderEvent(h.slice(2));
  if(page==='results'){const rv=h==='classics'?'classics':'past';$('#v-past').hidden=rv!=='past';$('#v-classics').hidden=rv!=='classics';document.querySelectorAll('#resnav .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.go===rv))}
- if(page==='rankings'){const t=h==='titles';$('#v-rankings').hidden=t;$('#v-titles').hidden=!t;if(t)renderTitles();document.querySelectorAll('#rknav .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.go===(t?'titles':'rankings')))}
- if(page==='profile'){pfSub=['picks','photos','h2h','watch'].includes(h)?h:'';renderProfile()}
+ if(page==='rankings'){const t=h==='titles',rc=h==='records';$('#v-rankings').hidden=t||rc;$('#v-titles').hidden=!t;$('#v-records').hidden=!rc;if(t)renderTitles();if(rc)renderRecords();document.querySelectorAll('#rknav .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.go===(t?'titles':rc?'records':'rankings')))}
+ if(page==='profile'){pfSub=['picks','photos','h2h','watch','fantasy'].includes(h)?h:'';renderProfile()}
 }
 function renderAll(){SIDX=null;renderHome();renderRankings();renderUpcoming();renderNews();renderPast();renderClassics();show();
  $('#foot').innerHTML=`Data updated ${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(D.updated)))} (Sydney) and refreshed automatically every day. Fighter photos are ones you add yourself on each full profile. Sources: ${D.sources.map(s=>`<a href="${esc(safeUrl(s.u))}" target="_blank" rel="noopener">${esc(s.n)}</a>`).join(' · ')}, plus the outlets linked on each story.`}
@@ -1240,6 +1363,11 @@ document.addEventListener('click',e=>{
  if(t.dataset.go){location.hash=t.dataset.go;return}
  if(t.dataset.uf){upFilter=t.dataset.uf;renderUpcoming();return}
  if(t.dataset.div){div=t.dataset.div;renderRankings();return}
+ if(t.dataset.rky!==undefined){rkYear=+t.dataset.rky;renderRankings();return}
+ if(t.dataset.fm){fMonth=t.dataset.fm;renderProfile();return}
+ if(t.dataset.fadd){fAdd(fMonth,t.dataset.fid,t.dataset.fadd);return}
+ if(t.dataset.frm){fRemove(fMonth,t.dataset.frm);return}
+ if(t.dataset.fcap){fCap(fMonth,t.dataset.fcap);return}
  if(t.dataset.tag){newsTag=t.dataset.tag;renderNews();return}
  if(t.dataset.fptab){fpTab=t.dataset.fptab;show();return}
  if(t.dataset.f){openFighter(t.dataset.f);return}
@@ -1258,7 +1386,7 @@ document.addEventListener('change',e=>{if(e.target.id==='pm'||e.target.id==='pt'
 window.addEventListener('hashchange',show);
 
 /* ---------- boot ---------- */
-picks=LS.get('hq-picks')||{};const lp=LS.get('hq-prof');if(lp)prof=cleanProf(lp);
+picks=LS.get('hq-picks')||{};fantasy=LS.get('hq-fantasy')||{};const lp=LS.get('hq-prof');if(lp)prof=cleanProf(lp);
 storeNote='Saved on this device. Sign in to sync.';
 bindSearch();
 function eventWindowNow(){if(!D)return false;const now=Date.now();return D.upcoming.some(e=>{if(e.live)return true;const ts=e.times.map(t=>new Date(t.utc).getTime());if(!ts.length)return false;const m=new Date(evStart(e)).getTime();return now>Math.min(...ts)-36e5&&now<m+8*36e5})}
@@ -1349,7 +1477,8 @@ function bindNotif(){const a=$('#non');if(a)a.onclick=notifOn;const t=$('#ntest'
   try{await sb.from('fhq_push').update({prefs:p,updated_at:new Date().toISOString()}).eq('endpoint',NOTIF.sub.endpoint)}catch{}})}
 async function loadCloud(){
  db=mkDb();assets=mkAssets();storeNote='Syncing…';
- try{const [ps,pk,pf]=await Promise.all([db.collection('photos').get(),db.collection('picks').get(),db.doc('profile/main').get()]);
+ try{const [ps,pk,pf,fz]=await Promise.all([db.collection('photos').get(),db.collection('picks').get(),db.doc('profile/main').get(),db.collection('fantasy').get().catch(()=>({docs:[]}))]);
+  const fr={};fz.docs.forEach(x=>{const v=x.data();if(v&&Array.isArray(v.team))fr[x.id]=v});for(const [k,v] of Object.entries(fantasy))if(!fr[k]&&v&&v.team&&v.team.length){fr[k]=v;db.doc('fantasy/'+k).set(v).catch(()=>{})}fantasy=fr;LS.set('hq-fantasy',fantasy);
   photos={};cuts={};ps.docs.forEach(x=>{const v=x.data();if(v&&typeof v.id==='string'){photos[x.id]=v.id;cuts[x.id]=v.cut===true}});
   const remote={};pk.docs.forEach(x=>remote[x.id]=x.data());
   // first sign-in on this device: send up any picks made before signing in

@@ -14882,5 +14882,3384 @@
    "born": "1992-05-04",
    "stance": "Southpaw"
   }
+ },
+ "rankHistory": [
+  {
+   "year": 2025,
+   "asOf": "2025-12-16",
+   "p4p": [
+    [
+     1,
+     "Islam Makhachev"
+    ],
+    [
+     2,
+     "Ilia Topuria"
+    ],
+    [
+     3,
+     "Khamzat Chimaev"
+    ],
+    [
+     4,
+     "Alex Pereira"
+    ],
+    [
+     5,
+     "Alexander Volkanovski"
+    ],
+    [
+     6,
+     "Petr Yan"
+    ],
+    [
+     7,
+     "Merab Dvalishvili"
+    ],
+    [
+     8,
+     "Tom Aspinall"
+    ],
+    [
+     9,
+     "Alexandre Pantoja"
+    ],
+    [
+     10,
+     "Max Holloway"
+    ],
+    [
+     11,
+     "Dricus Du Plessis"
+    ],
+    [
+     12,
+     "Joshua Van"
+    ],
+    [
+     13,
+     "Magomed Ankalaev"
+    ],
+    [
+     14,
+     "Jack Della Maddalena"
+    ],
+    [
+     15,
+     "Arman Tsarukyan"
+    ]
+   ],
+   "div": {
+    "flw": {
+     "champ": "Joshua Van",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Alexandre Pantoja"
+      ],
+      [
+       2,
+       "Manel Kape"
+      ],
+      [
+       3,
+       "Tatsuro Taira"
+      ],
+      [
+       4,
+       "Brandon Royval"
+      ],
+      [
+       5,
+       "Brandon Moreno"
+      ],
+      [
+       6,
+       "Amir Albazi"
+      ],
+      [
+       7,
+       "Asu Almabayev"
+      ],
+      [
+       8,
+       "Kyoji Horiguchi"
+      ],
+      [
+       9,
+       "Tim Elliott"
+      ],
+      [
+       10,
+       "Steve Erceg"
+      ],
+      [
+       11,
+       "Alex Perez"
+      ],
+      [
+       12,
+       "Tagir Ulanbekov"
+      ],
+      [
+       13,
+       "Charles Johnson"
+      ],
+      [
+       14,
+       "Bruno Silva"
+      ],
+      [
+       15,
+       "Lone'er Kavanagh"
+      ]
+     ]
+    },
+    "bw": {
+     "champ": "Petr Yan",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Merab Dvalishvili"
+      ],
+      [
+       2,
+       "Umar Nurmagomedov"
+      ],
+      [
+       3,
+       "Sean O'Malley"
+      ],
+      [
+       4,
+       "Cory Sandhagen"
+      ],
+      [
+       5,
+       "Song Yadong"
+      ],
+      [
+       6,
+       "Deiveson Figueiredo"
+      ],
+      [
+       7,
+       "Aiemann Zahabi"
+      ],
+      [
+       8,
+       "Marlon Vera"
+      ],
+      [
+       9,
+       "Mario Bautista"
+      ],
+      [
+       10,
+       "David Martinez"
+      ],
+      [
+       11,
+       "Payton Talbott"
+      ],
+      [
+       12,
+       "Rob Font"
+      ],
+      [
+       13,
+       "Vinicius Oliveira"
+      ],
+      [
+       14,
+       "Kyler Phillips"
+      ],
+      [
+       15,
+       "Montel Jackson"
+      ]
+     ]
+    },
+    "fw": {
+     "champ": "Alexander Volkanovski",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Movsar Evloev"
+      ],
+      [
+       2,
+       "Diego Lopes"
+      ],
+      [
+       3,
+       "Yair Rodriguez"
+      ],
+      [
+       4,
+       "Lerone Murphy"
+      ],
+      [
+       5,
+       "Aljamain Sterling"
+      ],
+      [
+       6,
+       "Arnold Allen"
+      ],
+      [
+       7,
+       "Youssef Zalal"
+      ],
+      [
+       8,
+       "Steve Garcia"
+      ],
+      [
+       9,
+       "Brian Ortega"
+      ],
+      [
+       10,
+       "Jean Silva"
+      ],
+      [
+       11,
+       "Josh Emmett"
+      ],
+      [
+       12,
+       "Patricio Pitbull"
+      ],
+      [
+       13,
+       "Kevin Vallejos"
+      ],
+      [
+       14,
+       "Dan Ige"
+      ],
+      [
+       15,
+       "David Onama"
+      ]
+     ]
+    },
+    "lw": {
+     "champ": "Ilia Topuria",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Arman Tsarukyan"
+      ],
+      [
+       2,
+       "Charles Oliveira"
+      ],
+      [
+       3,
+       "Max Holloway"
+      ],
+      [
+       4,
+       "Justin Gaethje"
+      ],
+      [
+       5,
+       "Paddy Pimblett"
+      ],
+      [
+       6,
+       "Dan Hooker"
+      ],
+      [
+       7,
+       "Mateusz Gamrot"
+      ],
+      [
+       8,
+       "Benoit Saint Denis"
+      ],
+      [
+       9,
+       "Rafael Fiziev"
+      ],
+      [
+       10,
+       "Renato Moicano"
+      ],
+      [
+       11,
+       "Beneil Dariush"
+      ],
+      [
+       12,
+       "Michael Chandler"
+      ],
+      [
+       13,
+       "Manuel Torres"
+      ],
+      [
+       14,
+       "Mauricio Ruffy"
+      ],
+      [
+       15,
+       "Fares Ziam"
+      ]
+     ]
+    },
+    "ww": {
+     "champ": "Islam Makhachev",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Jack Della Maddalena"
+      ],
+      [
+       2,
+       "Shavkat Rakhmonov"
+      ],
+      [
+       3,
+       "Ian Machado Garry"
+      ],
+      [
+       4,
+       "Michael Morales"
+      ],
+      [
+       5,
+       "Belal Muhammad"
+      ],
+      [
+       6,
+       "Carlos Prates"
+      ],
+      [
+       7,
+       "Sean Brady"
+      ],
+      [
+       8,
+       "Kamaru Usman"
+      ],
+      [
+       9,
+       "Leon Edwards"
+      ],
+      [
+       10,
+       "Joaquin Buckley"
+      ],
+      [
+       11,
+       "Gabriel Bonfim"
+      ],
+      [
+       12,
+       "Gilbert Burns"
+      ],
+      [
+       13,
+       "Geoff Neal"
+      ],
+      [
+       14,
+       "Colby Covington"
+      ],
+      [
+       15,
+       "Daniel Rodriguez"
+      ]
+     ]
+    },
+    "mw": {
+     "champ": "Khamzat Chimaev",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Dricus Du Plessis"
+      ],
+      [
+       2,
+       "Nassourdine Imavov"
+      ],
+      [
+       3,
+       "Sean Strickland"
+      ],
+      [
+       4,
+       "Anthony Hernandez"
+      ],
+      [
+       5,
+       "Brendan Allen"
+      ],
+      [
+       6,
+       "Israel Adesanya"
+      ],
+      [
+       7,
+       "Caio Borralho"
+      ],
+      [
+       8,
+       "Reinier de Ridder"
+      ],
+      [
+       9,
+       "Robert Whittaker"
+      ],
+      [
+       10,
+       "Jared Cannonier"
+      ],
+      [
+       10,
+       "Michael Page"
+      ],
+      [
+       12,
+       "Roman Dolidze"
+      ],
+      [
+       13,
+       "Paulo Costa"
+      ],
+      [
+       14,
+       "Gregory Rodrigues"
+      ],
+      [
+       15,
+       "Joe Pyfer"
+      ]
+     ]
+    },
+    "lhw": {
+     "champ": "Alex Pereira",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Jiri Prochazka"
+      ],
+      [
+       2,
+       "Magomed Ankalaev"
+      ],
+      [
+       3,
+       "Carlos Ulberg"
+      ],
+      [
+       4,
+       "Khalil Rountree Jr."
+      ],
+      [
+       5,
+       "Jan Blachowicz"
+      ],
+      [
+       6,
+       "Azamat Murzakanov"
+      ],
+      [
+       7,
+       "Jamahal Hill"
+      ],
+      [
+       8,
+       "Volkan Oezdemir"
+      ],
+      [
+       9,
+       "Dominick Reyes"
+      ],
+      [
+       10,
+       "Bogdan Guskov"
+      ],
+      [
+       11,
+       "Aleksandar Rakic"
+      ],
+      [
+       12,
+       "Johnny Walker"
+      ],
+      [
+       13,
+       "Nikita Krylov"
+      ],
+      [
+       14,
+       "Zhang Mingyang"
+      ],
+      [
+       15,
+       "Alonzo Menifield"
+      ]
+     ]
+    },
+    "hw": {
+     "champ": "Tom Aspinall",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Ciryl Gane"
+      ],
+      [
+       2,
+       "Alexander Volkov"
+      ],
+      [
+       3,
+       "Sergei Pavlovich"
+      ],
+      [
+       4,
+       "Curtis Blaydes"
+      ],
+      [
+       5,
+       "Waldo Cortes Acosta"
+      ],
+      [
+       6,
+       "Jailton Almeida"
+      ],
+      [
+       7,
+       "Serghei Spivac"
+      ],
+      [
+       8,
+       "Derrick Lewis"
+      ],
+      [
+       9,
+       "Ante Delija"
+      ],
+      [
+       10,
+       "Marcin Tybura"
+      ],
+      [
+       11,
+       "Shamil Gaziev"
+      ],
+      [
+       12,
+       "Tai Tuivasa"
+      ],
+      [
+       13,
+       "Mick Parkin"
+      ],
+      [
+       14,
+       "Valter Walker"
+      ],
+      [
+       15,
+       "Tallison Teixeira"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "year": 2024,
+   "asOf": "2024-12-17",
+   "p4p": [
+    [
+     1,
+     "Islam Makhachev"
+    ],
+    [
+     2,
+     "Jon Jones"
+    ],
+    [
+     3,
+     "Alex Pereira"
+    ],
+    [
+     4,
+     "Ilia Topuria"
+    ],
+    [
+     5,
+     "Belal Muhammad"
+    ],
+    [
+     6,
+     "Dricus Du Plessis"
+    ],
+    [
+     7,
+     "Merab Dvalishvili"
+    ],
+    [
+     8,
+     "Tom Aspinall"
+    ],
+    [
+     9,
+     "Alexandre Pantoja"
+    ],
+    [
+     9,
+     "Leon Edwards"
+    ],
+    [
+     11,
+     "Alexander Volkanovski"
+    ],
+    [
+     12,
+     "Max Holloway"
+    ],
+    [
+     13,
+     "Sean O'Malley"
+    ],
+    [
+     14,
+     "Sean Strickland"
+    ],
+    [
+     15,
+     "Charles Oliveira"
+    ]
+   ],
+   "div": {
+    "flw": {
+     "champ": "Alexandre Pantoja",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Brandon Royval"
+      ],
+      [
+       2,
+       "Brandon Moreno"
+      ],
+      [
+       3,
+       "Amir Albazi"
+      ],
+      [
+       4,
+       "Kai Kara-France"
+      ],
+      [
+       5,
+       "Tatsuro Taira"
+      ],
+      [
+       6,
+       "Manel Kape"
+      ],
+      [
+       7,
+       "Alex Perez"
+      ],
+      [
+       8,
+       "Asu Almabayev"
+      ],
+      [
+       9,
+       "Steve Erceg"
+      ],
+      [
+       10,
+       "Tim Elliott"
+      ],
+      [
+       11,
+       "Tagir Ulanbekov"
+      ],
+      [
+       12,
+       "Charles Johnson"
+      ],
+      [
+       13,
+       "Bruno Silva"
+      ],
+      [
+       14,
+       "Kai Asakura"
+      ],
+      [
+       15,
+       "Joshua Van"
+      ]
+     ]
+    },
+    "bw": {
+     "champ": "Merab Dvalishvili",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Sean O'Malley"
+      ],
+      [
+       2,
+       "Umar Nurmagomedov"
+      ],
+      [
+       3,
+       "Petr Yan"
+      ],
+      [
+       4,
+       "Cory Sandhagen"
+      ],
+      [
+       5,
+       "Deiveson Figueiredo"
+      ],
+      [
+       6,
+       "Marlon Vera"
+      ],
+      [
+       7,
+       "Henry Cejudo"
+      ],
+      [
+       8,
+       "Song Yadong"
+      ],
+      [
+       9,
+       "Rob Font"
+      ],
+      [
+       10,
+       "Mario Bautista"
+      ],
+      [
+       11,
+       "Jose Aldo"
+      ],
+      [
+       12,
+       "Kyler Phillips"
+      ],
+      [
+       13,
+       "Aiemann Zahabi"
+      ],
+      [
+       14,
+       "Marcus McGhee"
+      ],
+      [
+       15,
+       "Montel Jackson"
+      ]
+     ]
+    },
+    "fw": {
+     "champ": "Ilia Topuria",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Alexander Volkanovski"
+      ],
+      [
+       2,
+       "Max Holloway"
+      ],
+      [
+       3,
+       "Diego Lopes"
+      ],
+      [
+       4,
+       "Movsar Evloev"
+      ],
+      [
+       5,
+       "Yair Rodriguez"
+      ],
+      [
+       6,
+       "Brian Ortega"
+      ],
+      [
+       7,
+       "Arnold Allen"
+      ],
+      [
+       8,
+       "Josh Emmett"
+      ],
+      [
+       9,
+       "Aljamain Sterling"
+      ],
+      [
+       10,
+       "Calvin Kattar"
+      ],
+      [
+       11,
+       "Lerone Murphy"
+      ],
+      [
+       12,
+       "Giga Chikadze"
+      ],
+      [
+       13,
+       "Bryce Mitchell"
+      ],
+      [
+       14,
+       "Dan Ige"
+      ],
+      [
+       15,
+       "Edson Barboza"
+      ]
+     ]
+    },
+    "lw": {
+     "champ": "Islam Makhachev",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Arman Tsarukyan"
+      ],
+      [
+       2,
+       "Charles Oliveira"
+      ],
+      [
+       3,
+       "Justin Gaethje"
+      ],
+      [
+       4,
+       "Dustin Poirier"
+      ],
+      [
+       5,
+       "Max Holloway"
+      ],
+      [
+       6,
+       "Dan Hooker"
+      ],
+      [
+       7,
+       "Michael Chandler"
+      ],
+      [
+       8,
+       "Mateusz Gamrot"
+      ],
+      [
+       9,
+       "Beneil Dariush"
+      ],
+      [
+       10,
+       "Renato Moicano"
+      ],
+      [
+       11,
+       "Rafael Fiziev"
+      ],
+      [
+       12,
+       "Benoit Saint Denis"
+      ],
+      [
+       13,
+       "Paddy Pimblett"
+      ],
+      [
+       14,
+       "Jalin Turner"
+      ],
+      [
+       15,
+       "Joel Álvarez"
+      ]
+     ]
+    },
+    "ww": {
+     "champ": "Belal Muhammad",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Leon Edwards"
+      ],
+      [
+       2,
+       "Shavkat Rakhmonov"
+      ],
+      [
+       3,
+       "Kamaru Usman"
+      ],
+      [
+       4,
+       "Jack Della Maddalena"
+      ],
+      [
+       5,
+       "Sean Brady"
+      ],
+      [
+       6,
+       "Joaquin Buckley"
+      ],
+      [
+       7,
+       "Ian Machado Garry"
+      ],
+      [
+       8,
+       "Gilbert Burns"
+      ],
+      [
+       9,
+       "Colby Covington"
+      ],
+      [
+       10,
+       "Geoff Neal"
+      ],
+      [
+       11,
+       "Stephen Thompson"
+      ],
+      [
+       12,
+       "Michael Morales"
+      ],
+      [
+       13,
+       "Carlos Prates"
+      ],
+      [
+       14,
+       "Vicente Luque"
+      ],
+      [
+       15,
+       "Michael Page"
+      ]
+     ]
+    },
+    "mw": {
+     "champ": "Dricus Du Plessis",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Sean Strickland"
+      ],
+      [
+       2,
+       "Israel Adesanya"
+      ],
+      [
+       3,
+       "Khamzat Chimaev"
+      ],
+      [
+       4,
+       "Robert Whittaker"
+      ],
+      [
+       5,
+       "Nassourdine Imavov"
+      ],
+      [
+       6,
+       "Caio Borralho"
+      ],
+      [
+       7,
+       "Marvin Vettori"
+      ],
+      [
+       8,
+       "Jared Cannonier"
+      ],
+      [
+       9,
+       "Brendan Allen"
+      ],
+      [
+       10,
+       "Roman Dolidze"
+      ],
+      [
+       11,
+       "Paulo Costa"
+      ],
+      [
+       12,
+       "Jack Hermansson"
+      ],
+      [
+       13,
+       "Anthony Hernandez"
+      ],
+      [
+       14,
+       "Shara Magomedov"
+      ],
+      [
+       15,
+       "Michel Pereira"
+      ]
+     ]
+    },
+    "lhw": {
+     "champ": "Alex Pereira",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Magomed Ankalaev"
+      ],
+      [
+       2,
+       "Jiri Prochazka"
+      ],
+      [
+       3,
+       "Jamahal Hill"
+      ],
+      [
+       4,
+       "Jan Blachowicz"
+      ],
+      [
+       5,
+       "Aleksandar Rakic"
+      ],
+      [
+       6,
+       "Carlos Ulberg"
+      ],
+      [
+       7,
+       "Khalil Rountree Jr."
+      ],
+      [
+       8,
+       "Nikita Krylov"
+      ],
+      [
+       9,
+       "Volkan Oezdemir"
+      ],
+      [
+       10,
+       "Johnny Walker"
+      ],
+      [
+       11,
+       "Dominick Reyes"
+      ],
+      [
+       12,
+       "Azamat Murzakanov"
+      ],
+      [
+       13,
+       "Bogdan Guskov"
+      ],
+      [
+       14,
+       "Anthony Smith"
+      ],
+      [
+       15,
+       "Alonzo Menifield"
+      ]
+     ]
+    },
+    "hw": {
+     "champ": "Jon Jones",
+     "ic": "Tom Aspinall",
+     "ranked": [
+      [
+       1,
+       "Tom Aspinall"
+      ],
+      [
+       2,
+       "Ciryl Gane"
+      ],
+      [
+       3,
+       "Alexander Volkov"
+      ],
+      [
+       4,
+       "Sergei Pavlovich"
+      ],
+      [
+       5,
+       "Curtis Blaydes"
+      ],
+      [
+       6,
+       "Jailton Almeida"
+      ],
+      [
+       7,
+       "Serghei Spivac"
+      ],
+      [
+       8,
+       "Marcin Tybura"
+      ],
+      [
+       9,
+       "Jairzinho Rozenstruik"
+      ],
+      [
+       10,
+       "Derrick Lewis"
+      ],
+      [
+       11,
+       "Tai Tuivasa"
+      ],
+      [
+       12,
+       "Marcos Rogerio de Lima"
+      ],
+      [
+       13,
+       "Waldo Cortes Acosta"
+      ],
+      [
+       14,
+       "Shamil Gaziev"
+      ],
+      [
+       15,
+       "Mick Parkin"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "year": 2023,
+   "asOf": "2023-12-19",
+   "p4p": [
+    [
+     1,
+     "Islam Makhachev"
+    ],
+    [
+     2,
+     "Jon Jones"
+    ],
+    [
+     3,
+     "Alexander Volkanovski"
+    ],
+    [
+     4,
+     "Leon Edwards"
+    ],
+    [
+     5,
+     "Alex Pereira"
+    ],
+    [
+     6,
+     "Charles Oliveira"
+    ],
+    [
+     7,
+     "Sean Strickland"
+    ],
+    [
+     8,
+     "Sean O'Malley"
+    ],
+    [
+     9,
+     "Israel Adesanya"
+    ],
+    [
+     10,
+     "Alexandre Pantoja"
+    ],
+    [
+     11,
+     "Aljamain Sterling"
+    ],
+    [
+     12,
+     "Tom Aspinall"
+    ],
+    [
+     13,
+     "Max Holloway"
+    ],
+    [
+     14,
+     "Kamaru Usman"
+    ],
+    [
+     15,
+     "Jiri Prochazka"
+    ]
+   ],
+   "div": {
+    "flw": {
+     "champ": "Alexandre Pantoja",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Brandon Moreno"
+      ],
+      [
+       2,
+       "Amir Albazi"
+      ],
+      [
+       3,
+       "Brandon Royval"
+      ],
+      [
+       4,
+       "Kai Kara-France"
+      ],
+      [
+       5,
+       "Matheus Nicolau"
+      ],
+      [
+       6,
+       "Manel Kape"
+      ],
+      [
+       7,
+       "Alex Perez"
+      ],
+      [
+       8,
+       "Muhammad Mokaev"
+      ],
+      [
+       9,
+       "Matt Schnell"
+      ],
+      [
+       10,
+       "Tim Elliott"
+      ],
+      [
+       11,
+       "Tagir Ulanbekov"
+      ],
+      [
+       12,
+       "Steve Erceg"
+      ],
+      [
+       13,
+       "Sumudaerji"
+      ],
+      [
+       14,
+       "David Dvorak"
+      ],
+      [
+       15,
+       "Tatsuro Taira"
+      ]
+     ]
+    },
+    "bw": {
+     "champ": "Sean O'Malley",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Aljamain Sterling"
+      ],
+      [
+       2,
+       "Merab Dvalishvili"
+      ],
+      [
+       3,
+       "Henry Cejudo"
+      ],
+      [
+       4,
+       "Cory Sandhagen"
+      ],
+      [
+       5,
+       "Petr Yan"
+      ],
+      [
+       6,
+       "Marlon Vera"
+      ],
+      [
+       7,
+       "Song Yadong"
+      ],
+      [
+       8,
+       "Deiveson Figueiredo"
+      ],
+      [
+       9,
+       "Rob Font"
+      ],
+      [
+       10,
+       "Dominick Cruz"
+      ],
+      [
+       11,
+       "Pedro Munhoz"
+      ],
+      [
+       12,
+       "Jonathan Martinez"
+      ],
+      [
+       13,
+       "Ricky Simon"
+      ],
+      [
+       14,
+       "Umar Nurmagomedov"
+      ],
+      [
+       15,
+       "Chris Gutierrez"
+      ]
+     ]
+    },
+    "fw": {
+     "champ": "Alexander Volkanovski",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Max Holloway"
+      ],
+      [
+       2,
+       "Yair Rodriguez"
+      ],
+      [
+       3,
+       "Arnold Allen"
+      ],
+      [
+       3,
+       "Brian Ortega"
+      ],
+      [
+       5,
+       "Ilia Topuria"
+      ],
+      [
+       6,
+       "Josh Emmett"
+      ],
+      [
+       7,
+       "Calvin Kattar"
+      ],
+      [
+       8,
+       "Giga Chikadze"
+      ],
+      [
+       9,
+       "Movsar Evloev"
+      ],
+      [
+       10,
+       "Bryce Mitchell"
+      ],
+      [
+       11,
+       "Edson Barboza"
+      ],
+      [
+       12,
+       "Sodiq Yusuff"
+      ],
+      [
+       13,
+       "Dan Ige"
+      ],
+      [
+       14,
+       "Alex Caceres"
+      ],
+      [
+       15,
+       "Lerone Murphy"
+      ]
+     ]
+    },
+    "lw": {
+     "champ": "Islam Makhachev",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Charles Oliveira"
+      ],
+      [
+       2,
+       "Justin Gaethje"
+      ],
+      [
+       3,
+       "Dustin Poirier"
+      ],
+      [
+       4,
+       "Arman Tsarukyan"
+      ],
+      [
+       5,
+       "Michael Chandler"
+      ],
+      [
+       6,
+       "Mateusz Gamrot"
+      ],
+      [
+       7,
+       "Beneil Dariush"
+      ],
+      [
+       8,
+       "Rafael Fiziev"
+      ],
+      [
+       9,
+       "Dan Hooker"
+      ],
+      [
+       10,
+       "Jalin Turner"
+      ],
+      [
+       11,
+       "Rafael Dos Anjos"
+      ],
+      [
+       12,
+       "Benoit Saint Denis"
+      ],
+      [
+       13,
+       "Renato Moicano"
+      ],
+      [
+       14,
+       "King Green"
+      ],
+      [
+       15,
+       "Drew Dober"
+      ]
+     ]
+    },
+    "ww": {
+     "champ": "Leon Edwards",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Kamaru Usman"
+      ],
+      [
+       2,
+       "Belal Muhammad"
+      ],
+      [
+       3,
+       "Shavkat Rakhmonov"
+      ],
+      [
+       4,
+       "Gilbert Burns"
+      ],
+      [
+       5,
+       "Colby Covington"
+      ],
+      [
+       6,
+       "Stephen Thompson"
+      ],
+      [
+       7,
+       "Sean Brady"
+      ],
+      [
+       8,
+       "Geoff Neal"
+      ],
+      [
+       9,
+       "Vicente Luque"
+      ],
+      [
+       10,
+       "Ian Machado Garry"
+      ],
+      [
+       11,
+       "Jack Della Maddalena"
+      ],
+      [
+       12,
+       "Kevin Holland"
+      ],
+      [
+       13,
+       "Neil Magny"
+      ],
+      [
+       14,
+       "Michael Chiesa"
+      ],
+      [
+       15,
+       "Rinat Fakhretdinov"
+      ]
+     ]
+    },
+    "mw": {
+     "champ": "Sean Strickland",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Israel Adesanya"
+      ],
+      [
+       2,
+       "Dricus Du Plessis"
+      ],
+      [
+       3,
+       "Robert Whittaker"
+      ],
+      [
+       4,
+       "Jared Cannonier"
+      ],
+      [
+       5,
+       "Marvin Vettori"
+      ],
+      [
+       6,
+       "Paulo Costa"
+      ],
+      [
+       7,
+       "Roman Dolidze"
+      ],
+      [
+       8,
+       "Brendan Allen"
+      ],
+      [
+       9,
+       "Khamzat Chimaev"
+      ],
+      [
+       10,
+       "Jack Hermansson"
+      ],
+      [
+       11,
+       "Nassourdine Imavov"
+      ],
+      [
+       12,
+       "Paul Craig"
+      ],
+      [
+       13,
+       "Chris Curtis"
+      ],
+      [
+       14,
+       "Kelvin Gastelum"
+      ],
+      [
+       15,
+       "Anthony Hernandez"
+      ],
+      [
+       15,
+       "Caio Borralho"
+      ]
+     ]
+    },
+    "lhw": {
+     "champ": "Alex Pereira",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Jamahal Hill"
+      ],
+      [
+       2,
+       "Jiri Prochazka"
+      ],
+      [
+       3,
+       "Magomed Ankalaev"
+      ],
+      [
+       4,
+       "Jan Blachowicz"
+      ],
+      [
+       5,
+       "Aleksandar Rakic"
+      ],
+      [
+       6,
+       "Nikita Krylov"
+      ],
+      [
+       7,
+       "Johnny Walker"
+      ],
+      [
+       8,
+       "Khalil Rountree Jr."
+      ],
+      [
+       9,
+       "Volkan Oezdemir"
+      ],
+      [
+       10,
+       "Anthony Smith"
+      ],
+      [
+       11,
+       "Ryan Spann"
+      ],
+      [
+       12,
+       "Alonzo Menifield"
+      ],
+      [
+       13,
+       "Azamat Murzakanov"
+      ],
+      [
+       14,
+       "Dominick Reyes"
+      ],
+      [
+       15,
+       "Dustin Jacoby"
+      ]
+     ]
+    },
+    "hw": {
+     "champ": "Jon Jones",
+     "ic": "Tom Aspinall",
+     "ranked": [
+      [
+       1,
+       "Tom Aspinall"
+      ],
+      [
+       2,
+       "Ciryl Gane"
+      ],
+      [
+       3,
+       "Sergei Pavlovich"
+      ],
+      [
+       4,
+       "Stipe Miocic"
+      ],
+      [
+       5,
+       "Curtis Blaydes"
+      ],
+      [
+       6,
+       "Alexander Volkov"
+      ],
+      [
+       7,
+       "Jailton Almeida"
+      ],
+      [
+       8,
+       "Serghei Spivac"
+      ],
+      [
+       9,
+       "Tai Tuivasa"
+      ],
+      [
+       10,
+       "Marcin Tybura"
+      ],
+      [
+       10,
+       "Derrick Lewis"
+      ],
+      [
+       12,
+       "Jairzinho Rozenstruik"
+      ],
+      [
+       13,
+       "Alexander Romanov"
+      ],
+      [
+       14,
+       "Marcos Rogerio de Lima"
+      ],
+      [
+       15,
+       "Rodrigo Nascimento"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "year": 2022,
+   "asOf": "2022-12-19",
+   "p4p": [
+    [
+     1,
+     "Alexander Volkanovski"
+    ],
+    [
+     2,
+     "Islam Makhachev"
+    ],
+    [
+     3,
+     "Leon Edwards"
+    ],
+    [
+     4,
+     "Kamaru Usman"
+    ],
+    [
+     5,
+     "Francis Ngannou"
+    ],
+    [
+     6,
+     "Israel Adesanya"
+    ],
+    [
+     7,
+     "Charles Oliveira"
+    ],
+    [
+     8,
+     "Alex Pereira"
+    ],
+    [
+     9,
+     "Aljamain Sterling"
+    ],
+    [
+     10,
+     "Jiri Prochazka"
+    ],
+    [
+     11,
+     "Dustin Poirier"
+    ],
+    [
+     12,
+     "Deiveson Figueiredo"
+    ],
+    [
+     13,
+     "Jon Jones"
+    ],
+    [
+     14,
+     "Max Holloway"
+    ],
+    [
+     15,
+     "Brandon Moreno"
+    ]
+   ],
+   "div": {
+    "flw": {
+     "champ": "Deiveson Figueiredo",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Brandon Moreno"
+      ],
+      [
+       2,
+       "Alexandre Pantoja"
+      ],
+      [
+       3,
+       "Kai Kara-France"
+      ],
+      [
+       4,
+       "Brandon Royval"
+      ],
+      [
+       5,
+       "Matheus Nicolau"
+      ],
+      [
+       6,
+       "Alex Perez"
+      ],
+      [
+       7,
+       "Amir Albazi"
+      ],
+      [
+       8,
+       "Matt Schnell"
+      ],
+      [
+       9,
+       "Manel Kape"
+      ],
+      [
+       10,
+       "David Dvorak"
+      ],
+      [
+       11,
+       "Tim Elliott"
+      ],
+      [
+       12,
+       "Sumudaerji"
+      ],
+      [
+       13,
+       "Jeff Molina"
+      ],
+      [
+       14,
+       "Muhammad Mokaev"
+      ],
+      [
+       15,
+       "Tagir Ulanbekov"
+      ]
+     ]
+    },
+    "bw": {
+     "champ": "Aljamain Sterling",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Sean O'Malley"
+      ],
+      [
+       2,
+       "Petr Yan"
+      ],
+      [
+       3,
+       "Merab Dvalishvili"
+      ],
+      [
+       4,
+       "Marlon Vera"
+      ],
+      [
+       5,
+       "Cory Sandhagen"
+      ],
+      [
+       6,
+       "Rob Font"
+      ],
+      [
+       7,
+       "Dominick Cruz"
+      ],
+      [
+       8,
+       "Song Yadong"
+      ],
+      [
+       9,
+       "Pedro Munhoz"
+      ],
+      [
+       10,
+       "Ricky Simon"
+      ],
+      [
+       11,
+       "Umar Nurmagomedov"
+      ],
+      [
+       12,
+       "Chris Gutierrez"
+      ],
+      [
+       13,
+       "Adrian Yanez"
+      ],
+      [
+       14,
+       "Jack Shore"
+      ],
+      [
+       15,
+       "Said Nurmagomedov"
+      ]
+     ]
+    },
+    "fw": {
+     "champ": "Alexander Volkanovski",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Max Holloway"
+      ],
+      [
+       2,
+       "Yair Rodriguez"
+      ],
+      [
+       3,
+       "Brian Ortega"
+      ],
+      [
+       4,
+       "Arnold Allen"
+      ],
+      [
+       5,
+       "Josh Emmett"
+      ],
+      [
+       6,
+       "Chan Sung Jung"
+      ],
+      [
+       7,
+       "Calvin Kattar"
+      ],
+      [
+       8,
+       "Giga Chikadze"
+      ],
+      [
+       9,
+       "Ilia Topuria"
+      ],
+      [
+       10,
+       "Movsar Evloev"
+      ],
+      [
+       11,
+       "Bryce Mitchell"
+      ],
+      [
+       12,
+       "Sodiq Yusuff"
+      ],
+      [
+       13,
+       "Dan Ige"
+      ],
+      [
+       14,
+       "Edson Barboza"
+      ],
+      [
+       15,
+       "Alex Caceres"
+      ]
+     ]
+    },
+    "lw": {
+     "champ": "Islam Makhachev",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Charles Oliveira"
+      ],
+      [
+       2,
+       "Dustin Poirier"
+      ],
+      [
+       3,
+       "Justin Gaethje"
+      ],
+      [
+       4,
+       "Beneil Dariush"
+      ],
+      [
+       5,
+       "Michael Chandler"
+      ],
+      [
+       6,
+       "Rafael Fiziev"
+      ],
+      [
+       7,
+       "Mateusz Gamrot"
+      ],
+      [
+       8,
+       "Rafael Dos Anjos"
+      ],
+      [
+       9,
+       "Arman Tsarukyan"
+      ],
+      [
+       10,
+       "Jalin Turner"
+      ],
+      [
+       11,
+       "Dan Hooker"
+      ],
+      [
+       12,
+       "Damir Ismagulov"
+      ],
+      [
+       13,
+       "Renato Moicano"
+      ],
+      [
+       14,
+       "Drew Dober"
+      ],
+      [
+       15,
+       "Grant Dawson"
+      ]
+     ]
+    },
+    "ww": {
+     "champ": "Leon Edwards",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Kamaru Usman"
+      ],
+      [
+       2,
+       "Colby Covington"
+      ],
+      [
+       3,
+       "Khamzat Chimaev"
+      ],
+      [
+       4,
+       "Belal Muhammad"
+      ],
+      [
+       5,
+       "Gilbert Burns"
+      ],
+      [
+       6,
+       "Stephen Thompson"
+      ],
+      [
+       7,
+       "Geoff Neal"
+      ],
+      [
+       8,
+       "Sean Brady"
+      ],
+      [
+       9,
+       "Vicente Luque"
+      ],
+      [
+       10,
+       "Shavkat Rakhmonov"
+      ],
+      [
+       11,
+       "Jorge Masvidal"
+      ],
+      [
+       12,
+       "Neil Magny"
+      ],
+      [
+       13,
+       "Michael Chiesa"
+      ],
+      [
+       14,
+       "Michel Pereira"
+      ],
+      [
+       15,
+       "Li Jingliang"
+      ]
+     ]
+    },
+    "mw": {
+     "champ": "Alex Pereira",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Israel Adesanya"
+      ],
+      [
+       2,
+       "Robert Whittaker"
+      ],
+      [
+       3,
+       "Jared Cannonier"
+      ],
+      [
+       4,
+       "Marvin Vettori"
+      ],
+      [
+       5,
+       "Derek Brunson"
+      ],
+      [
+       6,
+       "Paulo Costa"
+      ],
+      [
+       7,
+       "Sean Strickland"
+      ],
+      [
+       8,
+       "Roman Dolidze"
+      ],
+      [
+       9,
+       "Jack Hermansson"
+      ],
+      [
+       10,
+       "Dricus Du Plessis"
+      ],
+      [
+       11,
+       "Andre Muniz"
+      ],
+      [
+       12,
+       "Nassourdine Imavov"
+      ],
+      [
+       13,
+       "Kelvin Gastelum"
+      ],
+      [
+       14,
+       "Chris Curtis"
+      ],
+      [
+       15,
+       "Darren Till"
+      ]
+     ]
+    },
+    "lhw": {
+     "champ": null,
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Jiri Prochazka"
+      ],
+      [
+       2,
+       "Glover Teixeira"
+      ],
+      [
+       3,
+       "Magomed Ankalaev"
+      ],
+      [
+       4,
+       "Jan Blachowicz"
+      ],
+      [
+       5,
+       "Aleksandar Rakic"
+      ],
+      [
+       6,
+       "Anthony Smith"
+      ],
+      [
+       7,
+       "Jamahal Hill"
+      ],
+      [
+       8,
+       "Nikita Krylov"
+      ],
+      [
+       9,
+       "Paul Craig"
+      ],
+      [
+       10,
+       "Volkan Oezdemir"
+      ],
+      [
+       11,
+       "Ryan Spann"
+      ],
+      [
+       12,
+       "Johnny Walker"
+      ],
+      [
+       13,
+       "Dominick Reyes"
+      ],
+      [
+       14,
+       "Jimmy Crute"
+      ],
+      [
+       15,
+       "Khalil Rountree Jr."
+      ]
+     ]
+    },
+    "hw": {
+     "champ": "Francis Ngannou",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Ciryl Gane"
+      ],
+      [
+       2,
+       "Stipe Miocic"
+      ],
+      [
+       3,
+       "Sergei Pavlovich"
+      ],
+      [
+       4,
+       "Curtis Blaydes"
+      ],
+      [
+       5,
+       "Tai Tuivasa"
+      ],
+      [
+       6,
+       "Tom Aspinall"
+      ],
+      [
+       7,
+       "Derrick Lewis"
+      ],
+      [
+       8,
+       "Alexander Volkov"
+      ],
+      [
+       9,
+       "Jairzinho Rozenstruik"
+      ],
+      [
+       10,
+       "Marcin Tybura"
+      ],
+      [
+       11,
+       "Chris Daukaus"
+      ],
+      [
+       12,
+       "Serghei Spivac"
+      ],
+      [
+       13,
+       "Alexandr Romanov"
+      ],
+      [
+       14,
+       "Shamil Abdurakhimov"
+      ],
+      [
+       15,
+       "Blagoy Ivanov"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "year": 2021,
+   "asOf": "2021-12-20",
+   "p4p": [
+    [
+     1,
+     "Kamaru Usman"
+    ],
+    [
+     2,
+     "Alexander Volkanovski"
+    ],
+    [
+     3,
+     "Israel Adesanya"
+    ],
+    [
+     4,
+     "Francis Ngannou"
+    ],
+    [
+     5,
+     "Charles Oliveira"
+    ],
+    [
+     6,
+     "Jon Jones"
+    ],
+    [
+     7,
+     "Max Holloway"
+    ],
+    [
+     8,
+     "Dustin Poirier"
+    ],
+    [
+     9,
+     "Stipe Miocic"
+    ],
+    [
+     10,
+     "Brandon Moreno"
+    ],
+    [
+     11,
+     "Petr Yan"
+    ],
+    [
+     12,
+     "Glover Teixeira"
+    ],
+    [
+     13,
+     "Robert Whittaker"
+    ],
+    [
+     14,
+     "Jan Blachowicz"
+    ],
+    [
+     15,
+     "Ciryl Gane"
+    ]
+   ],
+   "div": {
+    "flw": {
+     "champ": "Brandon Moreno",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Deiveson Figueiredo"
+      ],
+      [
+       2,
+       "Askar Askarov"
+      ],
+      [
+       3,
+       "Alexandre Pantoja"
+      ],
+      [
+       4,
+       "Alex Perez"
+      ],
+      [
+       5,
+       "Brandon Royval"
+      ],
+      [
+       6,
+       "Kai Kara-France"
+      ],
+      [
+       7,
+       "Rogerio Bontorin"
+      ],
+      [
+       8,
+       "Matheus Nicolau"
+      ],
+      [
+       9,
+       "Matt Schnell"
+      ],
+      [
+       10,
+       "David Dvorak"
+      ],
+      [
+       11,
+       "Amir Albazi"
+      ],
+      [
+       12,
+       "Tim Elliott"
+      ],
+      [
+       13,
+       "Sumudaerji"
+      ],
+      [
+       14,
+       "Manel Kape"
+      ],
+      [
+       15,
+       "Tagir Ulanbekov"
+      ]
+     ]
+    },
+    "bw": {
+     "champ": "Aljamain Sterling",
+     "ic": "Petr Yan",
+     "ranked": [
+      [
+       1,
+       "Petr Yan"
+      ],
+      [
+       2,
+       "TJ Dillashaw"
+      ],
+      [
+       3,
+       "Jose Aldo"
+      ],
+      [
+       4,
+       "Cory Sandhagen"
+      ],
+      [
+       5,
+       "Rob Font"
+      ],
+      [
+       6,
+       "Merab Dvalishvili"
+      ],
+      [
+       7,
+       "Dominick Cruz"
+      ],
+      [
+       8,
+       "Marlon Vera"
+      ],
+      [
+       9,
+       "Marlon Moraes"
+      ],
+      [
+       10,
+       "Pedro Munhoz"
+      ],
+      [
+       11,
+       "Frankie Edgar"
+      ],
+      [
+       12,
+       "Sean O'Malley"
+      ],
+      [
+       13,
+       "Ricky Simon"
+      ],
+      [
+       14,
+       "Song Yadong"
+      ],
+      [
+       15,
+       "Raphael Assuncao"
+      ]
+     ]
+    },
+    "fw": {
+     "champ": "Alexander Volkanovski",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Max Holloway"
+      ],
+      [
+       2,
+       "Brian Ortega"
+      ],
+      [
+       3,
+       "Yair Rodriguez"
+      ],
+      [
+       4,
+       "Chan Sung Jung"
+      ],
+      [
+       5,
+       "Calvin Kattar"
+      ],
+      [
+       6,
+       "Josh Emmett"
+      ],
+      [
+       7,
+       "Arnold Allen"
+      ],
+      [
+       8,
+       "Giga Chikadze"
+      ],
+      [
+       9,
+       "Dan Ige"
+      ],
+      [
+       10,
+       "Edson Barboza"
+      ],
+      [
+       11,
+       "Bryce Mitchell"
+      ],
+      [
+       12,
+       "Sodiq Yusuff"
+      ],
+      [
+       13,
+       "Movsar Evloev"
+      ],
+      [
+       14,
+       "Shane Burgos"
+      ],
+      [
+       15,
+       "Alex Caceres"
+      ]
+     ]
+    },
+    "lw": {
+     "champ": "Charles Oliveira",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Justin Gaethje"
+      ],
+      [
+       2,
+       "Dustin Poirier"
+      ],
+      [
+       3,
+       "Beneil Dariush"
+      ],
+      [
+       4,
+       "Islam Makhachev"
+      ],
+      [
+       5,
+       "Michael Chandler"
+      ],
+      [
+       6,
+       "Rafael Dos Anjos"
+      ],
+      [
+       7,
+       "Tony Ferguson"
+      ],
+      [
+       8,
+       "Dan Hooker"
+      ],
+      [
+       9,
+       "Conor McGregor"
+      ],
+      [
+       10,
+       "Gregor Gillespie"
+      ],
+      [
+       11,
+       "Rafael Fiziev"
+      ],
+      [
+       12,
+       "Mateusz Gamrot"
+      ],
+      [
+       13,
+       "Arman Tsarukyan"
+      ],
+      [
+       14,
+       "Brad Riddell"
+      ],
+      [
+       15,
+       "Diego Ferreira"
+      ]
+     ]
+    },
+    "ww": {
+     "champ": "Kamaru Usman",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Colby Covington"
+      ],
+      [
+       2,
+       "Gilbert Burns"
+      ],
+      [
+       3,
+       "Leon Edwards"
+      ],
+      [
+       4,
+       "Vicente Luque"
+      ],
+      [
+       5,
+       "Belal Muhammad"
+      ],
+      [
+       6,
+       "Jorge Masvidal"
+      ],
+      [
+       7,
+       "Stephen Thompson"
+      ],
+      [
+       8,
+       "Neil Magny"
+      ],
+      [
+       9,
+       "Sean Brady"
+      ],
+      [
+       10,
+       "Michael Chiesa"
+      ],
+      [
+       11,
+       "Khamzat Chimaev"
+      ],
+      [
+       12,
+       "Geoff Neal"
+      ],
+      [
+       13,
+       "Li Jingliang"
+      ],
+      [
+       14,
+       "Santiago Ponzinibbio"
+      ],
+      [
+       15,
+       "Muslim Salikhov"
+      ]
+     ]
+    },
+    "mw": {
+     "champ": "Israel Adesanya",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Robert Whittaker"
+      ],
+      [
+       2,
+       "Marvin Vettori"
+      ],
+      [
+       3,
+       "Jared Cannonier"
+      ],
+      [
+       4,
+       "Derek Brunson"
+      ],
+      [
+       5,
+       "Paulo Costa"
+      ],
+      [
+       6,
+       "Jack Hermansson"
+      ],
+      [
+       7,
+       "Sean Strickland"
+      ],
+      [
+       8,
+       "Darren Till"
+      ],
+      [
+       9,
+       "Uriah Hall"
+      ],
+      [
+       10,
+       "Kelvin Gastelum"
+      ],
+      [
+       11,
+       "Brad Tavares"
+      ],
+      [
+       12,
+       "Nassourdine Imavov"
+      ],
+      [
+       13,
+       "Andre Muniz"
+      ],
+      [
+       14,
+       "Kevin Holland"
+      ],
+      [
+       15,
+       "Chris Weidman"
+      ]
+     ]
+    },
+    "lhw": {
+     "champ": "Glover Teixeira",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Jan Blachowicz"
+      ],
+      [
+       2,
+       "Jiri Prochazka"
+      ],
+      [
+       3,
+       "Aleksandar Rakic"
+      ],
+      [
+       4,
+       "Anthony Smith"
+      ],
+      [
+       5,
+       "Thiago Santos"
+      ],
+      [
+       6,
+       "Magomed Ankalaev"
+      ],
+      [
+       7,
+       "Dominick Reyes"
+      ],
+      [
+       8,
+       "Volkan Oezdemir"
+      ],
+      [
+       9,
+       "Nikita Krylov"
+      ],
+      [
+       10,
+       "Johnny Walker"
+      ],
+      [
+       11,
+       "Paul Craig"
+      ],
+      [
+       12,
+       "Jamahal Hill"
+      ],
+      [
+       13,
+       "Ryan Spann"
+      ],
+      [
+       14,
+       "Jimmy Crute"
+      ],
+      [
+       15,
+       "Ion Cutelaba"
+      ]
+     ]
+    },
+    "hw": {
+     "champ": "Francis Ngannou",
+     "ic": "Ciryl Gane",
+     "ranked": [
+      [
+       1,
+       "Ciryl Gane"
+      ],
+      [
+       2,
+       "Stipe Miocic"
+      ],
+      [
+       3,
+       "Derrick Lewis"
+      ],
+      [
+       4,
+       "Curtis Blaydes"
+      ],
+      [
+       5,
+       "Alexander Volkov"
+      ],
+      [
+       6,
+       "Jairzinho Rozenstruik"
+      ],
+      [
+       7,
+       "Chris Daukaus"
+      ],
+      [
+       8,
+       "Shamil Abdurakhimov"
+      ],
+      [
+       9,
+       "Marcin Tybura"
+      ],
+      [
+       10,
+       "Tom Aspinall"
+      ],
+      [
+       11,
+       "Tai Tuivasa"
+      ],
+      [
+       12,
+       "Augusto Sakai"
+      ],
+      [
+       13,
+       "Blagoy Ivanov"
+      ],
+      [
+       14,
+       "Walt Harris"
+      ],
+      [
+       15,
+       "Sergei Pavlovich"
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "records": {
+  "asOf": "2026-12-02",
+  "src": "AgentMMA UFC record book (all UFC fights since UFC 1), checked 2 Dec 2026. The official UFC Record Book only counts fights from UFC 28, so a few numbers differ",
+  "singles": [
+   {
+    "t": "Fastest knockout",
+    "v": "0:05",
+    "n": "Jorge Masvidal",
+    "note": "Flying knee vs Ben Askren, UFC 239 (2019)"
+   },
+   {
+    "t": "Fastest submission",
+    "v": "0:09",
+    "n": "Oleg Taktarov",
+    "note": "vs Anthony Macias, UFC 6 (1995)"
+   },
+   {
+    "t": "Most strikes landed in one fight",
+    "v": "445",
+    "n": "Max Holloway",
+    "note": "vs Calvin Kattar, UFC Fight Night (2021)"
+   },
+   {
+    "t": "Most takedowns in one fight",
+    "v": "21",
+    "n": "Khabib Nurmagomedov",
+    "note": "vs Abel Trujillo, UFC 160 (2013)"
+   },
+   {
+    "t": "Youngest UFC champion",
+    "v": "23 yrs",
+    "n": "Jon Jones",
+    "note": "Won the light heavyweight title at UFC 128 (2011)"
+   },
+   {
+    "t": "Most first-round finishes",
+    "v": "13",
+    "n": "Jim Miller",
+    "note": ""
+   },
+   {
+    "t": "Most strikes landed (career)",
+    "v": "3,693",
+    "n": "Max Holloway",
+    "note": ""
+   },
+   {
+    "t": "Most takedowns (career)",
+    "v": "124",
+    "n": "Merab Dvalishvili",
+    "note": ""
+   },
+   {
+    "t": "Best unbeaten record",
+    "v": "19-0",
+    "n": "Michael Morales",
+    "note": "Unbeaten pro record of an active UFC fighter"
+   }
+  ],
+  "boards": [
+   {
+    "t": "Most UFC wins",
+    "rows": [
+     [
+      "Jim Miller",
+      28,
+      1
+     ],
+     [
+      "Charles Oliveira",
+      25,
+      1
+     ],
+     [
+      "Neil Magny",
+      25,
+      1
+     ],
+     [
+      "Max Holloway",
+      24,
+      1
+     ],
+     [
+      "Andrei Arlovski",
+      23,
+      0
+     ],
+     [
+      "Donald Cerrone",
+      23,
+      0
+     ],
+     [
+      "Demian Maia",
+      22,
+      0
+     ],
+     [
+      "Dustin Poirier",
+      22,
+      1
+     ],
+     [
+      "Jon Jones",
+      22,
+      0
+     ],
+     [
+      "Rafael Dos Anjos",
+      21,
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Most finishes",
+    "rows": [
+     [
+      "Charles Oliveira",
+      21,
+      1
+     ],
+     [
+      "Jim Miller",
+      20,
+      1
+     ],
+     [
+      "Derrick Lewis",
+      16,
+      1
+     ],
+     [
+      "Donald Cerrone",
+      16,
+      0
+     ],
+     [
+      "Dustin Poirier",
+      15,
+      1
+     ],
+     [
+      "Matt Brown",
+      15,
+      0
+     ],
+     [
+      "Vicente Luque",
+      15,
+      1
+     ],
+     [
+      "Anderson Silva",
+      14,
+      0
+     ],
+     [
+      "Max Holloway",
+      14,
+      1
+     ],
+     [
+      "Vitor Belfort",
+      14,
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Most knockouts",
+    "rows": [
+     [
+      "Derrick Lewis",
+      16,
+      1
+     ],
+     [
+      "Matt Brown",
+      13,
+      0
+     ],
+     [
+      "Max Holloway",
+      12,
+      1
+     ],
+     [
+      "Vitor Belfort",
+      12,
+      0
+     ],
+     [
+      "Anderson Silva",
+      11,
+      0
+     ],
+     [
+      "Anthony Johnson",
+      11,
+      0
+     ],
+     [
+      "Drew Dober",
+      11,
+      1
+     ],
+     [
+      "Dustin Poirier",
+      11,
+      1
+     ],
+     [
+      "Thiago Santos",
+      11,
+      0
+     ],
+     [
+      "Cain Velasquez",
+      10,
+      0
+     ]
+    ]
+   },
+   {
+    "t": "Most submissions",
+    "rows": [
+     [
+      "Charles Oliveira",
+      17,
+      1
+     ],
+     [
+      "Jim Miller",
+      14,
+      1
+     ],
+     [
+      "Demian Maia",
+      11,
+      0
+     ],
+     [
+      "Gerald Meerschaert",
+      11,
+      1
+     ],
+     [
+      "Nate Diaz",
+      10,
+      0
+     ],
+     [
+      "Michael Chiesa",
+      9,
+      1
+     ],
+     [
+      "Brendan Allen",
+      8,
+      1
+     ],
+     [
+      "Frank Mir",
+      8,
+      0
+     ],
+     [
+      "Gunnar Nelson",
+      8,
+      0
+     ],
+     [
+      "Islam Makhachev",
+      8,
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Most title-fight wins",
+    "rows": [
+     [
+      "Jon Jones",
+      16,
+      0
+     ],
+     [
+      "Georges St-Pierre",
+      13,
+      0
+     ],
+     [
+      "Demetrious Johnson",
+      12,
+      0
+     ],
+     [
+      "Valentina Shevchenko",
+      11,
+      1
+     ],
+     [
+      "Amanda Nunes",
+      11,
+      1
+     ],
+     [
+      "Anderson Silva",
+      11,
+      0
+     ],
+     [
+      "Randy Couture",
+      9,
+      0
+     ],
+     [
+      "Alexander Volkanovski",
+      9,
+      1
+     ],
+     [
+      "Matt Hughes",
+      9,
+      0
+     ],
+     [
+      "Israel Adesanya",
+      8,
+      1
+     ]
+    ]
+   },
+   {
+    "t": "Longest win streaks",
+    "note": "No contests don't end a streak here. The official UFC book counts Jon Jones's 2017 no contest as a break, so it lists his streak as 13.",
+    "rows": [
+     [
+      "Jon Jones",
+      "19",
+      0
+     ],
+     [
+      "Islam Makhachev",
+      "17 (still going)",
+      1
+     ],
+     [
+      "Anderson Silva",
+      "16",
+      0
+     ],
+     [
+      "Kamaru Usman",
+      "15",
+      0
+     ],
+     [
+      "Merab Dvalishvili",
+      "14",
+      0
+     ],
+     [
+      "Khabib Nurmagomedov",
+      "13",
+      0
+     ],
+     [
+      "Max Holloway",
+      "13",
+      0
+     ],
+     [
+      "Georges St-Pierre",
+      "13",
+      0
+     ],
+     [
+      "Demetrious Johnson",
+      "13",
+      0
+     ],
+     [
+      "Leon Edwards",
+      "12",
+      0
+     ]
+    ]
+   }
+  ]
  }
 }
