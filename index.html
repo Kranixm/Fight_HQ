@@ -1358,6 +1358,16 @@ function renderAll(){SIDX=null;renderHome();renderRankings();renderUpcoming();re
  $('#foot').innerHTML=`Data updated ${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(D.updated)))} (Sydney) and refreshed automatically every day. Fighter photos are ones you add yourself on each full profile. Sources: ${D.sources.map(s=>`<a href="${esc(safeUrl(s.u))}" target="_blank" rel="noopener">${esc(s.n)}</a>`).join(' · ')}, plus the outlets linked on each story.`}
 
 /* ---------- events ---------- */
+/* keep sideways-scrolling rows (divisions, seasons, chips) where they were when a tap re-draws the page */
+const HSCROLL='.divlist,.yrbar,.chips,.fcs,.tabs';
+document.addEventListener('click',()=>{
+ const saved=[...document.querySelectorAll(HSCROLL)].filter(el=>el.scrollLeft>0).map(el=>{
+  const host=el.closest('[id]');return{el,host:host&&host.id,cls:el.className,i:host?[...host.querySelectorAll(HSCROLL)].indexOf(el):-1,x:el.scrollLeft}});
+ if(!saved.length)return;
+ const restore=()=>{for(const s of saved){if(s.el.isConnected||!s.host)continue;const host=document.getElementById(s.host);if(!host)continue;
+  const nu=[...host.querySelectorAll(HSCROLL)][s.i];if(nu&&nu.className===s.cls)nu.scrollLeft=s.x}};
+ queueMicrotask(restore);requestAnimationFrame(restore);
+},true);
 document.addEventListener('click',e=>{
  const t=e.target.closest('button,a');if(!t)return;
  if(t.dataset.go){location.hash=t.dataset.go;return}
