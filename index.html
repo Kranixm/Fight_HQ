@@ -410,6 +410,22 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%}
  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
  input,select,textarea{font-size:16px!important}
 }
+
+.rk .mv{display:block;font-family:system-ui,-apple-system,sans-serif;font-size:10px;font-weight:800;font-style:normal;line-height:1.1;margin-top:2px;letter-spacing:.02em}
+.mv.up{color:var(--good)}.mv.dn{color:var(--bad)}.mv.new{color:var(--red)}
+.champ .mv{display:inline-block;background:var(--red);color:#fff;border-radius:4px;padding:1px 6px;font-size:11px;font-style:normal;font-weight:800;margin-left:6px;vertical-align:2px}
+.pst{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 10px}
+.pst div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 4px;text-align:center}
+.pst b{display:block;font-family:Oswald,sans-serif;font-size:24px;line-height:1.1}.pst small{color:var(--mute);font-size:11px}
+.psp{display:grid;gap:9px;margin-top:12px}
+.psr{display:grid;grid-template-columns:minmax(0,1fr) 70px 38px 34px;gap:8px;align-items:center;font-size:13px}
+.psb{height:8px;border-radius:5px;background:var(--line);overflow:hidden}.psb i{display:block;height:100%;background:var(--red);border-radius:5px}
+.psr b{text-align:right}.psr small{color:var(--mute);text-align:right}
+.psh{margin:16px 0 4px;font-size:14px}
+.pse div{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.tg{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.tg input{width:20px;height:20px;margin-top:2px;accent-color:var(--red);flex:none}
+.tg b{display:block;font-size:14px}.tg small{display:block;font-size:12px;color:var(--mute)}
 </style>
 </head>
 <body>
@@ -689,17 +705,19 @@ function bindSearch(){const q=$('#q');
 }
 
 /* ---------- Rankings ---------- */
+function mvTag(prev,n,r,pc){if(!prev||!prev.length)return'';if(pc&&pc===n)return'';const p=prev.find(x=>x.n===n);if(!p)return'<i class="mv new">NEW</i>';const d=p.r-r;
+ return d>0?`<i class="mv up" aria-label="up ${d}">▲${d}</i>`:d<0?`<i class="mv dn" aria-label="down ${-d}">▼${-d}</i>`:''}
 function renderRankings(){
  const opts=[{id:'p4p',name:'Pound-for-pound',limit:'Best fighters in any weight class'},...D.divisions];
  const list=opts.map(o=>`<button class="divbtn" data-div="${o.id}" aria-pressed="${o.id===div}">${esc(o.name)}<small>${esc(o.limit)}</small></button>`).join('');
  let body;
  if(div==='p4p'){
-  body=`<h3 class="disp" style="font-size:28px">Men's pound-for-pound</h3><p class="note">Who'd win if everyone were the same size? Official UFC list, ${esc(fmtDate(D.p4pAsOf))}.</p>
-  <ul class="rows">${D.p4p.map(r=>`<li><button class="row" data-f="${esc(r.n)}"><span class="rk">${r.r}</span><span class="fl">${flag(r.cc)}</span><span class="nm">${esc(r.n)} ${/champion/.test(r.div)?belt(14):''}<span class="sub">${esc(r.div)}</span></span><span class="rec"><b>${esc(r.rec)}</b><small>${esc(recWords(r.rec))}</small></span></button></li>`).join('')}</ul>`;
+  body=`<h3 class="disp" style="font-size:28px">Men's pound-for-pound</h3><p class="note">Who'd win if everyone were the same size? Official UFC list, ${esc(fmtDate(D.p4pAsOf))}.${D.p4pPrev&&D.p4pPrev.asOf?` Arrows show moves since ${esc(fmtDate(D.p4pPrev.asOf))}.`:''}</p>
+  <ul class="rows">${D.p4p.map(r=>`<li><button class="row" data-f="${esc(r.n)}"><span class="rk">${r.r}${mvTag(D.p4pPrev&&D.p4pPrev.list,r.n,r.r,null)}</span><span class="fl">${flag(r.cc)}</span><span class="nm">${esc(r.n)} ${/champion/.test(r.div)?belt(14):''}<span class="sub">${esc(r.div)}</span></span><span class="rec"><b>${esc(r.rec)}</b><small>${esc(recWords(r.rec))}</small></span></button></li>`).join('')}</ul>`;
  }else{
   const d=D.divisions.find(x=>x.id===div);
-  body=`<button class="champ" data-f="${esc(d.champ.n)}">${av(d.champ.n,'r','width:76px')}<div><div class="t">${belt(16)} ${esc(d.name.toUpperCase())} CHAMPION</div><div class="nm">${esc(d.champ.n)}</div><div style="color:#bdbdc4;font-size:14px">${flag(d.champ.cc)} ${esc(CN[d.champ.cc]||'')} · ${esc(d.champ.rec)} (${esc(recWords(d.champ.rec))})</div></div></button>
-  <p class="note" style="margin:10px 0 0">Official UFC rankings, updated ${esc(fmtDate(d.asOf||D.rankingsAsOf))}.</p><ul class="rows">${d.ranked.map((r,i)=>{const tie=d.ranked.some((x,j)=>j!==i&&x.r===r.r);return`<li><button class="row" data-f="${esc(r.n)}"><span class="rk">${r.r}${tie?'<small style="font-size:11px">=</small>':''}</span><span class="fl" title="${esc(CN[r.cc]||'')}">${flag(r.cc)}</span><span class="nm">${esc(r.n)}<span class="sub">${esc(CN[r.cc]||'')}</span></span><span class="rec"><b>${esc(r.rec)}</b><small>${esc(recWords(r.rec))}</small></span></button></li>`}).join('')}</ul>`;
+  body=`<button class="champ" data-f="${esc(d.champ.n)}">${av(d.champ.n,'r','width:76px')}<div><div class="t">${belt(16)} ${esc(d.name.toUpperCase())} CHAMPION${d.prev&&d.prev.champ&&d.prev.champ!==d.champ.n?'<i class="mv">NEW</i>':''}</div><div class="nm">${esc(d.champ.n)}</div><div style="color:#bdbdc4;font-size:14px">${flag(d.champ.cc)} ${esc(CN[d.champ.cc]||'')} · ${esc(d.champ.rec)} (${esc(recWords(d.champ.rec))})</div></div></button>
+  <p class="note" style="margin:10px 0 0">Official UFC rankings, updated ${esc(fmtDate(d.asOf||D.rankingsAsOf))}.${d.prev&&d.prev.asOf?` Arrows show moves since ${esc(fmtDate(d.prev.asOf))}.`:''}</p><ul class="rows">${d.ranked.map((r,i)=>{const tie=d.ranked.some((x,j)=>j!==i&&x.r===r.r);return`<li><button class="row" data-f="${esc(r.n)}"><span class="rk">${r.r}${tie?'<small style="font-size:11px">=</small>':''}${mvTag(d.prev&&d.prev.ranked,r.n,r.r,d.prev&&d.prev.champ)}</span><span class="fl" title="${esc(CN[r.cc]||'')}">${flag(r.cc)}</span><span class="nm">${esc(r.n)}<span class="sub">${esc(CN[r.cc]||'')}</span></span><span class="rec"><b>${esc(r.rec)}</b><small>${esc(recWords(r.rec))}</small></span></button></li>`}).join('')}</ul>`;
  }
  $('#v-rankings').innerHTML=`<h2>Rankings</h2><p class="lede">Tap any fighter for their profile. A record like <b>29-1</b> means 29 wins and 1 loss (a third number is draws). These are the official UFC rankings (the same as UFC.com). Add fighter photos in bulk from <a href="#profile">your Profile</a>.</p>
  <div class="grid2"><div class="divlist">${list}</div><div>${body}</div></div>`;
@@ -1029,6 +1047,29 @@ function gradePicks(){let right=0,wrong=0,open=0;const results={};
  const voids=new Set();for(const e of [...D.upcoming,...D.past])for(const b of e.bouts)if(b.nc||(b.res&&(b.res.nc||b.res.cancelled)))voids.add(b.id);
  for(const [id,p] of Object.entries(picks)){if(voids.has(id))continue;const r=results[id];if(!r)open++;else if(!r.draw&&r.w===p.pick)right++;else wrong++}
  return{right,wrong,open,results}}
+function pickStats(){const g=gradePicks(),favs=new Set(prof.favs||D.favourites),info={};
+ for(const e of D.upcoming)e.bouts.forEach(b=>{if(b.id)info[b.id]={ev:e.name,d:evStart(e)||e.dateLocal||'',head:b.tag==='Main event'||b.tag==='Co-main event'}});
+ for(const e of D.past)e.bouts.forEach((b,i)=>{if(b.id)info[b.id]={ev:e.name,d:e.date||'',head:i<2}});
+ const rk=n=>{const r=findRank(n);return r?(r.champ?0:(r.rank||99)):99};
+ const rows=[];for(const [id,p] of Object.entries(picks)){const r=g.results[id];if(!r)continue;const ok=!r.draw&&r.w===p.pick;const opp=p.pick===r.w?r.l:r.w;const i=info[id]||{};
+  rows.push({ok,ev:i.ev||p.event||'',d:i.d||p.at||'',at:p.at||'',head:!!i.head,fin:/KO|TKO|Sub/i.test(r.m||''),fav:favs.has(p.pick),dog:rk(p.pick)>rk(opp)})}
+ rows.sort((a,b)=>(a.d+a.at).localeCompare(b.d+b.at));
+ let best=0,run=0;for(const x of rows){run=x.ok?run+1:0;best=Math.max(best,run)}
+ let cur=0,curOk=null;for(let i=rows.length-1;i>=0;i--){if(curOk===null)curOk=rows[i].ok;if(rows[i].ok!==curOk)break;cur++}
+ const split=f=>{const x=rows.filter(f);return{n:x.length,ok:x.filter(y=>y.ok).length}};
+ const ev={};rows.forEach(x=>{ev[x.ev]=ev[x.ev]||{n:0,ok:0,d:x.d};ev[x.ev].n++;if(x.ok)ev[x.ev].ok++});
+ const events=Object.entries(ev).map(([k,v])=>({ev:k,...v})).sort((a,b)=>String(b.d).localeCompare(String(a.d)));
+ const bestEv=events.filter(e=>e.n>=3).sort((a,b)=>b.ok/b.n-a.ok/a.n||b.ok-a.ok)[0];
+ return{g,rows,best,cur,curOk,events,bestEv,upsets:rows.filter(x=>x.ok&&x.dog).length,
+  splits:[['Main & co-main events',split(x=>x.head)],['Rest of the card',split(x=>!x.head)],['Fights that ended in a finish',split(x=>x.fin)],['Fights that went to the judges',split(x=>!x.fin)],['Backing your favourite fighters',split(x=>x.fav)],['Backing the lower-ranked fighter',split(x=>x.dog)]]}}
+function pickStatsHtml(){const s=pickStats();
+ if(!s.rows.length)return`<section class="pbox" style="margin:18px 0"><h3>Your pick'em stats</h3><p class="note" style="margin:0">Your stats appear here once one of your picked fights has a result.</p></section>`;
+ const pct=(o,n)=>n?Math.round(100*o/n):0;
+ return`<section class="pbox" style="margin:18px 0"><h3>Your pick'em stats</h3>
+ <div class="pst"><div><b>${pct(s.g.right,s.g.right+s.g.wrong)}%</b><small>accuracy</small></div><div><b>${s.g.right}-${s.g.wrong}</b><small>record</small></div><div><b>${s.best}</b><small>best streak</small></div><div><b>${s.upsets}</b><small>upsets called</small></div></div>
+ <p class="note" style="margin:0">Current run: <b>${s.cur} ${s.curOk?'right':'wrong'} in a row</b>${s.bestEv?` · Best night: <b>${esc(s.bestEv.ev)}</b> (${s.bestEv.ok}/${s.bestEv.n})`:''}</p>
+ <div class="psp">${s.splits.filter(([,v])=>v.n).map(([t,v])=>`<div class="psr"><span>${esc(t)}</span><span class="psb"><i style="width:${pct(v.ok,v.n)}%"></i></span><b>${pct(v.ok,v.n)}%</b><small>${v.ok}/${v.n}</small></div>`).join('')}</div>
+ <h4 class="psh">By event</h4><div class="pse">${s.events.slice(0,10).map(e=>`<div><span>${esc(e.ev)}</span><b>${e.ok}/${e.n}</b></div>`).join('')}</div></section>`}
 let favEdit=false,pfSub='',h2h=[null,null];
 const TIERS=[[0,'Rookie'],[5,'Prospect'],[15,'Contender'],[30,'Title challenger'],[50,'Champion']];
 function tierOf(n){let t=0;TIERS.forEach((x,i)=>{if(n>=x[0])t=i});return{i:t,name:TIERS[t][1],next:TIERS[t+1]}}
@@ -1067,9 +1108,10 @@ function renderProfile(){
   <div class="pcol">
    <section class="pbox"><h3>Coming up for your fighters</h3>${upcomingFav.length?upcomingFav.slice(0,5).map(({e,b,f})=>{const st=evStart(e);const days=st?Math.max(0,Math.ceil((new Date(st)-Date.now())/864e5)):null;
     return`<a class="tl" href="#e-${esc(e.id)}"><div class="tld">${st?`<b>${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric'}).format(new Date(st)))}</b><small>${esc(new Intl.DateTimeFormat('en-AU',{...SYD,month:'short'}).format(new Date(st)))}</small>`:'<b>?</b><small>TBC</small>'}</div><div><b>${esc(b.a)} vs ${esc(b.b)}</b><small>${esc(e.name.split(':')[0])}${b.tag?' · '+esc(b.tag):''}${b.title?' · '+esc(b.title):''}</small></div><span class="tlc">${days==null?'':days===0?'Today':days===1?'Tomorrow':'in '+days+' days'}</span></a>`}).join(''):'<p class="note">None of your fighters are booked yet.</p>'}</section>
-   <section class="pbox"><h3>Pick'em</h3>${nxE?`<p class="note" style="margin-top:0">Next up: <b>${esc(nxE.name)}</b></p><div class="pbar"><i style="width:${Math.round(100*nPicked/nxE.bouts.length)}%"></i></div><p class="note">${nPicked} of ${nxE.bouts.length} fights picked</p>`:'<p class="note">No cards to pick yet.</p>'}<a class="btn" href="#picks">${nPicked?'Keep picking':'Make your picks'} →</a> <a class="btn ghost" href="#picks">My results (${g.right}-${g.wrong})</a></section>
+   <section class="pbox"><h3>Pick'em</h3>${nxE?`<p class="note" style="margin-top:0">Next up: <b>${esc(nxE.name)}</b></p><div class="pbar"><i style="width:${Math.round(100*nPicked/nxE.bouts.length)}%"></i></div><p class="note">${nPicked} of ${nxE.bouts.length} fights picked</p>`:'<p class="note">No cards to pick yet.</p>'}${(()=>{const s=pickStats();return s.rows.length?`<p class="note" style="margin-top:0">${Math.round(100*s.g.right/Math.max(1,s.g.right+s.g.wrong))}% accuracy · best streak ${s.best} · ${s.upsets} upset${s.upsets===1?'':'s'} called</p>`:''})()}<a class="btn" href="#picks">${nPicked?'Keep picking':'Make your picks'} →</a> <a class="btn ghost" href="#picks">My results (${g.right}-${g.wrong})</a></section>
   </div>
   <div class="pcol">
+   ${notifBox()}
    <section class="pbox"><h3>Badges <small>${got} of ${bd.length}</small></h3><div class="bdg">${bd.map(([ic,t,h,ok])=>`<div class="bd ${ok?'on':''}" title="${esc(h)}"><span>${ic}</span><b>${esc(t)}</b><small>${ok?'Unlocked':esc(h)}</small></div>`).join('')}</div></section>
   </div>
  </div>
@@ -1082,6 +1124,7 @@ function renderProfile(){
  <p class="note" style="margin-top:18px">${esc(storeNote)}</p>`;
  if(favEdit)bindFavAdd();
  bindAcct();
+ bindNotif();
 }
 const back='<p><a href="#profile">← Profile</a></p>';
 function renderPicksPage(){const g=gradePicks();const now=Date.now();
@@ -1091,7 +1134,7 @@ function renderPicksPage(){const g=gradePicks();const now=Date.now();
  $('#v-profile').innerHTML=`${back}<h2>Fight picks</h2><p class="lede">Tap who you think wins. Picks save straight away and get marked once the results are in. Record so far: <b>${g.right}-${g.wrong}</b>.</p>
  ${pickable.map((e,i)=>{const n=e.bouts.filter(b=>picks[b.id]).length;return`<details class="pcard" ${i===0?'open':''}><summary><span><b>${esc(e.name)}</b><small>${evStart(e)?esc(fmtDay(evStart(e))):'Date TBC'}</small></span><span class="cnt ${n===e.bouts.length?'all':''}">${n}/${e.bouts.length} picked</span></summary>
   ${[...e.bouts].sort((x,y)=>ord(x)-ord(y)).map(b=>{const p=picks[b.id]?.pick;const lk=b.res?'disabled':'';return`<div class="pkrow">${b.tag?`<span class="pktag">${esc(b.tag)}</span>`:''}<button class="pk" ${lk} data-pick="${esc(b.id)}" data-n="${esc(b.a)}" data-e="${esc(e.name)}" aria-pressed="${p===b.a}">${esc(b.a)}</button><span class="note">vs</span><button class="pk" ${lk} data-pick="${esc(b.id)}" data-n="${esc(b.b)}" data-e="${esc(e.name)}" aria-pressed="${p===b.b}">${esc(b.b)}</button></div>`}).join('')}</details>`}).join('')||'<div class="empty">No upcoming fights to pick yet.</div>'}
- ${done.length?`<h3 class="pfh">Your results</h3><div class="card">${done.map(([id,p])=>{const r=g.results[id];const ok=!r.draw&&r.w===p.pick;return`<div class="pres"><span class="dot ${ok?'ok':'no'}">${ok?'✔':'✘'}</span><div><b>${esc(p.pick)}</b> <span class="note">— ${r.draw?'it was a draw':esc(r.w)+' won by '+esc(r.m)}</span><div class="note">${esc(p.event||'')}</div></div></div>`}).join('')}</div>`:''}`}
+ ${pickStatsHtml()}${done.length?`<h3 class="pfh">Your results</h3><div class="card">${done.map(([id,p])=>{const r=g.results[id];const ok=!r.draw&&r.w===p.pick;return`<div class="pres"><span class="dot ${ok?'ok':'no'}">${ok?'✔':'✘'}</span><div><b>${esc(p.pick)}</b> <span class="note">— ${r.draw?'it was a draw':esc(r.w)+' won by '+esc(r.m)}</span><div class="note">${esc(p.event||'')}</div></div></div>`}).join('')}</div>`:''}`}
 function renderPhotosPage(){$('#v-profile').innerHTML=`${back}<h2>Fighter photos</h2>${photoSection()}`;bindPhotoSection()}
 function cmpRows(a,b){const fa=D.fighters[a]||{},fb=D.fighters[b]||{},sa=fa.stats||{},sb=fb.stats||{};
  const age=f=>f.born?Math.floor((Date.now()-new Date(f.born+'T00:00:00Z'))/31557600000):null;
@@ -1256,6 +1299,47 @@ function bindAcct(){
   catch(er){const m=er&&er.message||'';acct.msg=/confirm/i.test(m)?'Confirm your email first. Check your inbox (and junk).':/invalid/i.test(m)?'Wrong email or password.':/already/i.test(m)?'That email already has an account. Sign in instead.':'Something went wrong: '+m;acct.err=true}
   acct.busy=false;if(D&&!$('#pg-profile').hidden)renderProfile()};
 }
+/* ---------- Push notifications for favourite fighters ---------- */
+const VAPID_PUB='BJBtycH33N_mqC0TtW5nblpdwYdfy-a0pSGS2Y2IZzK7rni-MhgGe9k2rr-7ZeQa3azvfcqhdQmIL28cUH0JQnU';
+const NOTIF={sub:null,row:null,msg:'',busy:false,checked:false};
+const isIOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+function pushSupported(){return 'serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window}
+function isStandalone(){return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true}
+function b64u(x){const p='='.repeat((4-x.length%4)%4);const b=atob((x+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(b,c=>c.charCodeAt(0))}
+const swReady=()=>Promise.race([navigator.serviceWorker.ready,new Promise((_,j)=>setTimeout(()=>j(new Error('The app is still loading. Close it and open it again.')),8000))]);
+async function saveSub(x,prefs){const {error}=await sb.from('fhq_push').upsert({user_id:user.id,endpoint:x.endpoint,sub:x.toJSON(),prefs,updated_at:new Date().toISOString()},{onConflict:'endpoint'});if(error)throw error}
+function reProf(){if(D&&!$('#pg-profile').hidden&&!pfSub)renderProfile()}
+async function notifLoad(){try{const reg=await swReady();const x=await reg.pushManager.getSubscription();NOTIF.sub=x;
+  if(x&&user&&Notification.permission==='granted'){const {data}=await sb.from('fhq_push').select('id,prefs').eq('endpoint',x.endpoint).maybeSingle();
+   if(data)NOTIF.row=data;else{const prefs={book:true,soon:true,res:false};await saveSub(x,prefs);NOTIF.row={prefs}}}}catch{}
+ NOTIF.checked=true;reProf()}
+async function notifOn(){NOTIF.busy=true;NOTIF.msg='';
+ try{const perm=await Notification.requestPermission();
+  if(perm!=='granted')NOTIF.msg=perm==='denied'?'Notifications are blocked. Turn them on in Settings → Notifications → Fight HQ, then try again.':'Tap Allow when your phone asks, or you won\'t get notifications.';
+  else{const reg=await swReady();let x=await reg.pushManager.getSubscription();if(!x)x=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(VAPID_PUB)});
+   const prefs=(NOTIF.row&&NOTIF.row.prefs)||{book:true,soon:true,res:false};await saveSub(x,prefs);NOTIF.sub=x;NOTIF.row={prefs};NOTIF.msg='Done! Tap "Send a test" to check it works.'}}
+ catch(e){NOTIF.msg='Couldn\'t turn them on: '+(e&&e.message||e)}
+ NOTIF.busy=false;reProf()}
+async function notifOff(){try{if(NOTIF.sub){await sb.from('fhq_push').delete().eq('endpoint',NOTIF.sub.endpoint);await NOTIF.sub.unsubscribe()}}catch{}
+ NOTIF.sub=null;NOTIF.row=null;NOTIF.msg='Notifications are off for this device.';reProf()}
+async function notifTest(){NOTIF.msg='Sending…';reProf();
+ try{const {data}=await sb.auth.getSession();const r=await fetch(SB_URL+'/functions/v1/fhq-notify',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+data.session.access_token,apikey:SB_KEY},body:JSON.stringify({action:'test'})});
+  const j=await r.json();NOTIF.msg=j.error?j.error:j.sent?'Test sent. It should pop up in a few seconds.':'Nothing was sent. Turn notifications off and on again.'}
+ catch{NOTIF.msg='Couldn\'t reach the server. Check your internet and try again.'}reProf()}
+function notifBox(){const head='<section class="pbox"><h3>Notifications</h3>';
+ if(!user)return head+'<p class="note" style="margin:0">Sign in at the top of this page to get alerts when your favourite fighters are booked, change opponents or are about to fight.</p></section>';
+ if(!pushSupported())return head+`<p class="note" style="margin:0">${isIOS&&!isStandalone()?'On iPhone, notifications only work in the Home Screen app. Open Fight HQ from its icon (not from Safari), then turn them on here.':'This browser can\'t show notifications.'}</p></section>`;
+ if(!NOTIF.checked){setTimeout(notifLoad,0);return head+'<p class="note" style="margin:0">Checking…</p></section>'}
+ const on=!!(NOTIF.sub&&NOTIF.row),p=(NOTIF.row&&NOTIF.row.prefs)||{book:true,soon:true,res:false},msg=NOTIF.msg?`<p class="note">${esc(NOTIF.msg)}</p>`:'';
+ if(!on&&Notification.permission==='denied')return head+`<p class="note" style="margin:0">Notifications are blocked for Fight HQ. Turn them on in your phone's Settings → Notifications → Fight HQ, then come back here.</p>${msg}</section>`;
+ if(!on)return head+`<p class="note" style="margin-top:0">Get a buzz when one of your favourite fighters is booked, gets a new opponent, has a fight cancelled, or is about to fight.</p><button class="btn" id="non" ${NOTIF.busy?'disabled':''}>${NOTIF.busy?'One sec…':'Turn on notifications'}</button>${msg}</section>`;
+ const tg=(k,t,d)=>`<label class="tg"><input type="checkbox" data-np="${k}" ${p[k]?'checked':''}><span><b>${t}</b><small>${d}</small></span></label>`;
+ return head+`<p class="note" style="margin-top:0">On for this device. Alerts follow your favourite fighters list.</p>
+ ${tg('book','New fights &amp; changes','Bookings, new opponents and cancellations')}${tg('soon','Fight-night reminders','About an hour before your fighter\'s part of the card')}${tg('res','Results','Who won. This can spoil fights you haven\'t watched yet')}
+ <div class="hbtns" style="margin-top:10px"><button class="btn ghost sm" id="ntest">Send a test</button> <button class="btn ghost sm" id="noff">Turn off</button></div>${msg}</section>`}
+function bindNotif(){const a=$('#non');if(a)a.onclick=notifOn;const t=$('#ntest');if(t)t.onclick=notifTest;const o=$('#noff');if(o)o.onclick=notifOff;
+ document.querySelectorAll('[data-np]').forEach(x=>x.onchange=async()=>{const p={...((NOTIF.row&&NOTIF.row.prefs)||{book:true,soon:true,res:false}),[x.dataset.np]:x.checked};NOTIF.row={...(NOTIF.row||{}),prefs:p};
+  try{await sb.from('fhq_push').update({prefs:p,updated_at:new Date().toISOString()}).eq('endpoint',NOTIF.sub.endpoint)}catch{}})}
 async function loadCloud(){
  db=mkDb();assets=mkAssets();storeNote='Syncing…';
  try{const [ps,pk,pf]=await Promise.all([db.collection('photos').get(),db.collection('picks').get(),db.doc('profile/main').get()]);
@@ -1271,6 +1355,7 @@ async function loadCloud(){
 if(sb){
  sb.auth.onAuthStateChange((ev,session)=>{const u=session&&session.user||null;const changed=(u&&u.id)!==(user&&user.id);user=u;
   if(!changed)return;
+  NOTIF.checked=false;NOTIF.sub=null;NOTIF.row=null;NOTIF.msg='';
   if(user)setTimeout(loadCloud,0);
   else{db=null;assets=null;photos={};cuts={};storeNote='Saved on this device. Sign in to sync.';if(D)renderAll()}});
 }

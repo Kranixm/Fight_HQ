@@ -115,7 +115,73 @@
      "rec": "20-9",
      "cc": "US"
     }
-   ]
+   ],
+   "prev": {
+    "asOf": "2026-11-18",
+    "champ": "Joshua Van",
+    "ranked": [
+     {
+      "r": 1,
+      "n": "Manel Kape"
+     },
+     {
+      "r": 2,
+      "n": "Alexandre Pantoja"
+     },
+     {
+      "r": 3,
+      "n": "Brandon Royval"
+     },
+     {
+      "r": 4,
+      "n": "Tatsuro Taira"
+     },
+     {
+      "r": 5,
+      "n": "Lone'er Kavanagh"
+     },
+     {
+      "r": 6,
+      "n": "Asu Almabayev"
+     },
+     {
+      "r": 7,
+      "n": "Kyoji Horiguchi"
+     },
+     {
+      "r": 8,
+      "n": "Amir Albazi"
+     },
+     {
+      "r": 9,
+      "n": "Brandon Moreno"
+     },
+     {
+      "r": 10,
+      "n": "Ramazan Temirov"
+     },
+     {
+      "r": 11,
+      "n": "Sumudaerji"
+     },
+     {
+      "r": 12,
+      "n": "Mitch Raposo"
+     },
+     {
+      "r": 13,
+      "n": "Imanol Rodriguez"
+     },
+     {
+      "r": 14,
+      "n": "Rei Tsuruya"
+     },
+     {
+      "r": 15,
+      "n": "Charles Johnson"
+     }
+    ]
+   }
   },
   {
    "id": "bw",
