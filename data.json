@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T18:45:00+11:00",
+ "updated": "2026-12-05T06:30:00+11:00",
  "rankingsAsOf": "2026-11-25",
  "p4pAsOf": "2026-11-25",
- "windowStart": "2025-12-04",
+ "windowStart": "2025-12-05",
  "favourites": [
   "Islam Makhachev",
   "Khamzat Chimaev",
@@ -18,7 +18,7 @@
    "id": "flw",
    "name": "Flyweight",
    "limit": "125 lb (56.7 kg)",
-   "asOf": "2026-11-18",
+   "asOf": "2026-12-02",
    "champ": {
     "n": "Joshua Van",
     "rec": "18-2",
@@ -57,21 +57,21 @@
     },
     {
      "r": 6,
-     "n": "Asu Almabayev",
-     "rec": "24-3",
-     "cc": "KZ"
-    },
-    {
-     "r": 7,
      "n": "Kyoji Horiguchi",
-     "rec": "36-6",
+     "rec": "37-6",
      "cc": "JP"
     },
     {
-     "r": 8,
+     "r": 7,
      "n": "Amir Albazi",
      "rec": "17-3",
      "cc": "IQ"
+    },
+    {
+     "r": 8,
+     "n": "Asu Almabayev",
+     "rec": "24-4",
+     "cc": "KZ"
     },
     {
      "r": 9,
@@ -8100,7 +8100,7 @@
    "from": "Gunma, Japan",
    "born": "1990-10-12",
    "style": "Lightning-fast karate-style striker with in-and-out movement",
-   "status": "#7 flyweight",
+   "status": "#6 flyweight",
    "bio": "Kyoji Horiguchi fought Demetrious Johnson for the UFC flyweight title back in 2015, then left to become a superstar in Japan and America, winning RIZIN and Bellator titles. He returned to the UFC in 2025 and has won three of four since: a submission of Tagir Ulanbekov, a decision over Amir Albazi, and in November 2026 a decision over Asu Almabayev. His only loss back was a third-round knockout by Manel Kape.",
    "next": "No fight booked.",
    "fans": "Love seeing a legend come back and still beat top-ten flyweights in his mid-30s.",
@@ -8124,7 +8124,7 @@
      "Decision (unanimous)",
      3,
      "5:00",
-     "UFC Fight Night"
+     "UFC Fight Night: Prochazka vs. Stirling"
     ],
     [
      "2026-06-20",
@@ -11201,6 +11201,318 @@
      "UFC Fight Night"
     ]
    ]
+  },
+  "Charles Johnson": {
+   "cc": "US",
+   "nick": "InnerG",
+   "from": "St. Louis, Missouri, USA",
+   "born": "1991-01-10",
+   "style": "Switch-stance striker with fast hands and real knockout power for a flyweight",
+   "status": "#15 flyweight",
+   "bio": "Born in Topeka, Kansas and raised in St. Louis, Johnson won the LFA flyweight title before joining the UFC in 2022. His biggest moment came in July 2024 when he knocked out Joshua Van, now the flyweight champion, in the third round. In 2025 he also knocked out Lone'er Kavanagh, and in August 2026 he submitted Eduardo Henrique with a rare twister at UFC 330.",
+   "next": "vs Brandon Moreno — UFC 335: Oliveira vs. Lopes (2026-12-12)",
+   "fans": "Fans like that he always comes to fight and can end things with one punch. Beating Van and Kavanagh shows he can upset top names.",
+   "critics": "Critics point out he has never strung together a long winning run in the UFC — he has gone win, loss, win, loss lately — and that strong wrestlers like Almabayev can control him.",
+   "debate": "The big question is whether he can beat a former champion like Brandon Moreno and finally become a steady top-10 contender, or whether he stays a dangerous gatekeeper.",
+   "nc": 0,
+   "ufcRec": "9-7-0",
+   "ht": "5'9\" (175 cm)",
+   "reach": "70\" (178 cm)",
+   "stance": "Switch",
+   "team": "Murcielago MMA",
+   "streak": "1 win",
+   "stats": {
+    "slpm": 4.6,
+    "acc": 50,
+    "sapm": 3.93,
+    "df": 56,
+    "td": 0.44,
+    "tdacc": null,
+    "tddef": 67,
+    "sub": 0.44,
+    "aft": "12:41",
+    "kd": 0.3
+   },
+   "wm": {
+    "ko": 8,
+    "sub": 4,
+    "dec": 8,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 1,
+    "sub": 1,
+    "dec": 7,
+    "dq": 0
+   },
+   "recs": [
+    "The only fighter to knock out current UFC flyweight champion Joshua Van (UFC on ESPN, July 2024).",
+    "Former LFA flyweight champion before joining the UFC.",
+    "Three Performance of the Night bonuses in the UFC (Van, Kavanagh and Eduardo Henrique)."
+   ],
+   "goat": "Johnson isn't part of the all-time debate. He is best known as a dangerous ranked flyweight who has beaten a future champion. A win over Brandon Moreno would be the biggest of his career and push him toward the top 10.",
+   "hist": [
+    [
+     "2026-08-15",
+     "Eduardo Henrique",
+     "W",
+     "Submission (twister)",
+     3,
+     "1:36",
+     "UFC 330: Makhachev vs. Machado Garry"
+    ],
+    [
+     "2026-06-27",
+     "Asu Almabayev",
+     "L",
+     "Submission (Suloev stretch)",
+     3,
+     "3:33",
+     "UFC Fight Night: Fiziev vs. Torres"
+    ],
+    [
+     "2026-03-14",
+     "Bruno Silva",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Emmett vs. Vallejos"
+    ],
+    [
+     "2026-01-24",
+     "Alex Perez",
+     "L",
+     "KO/TKO (punches)",
+     1,
+     "3:16",
+     "UFC 324: Gaethje vs. Pimblett"
+    ],
+    [
+     "2025-08-23",
+     "Lone'er Kavanagh",
+     "W",
+     "KO (punch)",
+     2,
+     "4:35",
+     "UFC Fight Night: Walker vs. Zhang"
+    ],
+    [
+     "2025-03-01",
+     "Ramazan Temirov",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Kape vs. Almabayev"
+    ],
+    [
+     "2024-10-19",
+     "Sumudaerji",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Hernandez vs. Pereira"
+    ],
+    [
+     "2024-07-13",
+     "Joshua Van",
+     "W",
+     "KO (punches)",
+     3,
+     "0:20",
+     "UFC on ESPN: Namajunas vs. Cortez"
+    ],
+    [
+     "2024-05-11",
+     "Jake Hadley",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN: Lewis vs. Nascimento"
+    ],
+    [
+     "2024-02-03",
+     "Azat Maksum",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Dolidze vs. Imavov"
+    ],
+    [
+     "2023-11-18",
+     "Rafael Estevam",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Allen vs. Craig"
+    ],
+    [
+     "2023-04-29",
+     "Cody Durden",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN: Song vs. Simon"
+    ]
+   ]
+  },
+  "Asu Almabayev": {
+   "cc": "KZ",
+   "nick": "Zulfikar",
+   "from": "Taraz, Kazakhstan",
+   "born": "1994-01-25",
+   "style": "Relentless wrestler and submission grappler who chains takedowns together",
+   "status": "#8 flyweight",
+   "bio": "A former champion in Russia's M-1 Global, Almabayev joined the UFC in 2023 and won his first four fights. He lost to Manel Kape by knockout in a 2025 main event, then bounced back with three straight wins, including a guillotine finish of Alex Perez and a Suloev stretch submission of Charles Johnson. In November 2026 he lost a unanimous decision to Kyoji Horiguchi in Qatar.",
+   "next": "No fight booked.",
+   "fans": "Fans respect his non-stop wrestling and slick submissions — he has 11 submission wins as a pro.",
+   "critics": "Critics say his fights can be grinding rather than exciting, and that top strikers like Kape have found answers to his takedowns.",
+   "debate": "After the Horiguchi loss, people debate whether he is a real title threat or a tough top-10 test for other contenders.",
+   "nc": 0,
+   "ufcRec": "7-2-0",
+   "ht": "5'4\" (163 cm)",
+   "reach": "65\" (165 cm)",
+   "stance": "Orthodox",
+   "team": "Dar Team",
+   "streak": "1 loss",
+   "stats": {
+    "slpm": 2.06,
+    "acc": 50,
+    "sapm": 1.83,
+    "df": 54,
+    "td": 5.03,
+    "tdacc": null,
+    "tddef": 40,
+    "sub": 1.26,
+    "aft": "13:16",
+    "kd": 0.13
+   },
+   "wm": {
+    "ko": 3,
+    "sub": 11,
+    "dec": 10,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 2,
+    "sub": 0,
+    "dec": 2,
+    "dq": 0
+   },
+   "recs": [
+    "Former M-1 Global champion before joining the UFC.",
+    "11 of his 24 pro wins are by submission.",
+    "Won his first four UFC fights in a row (2023–2024).",
+    "Lands about 5 takedowns every 15 minutes in the UFC — one of the highest rates in the division."
+   ],
+   "goat": "Almabayev isn't in the all-time conversation. He is a strong ranked flyweight, and wins over contenders like Charles Johnson and Alex Perez show he belongs in the top 10.",
+   "hist": [
+    [
+     "2026-11-21",
+     "Kyoji Horiguchi",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Prochazka vs. Stirling"
+    ],
+    [
+     "2026-06-27",
+     "Charles Johnson",
+     "W",
+     "Submission (Suloev stretch)",
+     3,
+     "3:33",
+     "UFC Fight Night: Fiziev vs. Torres"
+    ],
+    [
+     "2025-11-22",
+     "Alex Perez",
+     "W",
+     "Submission (guillotine choke)",
+     3,
+     "0:22",
+     "UFC Fight Night: Tsarukyan vs. Hooker"
+    ],
+    [
+     "2025-07-26",
+     "Jose Ochoa",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Whittaker vs. de Ridder"
+    ],
+    [
+     "2025-03-01",
+     "Manel Kape",
+     "L",
+     "KO/TKO (strikes)",
+     3,
+     "2:16",
+     "UFC Fight Night: Kape vs. Almabayev"
+    ],
+    [
+     "2024-10-19",
+     "Matheus Nicolau",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Hernandez vs. Pereira"
+    ],
+    [
+     "2024-06-15",
+     "Jose Johnson",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Perez vs. Taira"
+    ],
+    [
+     "2024-03-09",
+     "CJ Vergara",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 299: O'Malley vs. Vera 2"
+    ],
+    [
+     "2023-08-05",
+     "Ode' Osbourne",
+     "W",
+     "Submission (rear-naked choke)",
+     2,
+     "3:11",
+     "UFC Fight Night: Sandhagen vs. Font"
+    ],
+    [
+     "2022-11-26",
+     "Kenneth Maningat",
+     "W",
+     "Submission (rear-naked choke)",
+     1,
+     "3:30",
+     "Brave CF 66"
+    ],
+    [
+     "2022-07-30",
+     "Zach Makovsky",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "Brave CF 60"
+    ]
+   ]
   }
  },
  "upcoming": [
@@ -12081,6 +12393,19 @@
      "m": "KO/TKO",
      "r": 2,
      "t": ""
+    },
+    {
+     "wc": "Flyweight",
+     "w": "Kyoji Horiguchi",
+     "l": "Asu Almabayev",
+     "m": "Decision (unanimous)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "30-27",
+      "30-27",
+      "29-28"
+     ]
     }
    ]
   },
