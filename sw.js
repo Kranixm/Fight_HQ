@@ -1,5 +1,5 @@
 // Keeps the app opening with no internet. data.json is always fetched fresh when online.
-const VERSION = '2026.12.05-1';
+const VERSION = '2026.12.05-2';
 const CACHE = 'fhq-' + VERSION;
 const CORE = ['./', './index.html', './manifest.webmanifest', './supabase.js', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE))); self.skipWaiting(); });
