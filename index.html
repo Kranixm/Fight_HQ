@@ -764,8 +764,7 @@ function renderRankHist(){const H=D.rankHistory.find(h=>h.year===rkYear),P=D.ran
    :`<div class="champ"><div><div class="t">${esc(dn.name.toUpperCase())} TITLE</div><div class="nm">Vacant</div><div style="color:#bdbdc4;font-size:14px">No champion at the end of ${H.year}</div></div></div>`;
   body=`${ch}<p class="note" style="margin:10px 0 0">${esc(dn.name)} at the end of ${H.year}: official UFC rankings from ${esc(fmtDate(H.asOf))}.${since}</p>
   <ul class="rows">${d.ranked.map(([r,n])=>row(r,n,toPrev(pd&&pd.ranked),pd&&pd.champ,n===d.ic?'Interim champion':'')).join('')}</ul>`}
- const _sx=saveX('#v-rankings');$('#v-rankings').innerHTML=`<h2>Rankings</h2><p class="lede">How the official UFC rankings looked at the end of ${H.year}. Tap <b>Now</b> to go back to the current rankings.</p>${yearBar()}
- <div class="grid2"><div class="divlist">${list}</div><div>${body}</div></div>`;restoreX('#v-rankings',_sx);}
+ paintRk(`<h2>Rankings</h2><p class="lede">How the official UFC rankings looked at the end of ${H.year}. Tap <b>Now</b> to go back to the current rankings.</p>${yearBar()}`,list,body);}
 function renderRankings(){
  if(rkYear&&(D.rankHistory||[]).some(h=>h.year===rkYear))return renderRankHist();
  const opts=[{id:'p4p',name:'Pound-for-pound',limit:'Best fighters in any weight class'},...D.divisions];
@@ -779,11 +778,13 @@ function renderRankings(){
   body=`<button class="champ" data-f="${esc(d.champ.n)}">${av(d.champ.n,'r','width:76px')}<div><div class="t">${belt(16)} ${esc(d.name.toUpperCase())} CHAMPION${d.prev&&d.prev.champ&&d.prev.champ!==d.champ.n?'<i class="mv">NEW</i>':''}</div><div class="nm">${esc(d.champ.n)}</div><div style="color:#bdbdc4;font-size:14px">${flag(d.champ.cc)} ${esc(CN[d.champ.cc]||'')} · ${esc(d.champ.rec)} (${esc(recWords(d.champ.rec))})</div></div></button>
   <p class="note" style="margin:10px 0 0">Official UFC rankings, updated ${esc(fmtDate(d.asOf||D.rankingsAsOf))}.${d.prev&&d.prev.asOf?` Arrows show moves since ${esc(fmtDate(d.prev.asOf))}.`:''}</p><ul class="rows">${d.ranked.map((r,i)=>{const tie=d.ranked.some((x,j)=>j!==i&&x.r===r.r);return`<li><button class="row" data-f="${esc(r.n)}"><span class="rk">${r.r}${tie?'<small style="font-size:11px">=</small>':''}${mvTag(d.prev&&d.prev.ranked,r.n,r.r,d.prev&&d.prev.champ)}</span>${rav(r.n,r.cc)}<span class="nm">${esc(r.n)}<span class="sub">${esc(CN[r.cc]||'')}</span></span><span class="rec"><b>${esc(r.rec)}</b><small>${esc(recWords(r.rec))}</small></span></button></li>`}).join('')}</ul>`;
  }
- const _sx=saveX('#v-rankings');$('#v-rankings').innerHTML=`<h2>Rankings</h2><p class="lede">Tap any fighter for their profile. A record like <b>29-1</b> means 29 wins and 1 loss (a third number is draws). These are the official UFC rankings (the same as UFC.com). Add fighter photos in bulk from <a href="#profile">your Profile</a>.</p>${yearBar()}
- <div class="grid2"><div class="divlist">${list}</div><div>${body}</div></div>`;restoreX('#v-rankings',_sx);;
+ paintRk(`<h2>Rankings</h2><p class="lede">Tap any fighter for their profile. A record like <b>29-1</b> means 29 wins and 1 loss (a third number is draws). These are the official UFC rankings (the same as UFC.com). Add fighter photos in bulk from <a href="#profile">your Profile</a>.</p>${yearBar()}`,list,body);;
 }
 
 
+function paintRk(head,list,body){const v=$('#v-rankings'),key=typeof rkYear!=='undefined'?String(rkYear):'0',g=v.querySelector('.grid2');
+ if(g&&g.children[1]&&v.dataset.rk===key){g.children[1].innerHTML=body;v.querySelectorAll('.divlist .divbtn').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.div===div)));return}
+ const _sx=saveX('#v-rankings');v.innerHTML=head+`<div class="grid2"><div class="divlist">${list}</div><div>${body}</div></div>`;v.dataset.rk=key;restoreX('#v-rankings',_sx)}
 function saveX(sel){const h=document.querySelector(sel);return h?[...h.querySelectorAll('.divlist,.yrbar,.chips,.fcs')].map(e=>e.scrollLeft):[]}
 function restoreX(sel,xs){const h=document.querySelector(sel);if(!h||!xs.length)return;const els=[...h.querySelectorAll('.divlist,.yrbar,.chips,.fcs')];
  const go=()=>els.forEach((e,i)=>{if(xs[i])e.scrollLeft=xs[i]});go();requestAnimationFrame(go)}
@@ -1357,8 +1358,9 @@ function show(){
  if(page==='rankings'){const t=h==='titles',rc=h==='records';$('#v-rankings').hidden=t||rc;$('#v-titles').hidden=!t;$('#v-records').hidden=!rc;if(t)renderTitles();if(rc)renderRecords();document.querySelectorAll('#rknav .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.go===(t?'titles':rc?'records':'rankings')))}
  if(page==='profile'){pfSub=['picks','photos','h2h','watch','fantasy'].includes(h)?h:'';renderProfile()}
 }
+const APPV='2026.12.05-7';
 function renderAll(){SIDX=null;renderHome();renderRankings();renderUpcoming();renderNews();renderPast();renderClassics();show();
- $('#foot').innerHTML=`Data updated ${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(D.updated)))} (Sydney) and refreshed automatically every day. Fighter photos are ones you add yourself on each full profile. Sources: ${D.sources.map(s=>`<a href="${esc(safeUrl(s.u))}" target="_blank" rel="noopener">${esc(s.n)}</a>`).join(' · ')}, plus the outlets linked on each story.`}
+ $('#foot').innerHTML=`Data updated ${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(D.updated)))} (Sydney) and refreshed automatically every day. Fighter photos are ones you add yourself on each full profile. Sources: ${D.sources.map(s=>`<a href="${esc(safeUrl(s.u))}" target="_blank" rel="noopener">${esc(s.n)}</a>`).join(' · ')}, plus the outlets linked on each story. · App version ${APPV}`}
 
 /* ---------- events ---------- */
 /* keep sideways-scrolling rows (divisions, seasons, chips) where they were when a tap re-draws the page */
