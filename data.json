@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T06:30:00+11:00",
+ "updated": "2026-12-07T16:10:00+11:00",
  "rankingsAsOf": "2026-11-25",
  "p4pAsOf": "2026-11-25",
- "windowStart": "2025-12-05",
+ "windowStart": "2025-12-07",
  "favourites": [
   "Islam Makhachev",
   "Khamzat Chimaev",
@@ -10,8 +10,10 @@
   "Charles Oliveira",
   "Alexander Volkanovski",
   "Khabib Nurmagomedov",
-  "Conor McGregor",
-  "Max Holloway"
+  "Max Holloway",
+  "Sean O'Malley",
+  "Carlos Prates",
+  "Dustin Poirier"
  ],
  "divisions": [
   {
@@ -512,7 +514,7 @@
     {
      "r": 2,
      "n": "Ian Machado Garry",
-     "rec": "17-2",
+     "rec": "18-2",
      "cc": "IE"
     },
     {
@@ -584,7 +586,7 @@
     {
      "r": 14,
      "n": "Yaroslav Amosov",
-     "rec": "29-1",
+     "rec": "29-2",
      "cc": "UA"
     },
     {
@@ -669,7 +671,7 @@
     {
      "r": 11,
      "n": "Israel Adesanya",
-     "rec": "24-6",
+     "rec": "24-7",
      "cc": "NZ"
     },
     {
@@ -687,7 +689,7 @@
     {
      "r": 14,
      "n": "Roman Kopylov",
-     "rec": "16-5",
+     "rec": "17-5",
      "cc": "RU"
     },
     {
@@ -3761,19 +3763,19 @@
    "from": "Born in Lagos, Nigeria · fights out of Auckland, New Zealand",
    "born": "1989-07-22",
    "style": "Kickboxer — long-range, switch-stance striker known for counters, feints and precise kicks",
-   "status": "#11 middleweight · headlining UFC Fight Night Riyadh vs Roman Kopylov (Sun 6 Dec, Sydney time)",
+   "status": "#11 middleweight · lost to Roman Kopylov in Riyadh (5 Dec)",
    "bio": "Israel Adesanya moved from Nigeria to New Zealand as a teenager and became a top kickboxer before switching to MMA. He trains at City Kickboxing in Auckland, the same gym as Alexander Volkanovski. After debuting in the UFC in 2018 he rose fast, won the middleweight title in 2019 and defended it five times. He lost the belt to his old kickboxing rival Alex Pereira in 2022, then knocked Pereira out in their 2023 rematch to become a two-time champion. Since then he has lost four in a row — to Sean Strickland, Dricus du Plessis, Nassourdine Imavov and Joe Pyfer — and says he isn't finished yet. Riyadh is a big chance to get back in the win column.",
-   "next": "vs Roman Kopylov — UFC Fight Night Riyadh (main event, 5 rounds)",
+   "next": "No fight booked.",
    "fans": "See him as one of the most skilled and entertaining strikers in UFC history — his footwork, timing and showmanship made him a huge star, and many still call him the best middleweight ever outside Anderson Silva.",
    "critics": "Point to the four-fight losing streak and say he's past his best, getting hit more and struggling when opponents wrestle or pressure him.",
    "debate": "Should he keep fighting? Some fans think he should retire on his legacy, while others believe a win here could set up one more run.",
    "nc": 0,
-   "ufcRec": "13-6-0",
+   "ufcRec": "13-7-0",
    "ht": "6'4\" (193 cm)",
    "reach": "80\" (203 cm)",
    "stance": "Switch",
    "team": "City Kickboxing",
-   "streak": "4 losses",
+   "streak": "5 losses",
    "wm": {
     "ko": 16,
     "sub": 0,
@@ -3783,7 +3785,7 @@
    "lm": {
     "ko": 3,
     "sub": 1,
-    "dec": 2,
+    "dec": 3,
     "dq": 0
    },
    "recs": [
@@ -3795,6 +3797,15 @@
    ],
    "goat": "Widely seen as the second-best middleweight in UFC history behind Anderson Silva, thanks to his title reign and win over many top contenders. His recent losing streak hasn't changed that much for most fans, but it has ended talk of him passing Silva.",
    "hist": [
+    [
+     "2026-12-05",
+     "Roman Kopylov",
+     "L",
+     "Decision (unanimous)",
+     5,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-03-28",
      "Joe Pyfer",
@@ -3903,18 +3914,18 @@
    "nick": "The Future",
    "born": "1997-11-17",
    "style": "Long, rangy striker with sharp kicks and a patient, technical game",
-   "status": "#2 welterweight · co-main event of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "#2 welterweight · beat Yaroslav Amosov in Riyadh (5 Dec)",
    "bio": "Ian Machado Garry is a tall, confident Irish striker who started his pro career in 2019 and won the Cage Warriors title before joining the UFC in 2021. He went unbeaten in his first eight UFC fights, beating names like Michael \"Venom\" Page, Carlos Prates and former champion Belal Muhammad. His losses are both five-round decisions to elite fighters: Shavkat Rakhmonov at UFC 310 and Islam Makhachev in a welterweight title fight at UFC 330. He trains with Chute Boxe in Brazil, and took the surname Machado after marrying. Riyadh is his first fight since challenging Makhachev for the belt.",
-   "next": "vs Yaroslav Amosov — UFC Fight Night Riyadh (co-main event, 5 rounds)",
+   "next": "No fight booked.",
    "fans": "Love his skill, size and self-belief — he's one of the most technical strikers at welterweight and has only lost to two of the best fighters in the world.",
    "critics": "Say his talking sometimes gets ahead of his results, and that his fights can be cautious and go to decisions instead of ending in finishes.",
    "debate": "He's already fought for the title — can he build a winning run and get a rematch with Makhachev?",
-   "ufcRec": "10-2-0",
+   "ufcRec": "11-2-0",
    "ht": "6'3\" (191 cm)",
    "reach": "74.5\" (189 cm)",
    "stance": "Orthodox",
    "team": "Chute Boxe – Diego Lima",
-   "streak": "1 loss",
+   "streak": "1 win",
    "recs": [
     "Went 8-0 to start his UFC career",
     "Former Cage Warriors champion",
@@ -3922,6 +3933,15 @@
     "Both career losses are five-round decisions to top-two welterweights"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Yaroslav Amosov",
+     "W",
+     "KO/TKO (body kick and punches)",
+     4,
+     "3:48",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-08-15",
      "Islam Makhachev",
@@ -3996,18 +4016,18 @@
    "nick": "Dynamo",
    "born": "1993-09-09",
    "style": "Grappler — combat sambo world-level wrestling and submissions",
-   "status": "#14 welterweight · co-main event of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "#14 welterweight · lost to Ian Machado Garry in Riyadh (5 Dec)",
    "bio": "Yaroslav Amosov is one of the most decorated grapplers in the welterweight division. He is a former Bellator welterweight champion and went 26-0 to start his career, with his only loss coming by knockout to Jason Jackson in 2023. In 2022 he stepped away from fighting to help defend his home town of Irpin during the war in Ukraine, then returned to MMA. Since joining the UFC he has submitted both of his opponents — Neil Magny in the first round and Joel Alvarez in the second.",
-   "next": "vs Ian Machado Garry — UFC Fight Night Riyadh (co-main event, 5 rounds)",
+   "next": "No fight booked.",
    "fans": "Rate him as one of the best grapplers in the world at 170 lb — almost nobody has been able to stop his takedowns and control.",
    "critics": "Point out his striking is mostly a way to set up takedowns, and that the one time he was stuck standing with a big puncher, he was knocked out.",
    "debate": "Can Garry keep this on the feet, or will Amosov's wrestling be too much?",
-   "ufcRec": "2-0-0",
+   "ufcRec": "2-1-0",
    "ht": "6'0\" (183 cm)",
    "reach": "75\" (191 cm)",
    "stance": "Orthodox",
    "team": "American Top Team",
-   "streak": "2 wins",
+   "streak": "1 loss",
    "recs": [
     "Former Bellator welterweight champion",
     "Won his first 26 professional fights",
@@ -4015,6 +4035,15 @@
     "2-0 in the UFC with two submission finishes"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Ian Machado Garry",
+     "L",
+     "KO/TKO (body kick and punches)",
+     4,
+     "3:48",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-05-09",
      "Joel Alvarez",
@@ -4069,23 +4098,32 @@
    "cc": "ENG",
    "born": "1999-06-30",
    "style": "Pressure striker with heavy hands",
-   "status": "Unbeaten featherweight prospect · main card of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Unbeaten featherweight prospect · beat Gabriel Santos in Riyadh (5 Dec)",
    "bio": "Luke Riley is an unbeaten featherweight from Liverpool who trains at Next Generation MMA alongside Paddy Pimblett. He built an undefeated record on the Cage Warriors circuit before signing with the UFC in 2025. He knocked out Bogdan Grad in his debut to earn a Performance of the Night bonus, beat Michael Aswell Jr. on points in London, and then knocked out Kai Kamaka III in the first round.",
-   "next": "vs Gabriel Santos — UFC Fight Night Riyadh (main card)",
-   "rec": "14-0-0",
+   "next": "No fight booked.",
+   "rec": "15-0-0",
    "div": "Featherweight",
-   "ufcRec": "3-0-0",
+   "ufcRec": "4-0-0",
    "ht": "5'9\" (175 cm)",
    "reach": "69\" (175 cm)",
    "stance": "Orthodox",
    "team": "Next Generation MMA (Liverpool)",
-   "streak": "14 wins",
+   "streak": "15 wins",
    "recs": [
     "Unbeaten as a pro (14-0)",
     "Knockout win and Performance of the Night bonus in his UFC debut",
     "Teammate of Paddy Pimblett"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Gabriel Santos",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-07-11",
      "Kai Kamaka III",
@@ -4136,23 +4174,32 @@
    "nick": "Mosquitinho",
    "born": "1996-11-28",
    "style": "Well-rounded — dangerous on the ground with five submission wins",
-   "status": "Featherweight · main card of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Featherweight · lost to Luke Riley in Riyadh (5 Dec)",
    "bio": "Gabriel Santos is a featherweight from the state of Ceará in Brazil who turned pro in 2014. He lost his first two UFC fights — a close split decision to Lerone Murphy and a knockout against David Onama — but bounced back with a decision win over Yizha and a third-round rear-naked choke of Jack Jenkins at UFC 312 in Sydney. He's been out since that win in February 2025.",
-   "next": "vs Luke Riley — UFC Fight Night Riyadh (main card)",
-   "rec": "12-2-0",
+   "next": "No fight booked.",
+   "rec": "12-3-0",
    "div": "Featherweight",
-   "ufcRec": "2-2-0",
+   "ufcRec": "2-3-0",
    "ht": "5'9\" (175 cm)",
    "reach": "70\" (178 cm)",
    "stance": "Orthodox",
    "team": "Evolução Thai",
-   "streak": "2 wins",
+   "streak": "1 loss",
    "recs": [
     "Submitted Jack Jenkins at UFC 312 in Sydney",
     "Lost a split decision to Lerone Murphy, now one of the top featherweights",
     "5 wins by submission, 3 by knockout"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Luke Riley",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2025-02-08",
      "Jack Jenkins",
@@ -4211,18 +4258,18 @@
    "cc": "GE",
    "born": "1996-10-02",
    "style": "Knockout striker — 12 of his 15 wins came by KO",
-   "status": "Welterweight · main card of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Welterweight · beat Islam Dulatov in Riyadh (5 Dec)",
    "bio": "Levan Chokheli is a hard-hitting welterweight from Tbilisi, Georgia, who spent several years fighting in Bellator before signing with the UFC. He made a huge first impression in June 2026, stopping Leon Shahbazyan with punches just 23 seconds into his debut. Eleven of his wins have come in the first round.",
-   "next": "vs Islam Dulatov — UFC Fight Night Riyadh (main card)",
-   "rec": "15-3-0",
+   "next": "No fight booked.",
+   "rec": "16-3-0",
    "div": "Welterweight",
    "nc": 1,
-   "ufcRec": "1-0-0",
+   "ufcRec": "2-0-0",
    "ht": "6'0\" (183 cm)",
    "reach": "73\" (185 cm)",
    "stance": "Orthodox",
    "team": "Kaizen MMA",
-   "streak": "1 win",
+   "streak": "2 wins",
    "recs": [
     "Won his UFC debut in 23 seconds",
     "12 wins by knockout",
@@ -4230,6 +4277,15 @@
     "Former Bellator fighter"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Islam Dulatov",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-06-20",
      "Leon Shahbazyan",
@@ -4259,22 +4315,31 @@
    "nick": "The Ripper",
    "born": "1998-08-02",
    "style": "Tall, aggressive finisher — knees, elbows and submissions",
-   "status": "Welterweight · main card of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Welterweight · lost to Levan Chokheli in Riyadh (5 Dec)",
    "bio": "Islam Dulatov was born in Russia and fights out of Düsseldorf, Germany, where he also works as a fashion model. He earned his UFC contract on Dana White's Contender Series in 2024 with a brutal elbow knockout of Vanilto Antunes, then knocked out Adam Fugitt in the first round of his UFC debut at UFC 318. He hasn't fought since, so Riyadh is his first fight in well over a year. Eleven of his twelve wins came in round one.",
-   "next": "vs Levan Chokheli — UFC Fight Night Riyadh (main card)",
-   "rec": "12-1-0",
+   "next": "No fight booked.",
+   "rec": "12-2-0",
    "div": "Welterweight",
-   "ufcRec": "1-0-0",
+   "ufcRec": "1-1-0",
    "ht": "6'3\" (191 cm)",
    "reach": "75\" (191 cm)",
    "stance": "Orthodox",
-   "streak": "11 wins",
+   "streak": "1 loss",
    "recs": [
     "11 first-round finishes in 12 wins",
     "Earned his contract with an elbow knockout on Dana White's Contender Series",
     "First-round KO in his UFC debut at UFC 318"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Levan Chokheli",
+     "L",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2025-07-19",
      "Adam Fugitt",
@@ -4308,23 +4373,32 @@
    "nick": "The Legend",
    "born": "2000-06-10",
    "style": "Busy, powerful striker — nine wins by knockout",
-   "status": "Moving up to lightweight · main card of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Moving up to lightweight · beat Akbar Abdullaev in Riyadh (5 Dec)",
    "bio": "Mairon Santos won season 32 of The Ultimate Fighter in 2024, knocking out Kaan Ofli in the final. Since then he has beaten Francis Marshall, Sodiq Yusuff and Muhammad Naimov to stay unbeaten in the UFC. His only pro loss came years ago at bantamweight. In Riyadh he moves up to lightweight to face an unbeaten debutant.",
-   "next": "vs Akbar Abdullaev — UFC Fight Night Riyadh (main card, lightweight)",
-   "rec": "18-1-0",
+   "next": "No fight booked.",
+   "rec": "19-1-0",
    "div": "Featherweight / Lightweight",
-   "ufcRec": "4-0-0",
+   "ufcRec": "5-0-0",
    "ht": "5'7\" (170 cm)",
    "reach": "72\" (183 cm)",
    "stance": "Orthodox",
    "team": "The Fighting Nerds",
-   "streak": "4 wins (UFC)",
+   "streak": "5 wins",
    "recs": [
     "The Ultimate Fighter season 32 featherweight winner",
     "4-0 in the UFC",
     "Only career loss was at bantamweight"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Akbar Abdullaev",
+     "W",
+     "KO/TKO (head kick)",
+     2,
+     "0:44",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2025-12-06",
      "Muhammad Naimov",
@@ -4384,16 +4458,16 @@
    "nick": "Bakal",
    "born": "1997-09-20",
    "style": "Knockout artist — almost every win has been a finish",
-   "status": "UFC debut · main card of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "UFC debut · lost to Mairon Santos in Riyadh (5 Dec)",
    "bio": "Akbar Abdullaev is an unbeaten lightweight from Kyrgyzstan who went 5-0 in ONE Championship before leaving the promotion. He earned his UFC contract on Dana White's Contender Series in September 2026 with a 19-second knockout. Riyadh is his official UFC debut, and it's a tough one against a TUF winner who is unbeaten in the UFC.",
-   "next": "vs Mairon Santos — UFC Fight Night Riyadh (main card)",
-   "rec": "14-0-0",
+   "next": "No fight booked.",
+   "rec": "14-1-0",
    "div": "Lightweight",
-   "ufcRec": "0-0-0",
+   "ufcRec": "0-1-0",
    "ht": "5'8\" (173 cm)",
    "reach": "70\" (178 cm)",
    "team": "Al Munar Team",
-   "streak": "14 wins",
+   "streak": "1 loss",
    "recs": [
     "Unbeaten as a pro (14-0)",
     "19-second knockout on Dana White's Contender Series",
@@ -4403,27 +4477,47 @@
    "from": "Osh, Kyrgyzstan",
    "fans": "Fans who followed him in ONE Championship think he's ready to make an instant impact.",
    "critics": "Critics say a short Contender Series knockout doesn't prove much, and his UFC debut opponent is a big step up.",
-   "debate": "Can he beat an unbeaten TUF winner in his very first UFC fight?"
+   "debate": "Can he beat an unbeaten TUF winner in his very first UFC fight?",
+   "hist": [
+    [
+     "2026-12-05",
+     "Mairon Santos",
+     "L",
+     "KO/TKO (head kick)",
+     2,
+     "0:44",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ]
+   ]
   },
   "Magomed Tuchalov": {
    "cc": "RU",
    "born": "1999-12-30",
    "style": "Big, physical light heavyweight — wrestling plus knockout power",
-   "status": "Unbeaten light heavyweight · main card of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Unbeaten light heavyweight · beat Ion Cutelaba in Riyadh (5 Dec)",
    "bio": "Magomed Tuchalov is a 6'5\" light heavyweight from Dagestan with a perfect 7-0 record. Five of his wins came by knockout. In his UFC debut in Abu Dhabi in July 2026 he went the distance for the first time and beat Brendson Ribeiro on all three judges' cards, using his wrestling to control the fight.",
-   "next": "vs Ion Cutelaba — UFC Fight Night Riyadh (main card)",
-   "rec": "7-0-0",
+   "next": "No fight booked.",
+   "rec": "8-0-0",
    "div": "Light heavyweight",
-   "ufcRec": "1-0-0",
+   "ufcRec": "2-0-0",
    "ht": "6'5\" (196 cm)",
    "stance": "Orthodox",
-   "streak": "7 wins",
+   "streak": "8 wins",
    "recs": [
     "Unbeaten as a pro (7-0)",
     "5 wins by knockout",
     "Won his UFC debut 29-28 on all three cards"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Ion Cutelaba",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-07-25",
      "Brendson Ribeiro",
@@ -4458,14 +4552,14 @@
    "cc": "MD",
    "nick": "The Hulk",
    "style": "Explosive, all-action brawler with a combat sambo background",
-   "status": "Light heavyweight veteran · main card of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Light heavyweight veteran · lost to Magomed Tuchalov in Riyadh (5 Dec)",
    "bio": "Ion Cutelaba is a hard-charging light heavyweight from Moldova who has been in the UFC since 2016 and is known for starting fights at full speed — 16 of his wins came in the first round. He was a European combat sambo champion before MMA. His recent run has been up and down: wins over Ivan Erslan, Ibo Aslan and Oumar Sy, and losses to Modestas Bukauskas and, most recently, Navajo Stirling, who stopped him in the second round in June 2026.",
-   "next": "vs Magomed Tuchalov — UFC Fight Night Riyadh (main card)",
-   "rec": "20-12-1",
+   "next": "No fight booked.",
+   "rec": "20-13-1",
    "div": "Light heavyweight",
    "ht": "6'1\" (185 cm)",
    "team": "CSA Team Moldova",
-   "streak": "1 loss",
+   "streak": "2 losses",
    "recs": [
     "In the UFC since 2016",
     "16 first-round finishes",
@@ -4473,6 +4567,15 @@
     "13 wins by knockout"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Magomed Tuchalov",
+     "L",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-06-20",
      "Navajo Stirling",
@@ -4544,10 +4647,10 @@
    "nick": "Gorilla",
    "born": "1994-08-10",
    "style": "Long light heavyweight with power and a strong top game",
-   "status": "Light heavyweight · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Light heavyweight · beat Ivan Gnizditskiy in Riyadh (5 Dec)",
    "bio": "Uran Satybaldiev is a former LFA light heavyweight champion from Kyrgyzstan. He made his UFC debut on a few days' notice at heavyweight against the much bigger Martin Buday and lost a decision. Back at his natural weight he choked out Diyar Nurgozhay in the first round in Shanghai in August 2025, then stopped veteran Dustin Jacoby in the second round in Abu Dhabi in July 2026.",
-   "next": "vs Ivan Gnizditskiy — UFC Fight Night Riyadh (prelims)",
-   "rec": "10-1-0",
+   "next": "No fight booked.",
+   "rec": "11-1-0",
    "div": "Light heavyweight",
    "ht": "6'4\" (193 cm)",
    "reach": "79\" (201 cm)",
@@ -4559,6 +4662,15 @@
     "Only loss is a decision to heavyweight Martin Buday"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Ivan Gnizditskiy",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "4:03",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-07-25",
      "Dustin Jacoby",
@@ -4600,8 +4712,8 @@
     "kd": 0.85,
     "aft": "08:53"
    },
-   "streak": "2 wins",
-   "ufcRec": "2-1-0",
+   "streak": "3 wins",
+   "ufcRec": "3-1-0",
    "fans": "Fans respect that he took a heavyweight fight on short notice and then bounced back with two finishes.",
    "critics": "Critics say he still needs to show he can win against ranked light heavyweights.",
    "debate": "Is he ready for a step up in competition after beating Jacoby?"
@@ -4611,14 +4723,14 @@
    "nick": "Samurai",
    "born": "1996-05-10",
    "style": "Knockout puncher — most of his wins came by KO",
-   "status": "UFC debut · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "UFC debut · lost to Uran Satybaldiev in Riyadh (5 Dec)",
    "bio": "Ivan Gnizditskiy is an unbeaten Russian light heavyweight from Belgorod who fought in ONE Championship before signing with the UFC. Most of his seven professional wins have come by knockout. Riyadh is his UFC debut.",
-   "next": "vs Uran Satybaldiev — UFC Fight Night Riyadh (prelims)",
-   "rec": "7-0-0",
+   "next": "No fight booked.",
+   "rec": "7-1-0",
    "div": "Light heavyweight",
    "ht": "6'1\" (185 cm)",
    "stance": "Orthodox",
-   "streak": "7 wins",
+   "streak": "1 loss",
    "recs": [
     "Unbeaten as a pro (7-0)",
     "Most wins by knockout",
@@ -4629,19 +4741,30 @@
    "team": "Chingi Tura",
    "fans": "Fans of Russian MMA expect his knockout power to translate well to the UFC.",
    "critics": "Critics point out most of his opponents weren't well known, so his record is hard to judge.",
-   "debate": "How will he handle the jump in competition in his debut?"
+   "debate": "How will he handle the jump in competition in his debut?",
+   "hist": [
+    [
+     "2026-12-05",
+     "Uran Satybaldiev",
+     "L",
+     "KO/TKO (punches)",
+     2,
+     "4:03",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ]
+   ]
   },
   "Abdul Hussein": {
    "cc": "FI",
    "nick": "Abba",
    "born": "1997-08-02",
    "style": "Aggressive finisher who is especially dangerous with submissions",
-   "status": "Bantamweight · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Bantamweight · beat Hecher Sosa in Riyadh (5 Dec)",
    "bio": "Abdul Hussein is a Finnish bantamweight of Palestinian heritage who grew up in a refugee camp before moving to Finland. He knocked out former UFC fighter Tyson Nam in December 2025, then won his UFC debut in Abu Dhabi in July 2026 by submitting veteran Cody Gibson with an arm-triangle choke in the third round.",
-   "next": "vs Hecher Sosa — UFC Fight Night Riyadh (prelims)",
-   "rec": "16-2-0",
+   "next": "No fight booked.",
+   "rec": "17-2-0",
    "div": "Bantamweight",
-   "ufcRec": "1-0-0",
+   "ufcRec": "2-0-0",
    "ht": "5'5\" (165 cm)",
    "reach": "67\" (170 cm)",
    "stance": "Orthodox",
@@ -4652,6 +4775,15 @@
     "Many of his wins are submissions"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Hecher Sosa",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-07-25",
      "Cody Gibson",
@@ -4666,30 +4798,40 @@
    "from": "Finland",
    "fans": "Fans love his life story and how calmly he finished a tough veteran in his debut.",
    "critics": "Critics say he needs a few more UFC wins before people can call him a contender.",
-   "debate": "How high can he climb in a very deep bantamweight division?"
+   "debate": "How high can he climb in a very deep bantamweight division?",
+   "streak": "1 win"
   },
   "Hecher Sosa": {
    "cc": "ES",
    "nick": "Guanche Warrior",
    "born": "1995-08-25",
    "style": "Well-rounded, high-pressure bantamweight",
-   "status": "Bantamweight · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Bantamweight · lost to Abdul Hussein in Riyadh (5 Dec)",
    "bio": "Hecher Sosa is a bantamweight from Lanzarote in Spain's Canary Islands — his nickname comes from the islands' original Guanche people. He arrived in the UFC on a long winning streak after earning his contract on Dana White's Contender Series in 2025, just days after his father died. He won his UFC debut against Luan Lacerda by unanimous decision in March 2026 and has now won 12 in a row.",
-   "next": "vs Abdul Hussein — UFC Fight Night Riyadh (prelims)",
-   "rec": "15-1-0",
+   "next": "No fight booked.",
+   "rec": "15-2-0",
    "div": "Bantamweight",
-   "ufcRec": "1-0-0",
+   "ufcRec": "1-1-0",
    "ht": "5'9\" (175 cm)",
    "reach": "70\" (178 cm)",
    "stance": "Orthodox",
    "team": "AFC Villalba",
-   "streak": "12 wins",
+   "streak": "1 loss",
    "recs": [
     "12-fight winning streak",
     "Earned his UFC contract on Dana White's Contender Series",
     "Won his UFC debut on all three cards"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Abdul Hussein",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-03-14",
      "Luan Lacerda",
@@ -4721,20 +4863,29 @@
    "cc": "PL",
    "born": "1992-10-03",
    "style": "Short, powerful southpaw — explosive strikes and strong wrestling",
-   "status": "Lightweight · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Lightweight · lost to Elves Brener in Riyadh (5 Dec)",
    "bio": "Mateusz Rębecki is a powerful southpaw lightweight from Poland who came into the UFC on a 16-fight winning streak and won his first three UFC fights. His fight with Myktybek Orolbai at UFC 308 is remembered as one of the wildest three-rounders of 2024. After a rough patch — losses to Diego Ferreira, Chris Duncan, Ludovít Klein and Grant Dawson — he got back on track in August 2026 by knocking out Kyle Prepolec in the first round in Belgrade.",
-   "next": "vs Elves Brener — UFC Fight Night Riyadh (prelims)",
-   "rec": "21-5-0",
+   "next": "No fight booked.",
+   "rec": "21-6-0",
    "div": "Lightweight",
    "ht": "5'7\" (170 cm)",
    "stance": "Southpaw",
    "team": "American Top Team",
-   "streak": "1 win",
+   "streak": "1 loss",
    "recs": [
     "Entered the UFC on a 16-fight winning streak",
     "Won his first three UFC fights"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Elves Brener",
+     "L",
+     "KO/TKO (punches)",
+     2,
+     "4:01",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-08-01",
      "Kyle Prepolec",
@@ -4821,10 +4972,10 @@
    "cc": "BR",
    "born": "1997-09-27",
    "style": "Jiu-jitsu ace who has added real knockout power",
-   "status": "Lightweight · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Lightweight · beat Mateusz Rebecki in Riyadh (5 Dec)",
    "bio": "Elves Brener is a Brazilian lightweight from Maués in the Amazon who trains at Chute Boxe. Eleven of his wins are by submission, but he's also shown real knockout power. He won his first three UFC fights, including a third-round stoppage of Guram Kutateladze, then lost three straight, including defeats to Joel Álvarez and Esteban Ribovics. He snapped the skid in September 2026 by knocking out Josiah Harrell in the first round.",
-   "next": "vs Mateusz Rębecki — UFC Fight Night Riyadh (prelims)",
-   "rec": "17-6-0",
+   "next": "No fight booked.",
+   "rec": "18-6-0",
    "div": "Lightweight",
    "ht": "5'10\" (178 cm)",
    "team": "Chute Boxe – Diego Lima",
@@ -4834,6 +4985,15 @@
     "First-round KO of Josiah Harrell in September 2026"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Mateusz Rebecki",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "4:01",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-09-26",
      "Josiah Harrell",
@@ -4877,7 +5037,7 @@
     "kd": 0.56,
     "aft": "11:27"
    },
-   "streak": "1 win",
+   "streak": "2 wins",
    "fans": "Fans like that he can win anywhere — by submission or by knockout — and that he snapped his losing streak with a finish.",
    "critics": "Critics say his three straight losses showed he struggles against top lightweights.",
    "debate": "Is the Harrell win the start of a new run, or will he stall again against tougher opponents?"
@@ -4886,10 +5046,10 @@
    "cc": "BR",
    "nick": "The Slenderman",
    "style": "Tall, rangy knockout striker with a kickboxing background",
-   "status": "UFC debut · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "UFC debut · lost to Matthieu Letho Duclos in Riyadh (5 Dec)",
    "bio": "Modestino Rodrigues is a 23-year-old middleweight from Fonte Boa in Brazil's Amazonas region. Every one of his eight pro wins has come by knockout. He earned his UFC contract on Dana White's Contender Series in September 2026 by knocking out Brandon Holmes in just 15 seconds.",
-   "next": "vs Matthieu Letho Duclos — UFC Fight Night Riyadh (prelims)",
-   "rec": "8-1-0",
+   "next": "No fight booked.",
+   "rec": "8-2-0",
    "div": "Middleweight",
    "ht": "6'3\" (191 cm)",
    "reach": "77.5\" (197 cm)",
@@ -4905,16 +5065,28 @@
    "born": "2003-10-09",
    "fans": "Fans are excited by his perfect knockout record and his 15-second Contender Series finish.",
    "critics": "Critics say he's very young and untested, and haven't seen him go past the first round.",
-   "debate": "How will he deal with a fight that goes the distance?"
+   "debate": "How will he deal with a fight that goes the distance?",
+   "hist": [
+    [
+     "2026-12-05",
+     "Matthieu Letho Duclos",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ]
+   ],
+   "streak": "1 loss"
   },
   "Matthieu Letho Duclos": {
    "cc": "FR",
    "born": "1995-04-04",
    "style": "Tall striker with knockout power",
-   "status": "Middleweight · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Middleweight · beat Modestino Rodrigues in Riyadh (5 Dec)",
    "bio": "Matthieu Letho Duclos is a tall French middleweight who trains with Woirin Team Elite. He was knocked out by Marco Tulio — who is also on this card — on Dana White's Contender Series in 2024, then rebuilt with a run of wins. He finally made his UFC debut at UFC Paris in September 2026 and knocked out Luis Felipe Dias with a counter left hook in the first round.",
-   "next": "vs Modestino Rodrigues — UFC Fight Night Riyadh (prelims)",
-   "rec": "11-3-0",
+   "next": "No fight booked.",
+   "rec": "12-3-0",
    "div": "Middleweight",
    "ht": "6'3\" (191 cm)",
    "reach": "77\" (196 cm)",
@@ -4926,6 +5098,15 @@
     "Lost to Marco Tulio on the Contender Series in 2024"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Modestino Rodrigues",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-09-05",
      "Luis Felipe Dias",
@@ -4958,8 +5139,8 @@
     "kd": 1.23,
     "aft": "06:07"
    },
-   "ufcRec": "1-0-0",
-   "streak": "5 wins",
+   "ufcRec": "2-0-0",
+   "streak": "6 wins",
    "fans": "French fans loved his debut knockout in Paris and see him as one of France's next middleweight hopes.",
    "critics": "Critics remember his Contender Series loss and want to see how he handles more experienced fighters.",
    "debate": "Can he keep his momentum against tougher opponents?"
@@ -4969,20 +5150,29 @@
    "nick": "Bulldog",
    "born": "1990-03-16",
    "style": "Strong grappler with heavy hands for a flyweight",
-   "status": "Flyweight veteran · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Flyweight veteran · lost to Jafel Filho in Riyadh (5 Dec)",
    "bio": "Bruno \"Bulldog\" Silva is a flyweight from Piracicaba, Brazil, and a longtime training partner of former two-division champion Henry Cejudo. He reached the flyweight top 15, but he's had a tough stretch: losses to Manel Kape and Joshua Van (both now in the title picture), a split-decision loss to Charles Johnson and a first-round submission loss to Édgar Cháirez, with a submission win over HyunSung Park in between.",
-   "next": "vs Jafel Filho — UFC Fight Night Riyadh (prelims)",
-   "rec": "15-9-2",
+   "next": "No fight booked.",
+   "rec": "15-10-2",
    "div": "Flyweight",
    "ht": "5'4\" (163 cm)",
    "stance": "Orthodox",
    "team": "Fight Ready",
-   "streak": "2 losses",
+   "streak": "3 losses",
    "recs": [
     "Former top-15 UFC flyweight",
     "Longtime training partner of Henry Cejudo"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Jafel Filho",
+     "L",
+     "Submission (triangle choke)",
+     1,
+     "3:23",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-06-06",
      "Edgar Chairez",
@@ -5052,20 +5242,29 @@
    "nick": "Pastor",
    "born": "1993-05-05",
    "style": "Submission specialist — 11 wins by submission",
-   "status": "Flyweight · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Flyweight · beat Bruno Silva in Riyadh (5 Dec)",
    "bio": "Jafel Filho is a Nova União grappler from Sento Sé in Brazil who has been in the UFC since 2023. Most of his wins come by submission — he lost to Muhammad Mokaev in his debut but has since submitted Daniel Barez and Clayton Carpenter. He most recently beat Cody Durden on points in April 2026.",
-   "next": "vs Bruno Silva — UFC Fight Night Riyadh (prelims)",
-   "rec": "17-5-0",
+   "next": "No fight booked.",
+   "rec": "18-5-0",
    "div": "Flyweight",
    "ht": "5'7\" (170 cm)",
    "stance": "Orthodox",
    "team": "Nova União",
-   "streak": "2 wins",
+   "streak": "3 wins",
    "recs": [
     "11 wins by submission",
     "Trains at Nova União, José Aldo's old team"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Bruno Silva",
+     "W",
+     "Submission (triangle choke)",
+     1,
+     "3:23",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-04-25",
      "Cody Durden",
@@ -5107,23 +5306,32 @@
    "cc": "MD",
    "born": "2002-05-08",
    "style": "Relentless wrestler — former Moldova national freestyle team",
-   "status": "Unbeaten bantamweight · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Unbeaten bantamweight · beat Mehemmedeli Osmanli in Riyadh (5 Dec)",
    "bio": "Pavel Andrusca is a 24-year-old from Chișinău, Moldova, who wrestled for Moldova's national freestyle team before MMA. He's 9-0, and made a big splash in his UFC debut in Paris in September 2026: he took the fight against Nathaniel Wood on just five days' notice and won a unanimous decision with his grappling.",
-   "next": "vs Mehemmedeli Osmanli — UFC Fight Night Riyadh (prelims)",
-   "rec": "9-0-0",
+   "next": "No fight booked.",
+   "rec": "10-0-0",
    "div": "Bantamweight",
-   "ufcRec": "1-0-0",
+   "ufcRec": "2-0-0",
    "ht": "5'7\" (170 cm)",
    "reach": "66\" (168 cm)",
    "stance": "Orthodox",
    "team": "Barbarosa School",
-   "streak": "9 wins",
+   "streak": "10 wins",
    "recs": [
     "Unbeaten as a pro (9-0)",
     "Beat Nathaniel Wood on five days' notice in his UFC debut",
     "Former Moldova national team freestyle wrestler"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Mehemmedeli Osmanli",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-09-05",
      "Nathaniel Wood",
@@ -5155,20 +5363,29 @@
    "nick": "The Ineffable",
    "born": "2004-08-05",
    "style": "Submission threat — nine wins by submission, including rare buggy chokes",
-   "status": "Bantamweight · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Bantamweight · lost to Pavel Andrusca in Riyadh (5 Dec)",
    "bio": "Mehemmedeli Osmanli is only 22 and fights out of Baku, Azerbaijan. He reached the final of The Ultimate Fighter season 34 on Team Bisping, winning with rare buggy chokes along the way. In the final against Ilimbek Akylbek he was disqualified for an illegal knee, which snapped his nine-fight winning streak. Riyadh is his chance to bounce back.",
-   "next": "vs Pavel Andrusca — UFC Fight Night Riyadh (prelims)",
-   "rec": "13-2-0",
+   "next": "No fight booked.",
+   "rec": "13-3-0",
    "div": "Bantamweight",
    "ht": "5'9\" (175 cm)",
    "team": "Zabit Samedov Fight Club",
-   "streak": "1 loss",
+   "streak": "2 losses",
    "recs": [
     "Reached The Ultimate Fighter season 34 bantamweight final",
     "Won two TUF fights with buggy chokes",
     "Only 22 years old"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Pavel Andrusca",
+     "L",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-09-26",
      "Ilimbek Akylbek",
@@ -5191,22 +5408,31 @@
    "nick": "Matuto",
    "born": "1994-06-13",
    "style": "Heavy-handed striker — 10 wins by knockout",
-   "status": "Middleweight · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Middleweight · lost to JunYong Park in Riyadh (5 Dec)",
    "bio": "Marco Tulio is a Chute Boxe striker from Uberlândia, Brazil, who earned his UFC contract on Dana White's Contender Series in 2024 by knocking out Matthieu Letho Duclos — who also fights on this card. He won his first two UFC fights, including a slugfest with Tresean Gore, but has lost his last two: a knockout against Christian Leroy Duncan and a decision against Roman Kopylov.",
-   "next": "vs JunYong Park — UFC Fight Night Riyadh (prelims)",
-   "rec": "14-3-0",
+   "next": "No fight booked.",
+   "rec": "14-4-0",
    "div": "Middleweight",
    "ht": "6'0\" (183 cm)",
    "reach": "74.5\" (189 cm)",
    "stance": "Orthodox",
    "team": "Chute Boxe – Diego Lima",
-   "streak": "2 losses",
+   "streak": "3 losses",
    "recs": [
     "10 wins by knockout",
     "7 first-round finishes",
     "Knocked out Matthieu Letho Duclos on the Contender Series"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "JunYong Park",
+     "L",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-05-09",
      "Roman Kopylov",
@@ -5256,22 +5482,31 @@
    "nick": "The Iron Turtle",
    "born": "1991-02-27",
    "style": "Tough, high-volume boxer who can also grapple",
-   "status": "Middleweight veteran · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Middleweight veteran · beat Marco Tulio in Riyadh (5 Dec)",
    "bio": "JunYong Park is a South Korean middleweight from Seoul who has been in the UFC since 2019 and trains at Korean Top Team. He's known for his toughness and pace — he holds the record for the most head strikes landed in a UFC middleweight fight. Recently he beat Brad Tavares and Ismail Naurdiev before losing a decision to Ikram Aliskerov at UFC 321.",
-   "next": "vs Marco Tulio — UFC Fight Night Riyadh (prelims)",
-   "rec": "19-7-0",
+   "next": "No fight booked.",
+   "rec": "20-7-0",
    "div": "Middleweight",
    "ht": "5'10\" (178 cm)",
    "reach": "73\" (185 cm)",
    "stance": "Orthodox",
    "team": "Korean Top Team",
-   "streak": "1 loss",
+   "streak": "1 win",
    "recs": [
     "Most head strikes landed in a UFC middleweight fight (254)",
     "In the UFC since 2019",
     "Fight of the Night bonus vs Gregory Rodrigues"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Marco Tulio",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2025-10-25",
      "Ikram Aliskerov",
@@ -5339,14 +5574,14 @@
    "cc": "RU",
    "born": "1995-05-27",
    "style": "Finisher with knockout power",
-   "status": "UFC debut · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "UFC debut · beat Robert Bryczek in Riyadh (5 Dec)",
    "bio": "Anvarbek Daniyalbekov is an unbeaten middleweight from Buynaksk, Dagestan, with an 8-0 record. He has finished every one of his opponents — his last win was a second-round knockout of Shamil Tsakuev — and Riyadh is his first fight on the UFC roster.",
-   "next": "vs Robert Bryczek — UFC Fight Night Riyadh (prelims)",
-   "rec": "8-0-0",
+   "next": "No fight booked.",
+   "rec": "9-0-0",
    "div": "Middleweight",
    "ht": "5'11\" (180 cm)",
    "reach": "73\" (185 cm)",
-   "streak": "8 wins",
+   "streak": "9 wins",
    "recs": [
     "Unbeaten as a pro (8-0)",
     "Has finished every opponent"
@@ -5355,16 +5590,27 @@
    "from": "Buynaksk, Dagestan, Russia",
    "fans": "Fans think he's another strong Dagestani prospect with a perfect finishing record.",
    "critics": "Critics say his opponents so far haven't been well known, so it's hard to judge his level.",
-   "debate": "Will his finishing streak carry over to the UFC?"
+   "debate": "Will his finishing streak carry over to the UFC?",
+   "hist": [
+    [
+     "2026-12-05",
+     "Robert Bryczek",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ]
+   ]
   },
   "Robert Bryczek": {
    "cc": "PL",
    "born": "1990-07-04",
    "style": "Boxer with real one-punch power — 12 wins by knockout",
-   "status": "Middleweight · prelims of UFC Fight Night Riyadh (Sun 6 Dec, Sydney time)",
+   "status": "Middleweight · lost to Anvarbek Daniyalbekov in Riyadh (5 Dec)",
    "bio": "Robert Bryczek is a Polish middleweight from Bielsko-Biała and a former PLMMA welterweight champion. He arrived in the UFC after five straight first-round finishes. His UFC run has been up and down: he lost his debut to Ihor Potieria, stopped veteran Brad Tavares in Paris in 2025, then lost decisions to Cam Rowston in Perth and, in September 2026, Rodolfo Vieira.",
-   "next": "vs Anvarbek Daniyalbekov — UFC Fight Night Riyadh (prelims)",
-   "rec": "18-8-0",
+   "next": "No fight booked.",
+   "rec": "18-9-0",
    "div": "Middleweight",
    "ht": "6'0\" (183 cm)",
    "reach": "75\" (191 cm)",
@@ -5377,6 +5623,15 @@
     "Stopped UFC veteran Brad Tavares"
    ],
    "hist": [
+    [
+     "2026-12-05",
+     "Anvarbek Daniyalbekov",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-09-26",
      "Rodolfo Vieira",
@@ -5416,8 +5671,8 @@
    ],
    "nc": 0,
    "from": "Bielsko-Biała, Poland",
-   "ufcRec": "1-3-0",
-   "streak": "2 losses",
+   "ufcRec": "1-4-0",
+   "streak": "3 losses",
    "stats": {
     "slpm": 2.72,
     "sapm": 3.74,
@@ -5445,7 +5700,7 @@
    "fans": "Love his style, timing and huge personality — he's one of the most entertaining strikers in the sport and a massive draw.",
    "critics": "Point out that both losses to Merab exposed his takedown defence, and that he went 0-2 against the one wrestler who could pressure him.",
    "debate": "Two wins back — is he one more away from a title shot against Petr Yan?",
-   "nc": 0,
+   "nc": 1,
    "ht": "5'11\" (180 cm)",
    "reach": "72\" (183 cm)",
    "stance": "Switch",
@@ -5510,6 +5765,60 @@
      2,
      "0:51",
      "UFC 292 (title)"
+    ],
+    [
+     "2022-10-22",
+     "Petr Yan",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC 280"
+    ],
+    [
+     "2022-07-02",
+     "Pedro Munhoz",
+     "NC",
+     "No contest (accidental eye poke)",
+     2,
+     "3:09",
+     "UFC 276"
+    ],
+    [
+     "2021-12-11",
+     "Raulian Paiva",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "4:42",
+     "UFC 269"
+    ],
+    [
+     "2021-07-10",
+     "Kris Moutinho",
+     "W",
+     "KO/TKO (punches)",
+     3,
+     "4:33",
+     "UFC 264"
+    ],
+    [
+     "2021-03-27",
+     "Thomas Almeida",
+     "W",
+     "KO (punch)",
+     3,
+     "3:52",
+     "UFC 260"
+    ],
+    [
+     "2020-08-15",
+     "Marlon Vera",
+     "L",
+     "KO/TKO (elbows and punches)",
+     1,
+     "4:40",
+     "UFC 252"
     ]
    ],
    "stats": {
@@ -5521,8 +5830,23 @@
     "tddef": 61.0,
     "sub": 0.23,
     "kd": 0.7,
-    "aft": "11:24"
-   }
+    "aft": "11:24",
+    "tdacc": 43
+   },
+   "ufcRec": "12-3-0",
+   "wm": {
+    "ko": 13,
+    "sub": 1,
+    "dec": 6,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 1,
+    "sub": 1,
+    "dec": 1,
+    "dq": 0
+   },
+   "goat": "O'Malley is one of the most exciting bantamweights ever and a former champion who knocked out Aljamain Sterling to win the belt. Critics point out he lost twice to Merab Dvalishvili and hasn't defended the title much, so he is not yet in the all-time top tier at 135 lb. Another title run would change that debate."
   },
   "Paddy Pimblett": {
    "cc": "ENG",
@@ -7337,8 +7661,23 @@
     "tddef": 78.0,
     "sub": 0.0,
     "kd": 2.33,
-    "aft": "09:18"
-   }
+    "aft": "09:18",
+    "tdacc": 0
+   },
+   "ufcRec": "7-1-0",
+   "wm": {
+    "ko": 19,
+    "sub": 3,
+    "dec": 2,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 2,
+    "sub": 3,
+    "dec": 2,
+    "dq": 0
+   },
+   "goat": "Prates is one of the most dangerous knockout artists in UFC welterweight history, with every UFC win by KO/TKO and a bonus in all of them. He is still early in his UFC career, so his place in history depends on winning the interim title against Michael Morales at UFC 336 and then a shot at the undisputed belt."
   },
   "Renato Moicano": {
    "cc": "BR",
@@ -11106,18 +11445,18 @@
    "from": "Kemerovo Oblast, Russia",
    "born": "1992-05-04",
    "style": "Striker (southpaw kickboxer)",
-   "status": "#14 middleweight · short-notice main event vs Israel Adesanya (Sun 6 Dec, Sydney time)",
+   "status": "#14 middleweight · beat Israel Adesanya in Riyadh (5 Dec)",
    "bio": "Roman Kopylov is a Russian middleweight from Kemerovo Oblast who trains with Raty Team. He was the Fight Nights Global middleweight champion and came to the UFC unbeaten at 8-0. He lost his first two UFC fights, then won four in a row by knockout. Since 2024 he has mixed wins with decision losses to Paulo Costa and Gregory Rodrigues, but he bounced back by beating Marco Tulio and knocking out Ateba Gautier in the first round in October 2026. He took the Adesanya main event on two days' notice after Shara Magomedov fell ill.",
-   "next": "vs Israel Adesanya — UFC Fight Night Riyadh (main event, 5 rounds, short notice)",
+   "next": "No fight booked.",
    "fans": "Fans like his heavy hands and kicks — 13 of his 16 wins are knockouts — and respect him for taking a five-round main event against a former champion on two days' notice.",
    "critics": "Critics point out he has never fought five rounds in the UFC, has lost to the better middleweights he's faced, and takes a lot of strikes himself.",
    "debate": "Can a short-notice Kopylov catch Adesanya early, or will Izzy's experience and range take over in the later rounds?",
-   "ufcRec": "8-5-0",
+   "ufcRec": "9-5-0",
    "ht": "6'0\" (183 cm)",
    "reach": "75\" (191 cm)",
    "stance": "Southpaw",
    "team": "Raty Team",
-   "streak": "2 wins",
+   "streak": "3 wins",
    "stats": {
     "slpm": 4.57,
     "acc": 51,
@@ -11131,7 +11470,7 @@
    "wm": {
     "ko": 13,
     "sub": 0,
-    "dec": 3,
+    "dec": 4,
     "scope": "Pro career"
    },
    "lm": {
@@ -11149,6 +11488,15 @@
    ],
    "goat": "Kopylov isn't in the all-time conversation; he's a dangerous ranked striker who has been just outside the top 10. Beating Adesanya on short notice would be the biggest win of his career and push him towards the top 10.",
    "hist": [
+    [
+     "2026-12-05",
+     "Israel Adesanya",
+     "W",
+     "Decision (unanimous)",
+     5,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Kopylov"
+    ],
     [
      "2026-10-03",
      "Ateba Gautier",
@@ -11579,141 +11927,470 @@
      "Brave CF 60"
     ]
    ]
+  },
+  "Pat Sabatini": {
+   "cc": "US",
+   "nick": "",
+   "from": "Bristol, Pennsylvania, USA",
+   "born": "1990-11-09",
+   "style": "Brazilian jiu-jitsu grappler",
+   "status": "Featherweight #8 · co-main of UFC Fight Night Bonfim vs Brady (Sun 24 Jan, Sydney time)",
+   "bio": "Pat Sabatini grew up in Bristol, Pennsylvania, and started martial arts with Tang Soo Do before moving on to Brazilian jiu-jitsu, wrestling and sambo. He earned a jiu-jitsu black belt under Daniel Gracie and a degree from Rider University. Before the UFC he was a two-time featherweight champion in Cage Fury FC, and 12 of his 22 pro wins have come by submission. He has won his last four fights.",
+   "next": "vs Vinicius Oliveira — UFC Fight Night: Bonfim vs. Brady (co-main)",
+   "fans": "Supporters see him as one of the best pure grapplers at featherweight, a fighter who can control almost anyone once the fight hits the mat.",
+   "critics": "Critics point out that both of his UFC losses were fast first-round knockouts and that his decision wins can be slow, grinding fights.",
+   "debate": "The main question is whether his grappling can carry him into the top ten against strikers who can keep the fight standing.",
+   "nc": 0,
+   "ufcRec": "9-2-0",
+   "rec": "22-5-0",
+   "ht": "5'8\" (173 cm)",
+   "reach": "70\" (178 cm)",
+   "stance": "Orthodox",
+   "team": "Renzo Gracie Philly",
+   "streak": "4 wins",
+   "stats": {
+    "slpm": 1.69,
+    "acc": 55,
+    "sapm": 1.16,
+    "df": 54,
+    "td": 4.27,
+    "tddef": 50,
+    "sub": 1.28,
+    "aft": "09:35",
+    "kd": 0.14
+   },
+   "wm": {
+    "ko": 2,
+    "sub": 12,
+    "dec": 8,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 3,
+    "sub": 0,
+    "dec": 2,
+    "dq": 0
+   },
+   "recs": [
+    "Two-time Cage Fury FC featherweight champion before joining the UFC",
+    "Black belt in Brazilian jiu-jitsu under Daniel Gracie",
+    "Won a UFC Performance of the Night bonus for submitting Jamall Emmers with a heel hook in 1:53 (August 2021)",
+    "12 of his 22 pro wins have come by submission",
+    "On a four-fight UFC win streak going into January 2027"
+   ],
+   "goat": "Sabatini is a solid ranked featherweight rather than a title contender so far, with a 9-2 UFC record built mostly on grappling. He has not yet beaten a top-ten opponent, so his place among the division's best is still being decided.",
+   "hist": [
+    [
+     "2026-05-09",
+     "William Gomis",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 328"
+    ],
+    [
+     "2025-11-15",
+     "Chepe Mariscal",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 322"
+    ],
+    [
+     "2025-04-05",
+     "Joanderson Brito",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN: Emmett vs. Murphy"
+    ],
+    [
+     "2024-10-12",
+     "Jonathan Pearce",
+     "W",
+     "Submission (rear-naked choke)",
+     1,
+     "4:06",
+     "UFC Fight Night: Royval vs. Taira"
+    ],
+    [
+     "2023-11-11",
+     "Diego Lopes",
+     "L",
+     "KO/TKO (punches)",
+     1,
+     "1:30",
+     "UFC 295"
+    ],
+    [
+     "2023-06-17",
+     "Lucas Almeida",
+     "W",
+     "Submission (arm-triangle choke)",
+     2,
+     "1:48",
+     "UFC on ESPN: Vettori vs. Cannonier"
+    ],
+    [
+     "2022-09-17",
+     "Damon Jackson",
+     "L",
+     "KO/TKO (punches)",
+     1,
+     "1:09",
+     "UFC Fight Night: Sandhagen vs. Song"
+    ],
+    [
+     "2022-04-16",
+     "T.J. Laramie",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN: Luque vs. Muhammad 2"
+    ],
+    [
+     "2021-11-20",
+     "Tucker Lutz",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Vieira vs. Tate"
+    ],
+    [
+     "2021-08-28",
+     "Jamall Emmers",
+     "W",
+     "Submission (heel hook)",
+     1,
+     "1:53",
+     "UFC on ESPN: Barboza vs. Chikadze"
+    ],
+    [
+     "2021-04-24",
+     "Tristan Connelly",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 261"
+    ]
+   ]
+  },
+  "Jamall Emmers": {
+   "cc": "US",
+   "nick": "Pretty Boy",
+   "from": "Miami, Florida, USA",
+   "born": "1989-07-24",
+   "style": "Kickboxer with a wrestling base",
+   "status": "Featherweight #13 · on the UFC Fight Night Bonfim vs Brady card (Sun 24 Jan, Sydney time)",
+   "bio": "Jamall Emmers was born in Miami, Florida, and fights out of Redlands, California. He wrestled in high school and college to prepare for an MMA career, and before the UFC he beat future UFC fighters Cory Sandhagen and Alexander Hernandez. He has won 10 of his 23 pro fights by knockout and comes into 2027 on a three-fight win streak.",
+   "next": "vs Ramiro Jimenez — UFC Fight Night: Bonfim vs. Brady",
+   "fans": "Fans like his aggressive, high-volume striking and his knockout power, with three first-round stoppages in his last five UFC wins.",
+   "critics": "Critics note he has gone 6-4 in the UFC and has lost when stepping up against tougher opponents, including a first-round knockout loss to Nate Landwehr.",
+   "debate": "People mainly debate whether his current win streak shows real improvement or whether he will struggle again against higher-ranked featherweights.",
+   "nc": 0,
+   "ufcRec": "6-4-0",
+   "rec": "23-8-0",
+   "ht": "5'10\" (178 cm)",
+   "reach": "74\" (188 cm)",
+   "stance": "Orthodox",
+   "team": "Pinnacle MMA",
+   "streak": "3 wins",
+   "stats": {
+    "slpm": 5.09,
+    "acc": 49,
+    "sapm": 3.91,
+    "df": 57,
+    "td": 2.49,
+    "tddef": 81,
+    "sub": 0.31,
+    "aft": "08:45",
+    "kd": 0.78
+   },
+   "wm": {
+    "ko": 10,
+    "sub": 3,
+    "dec": 10,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 3,
+    "sub": 2,
+    "dec": 3,
+    "dq": 0
+   },
+   "recs": [
+    "Former Hero FC featherweight champion, with two successful title defenses",
+    "Former SMASH Global featherweight champion (won in December 2018)",
+    "Beat future UFC fighters Alexander Hernandez (2013) and Cory Sandhagen (2017) on the regional scene",
+    "Knocked out Dennis Buzukja in 49 seconds at UFC 295",
+    "Received his Brazilian jiu-jitsu black belt in December 2023"
+   ],
+   "goat": "Emmers is a dangerous, experienced fighter on the edge of the featherweight rankings rather than one of the division's elite. His 6-4 UFC record includes losses to Giga Chikadze and Pat Sabatini, so a win over a highly ranked opponent would be his biggest step yet.",
+   "hist": [
+    [
+     "2026-08-22",
+     "Lerryan Douglas",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "3:38",
+     "UFC Fight Night: Hernandez vs. Rodrigues"
+    ],
+    [
+     "2025-11-08",
+     "Hyder Amil",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Bonfim vs. Brown"
+    ],
+    [
+     "2025-03-29",
+     "Gabriel Miranda",
+     "W",
+     "KO/TKO (knee to the body and punches)",
+     1,
+     "4:06",
+     "UFC on ESPN: Moreno vs. Erceg"
+    ],
+    [
+     "2024-03-30",
+     "Nate Landwehr",
+     "L",
+     "KO/TKO (punches)",
+     1,
+     "4:43",
+     "UFC on ESPN: Blanchfield vs. Fiorot"
+    ],
+    [
+     "2023-11-11",
+     "Dennis Buzukja",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "0:49",
+     "UFC 295"
+    ],
+    [
+     "2023-06-24",
+     "Jack Jenkins",
+     "L",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC on ABC: Emmett vs. Topuria"
+    ],
+    [
+     "2023-02-18",
+     "Khusein Askhabov",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Andrade vs. Blanchfield"
+    ],
+    [
+     "2021-08-28",
+     "Pat Sabatini",
+     "L",
+     "Submission (heel hook)",
+     1,
+     "1:53",
+     "UFC on ESPN: Barboza vs. Chikadze"
+    ],
+    [
+     "2020-08-01",
+     "Vince Cachero",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Brunson vs. Shahbazyan"
+    ],
+    [
+     "2020-03-07",
+     "Giga Chikadze",
+     "L",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC 248"
+    ]
+   ]
+  },
+  "Dustin Poirier": {
+   "nick": "The Diamond",
+   "cc": "US",
+   "from": "Lafayette, Louisiana, USA",
+   "born": "1989-01-19",
+   "style": "Boxing-heavy striker with a dangerous guillotine and BJJ black belt",
+   "status": "Retired (July 2025)",
+   "rec": "30-10-0",
+   "div": "Lightweight (retired)",
+   "nc": 1,
+   "ufcRec": "22-9-0",
+   "bio": "Former interim lightweight champion who fought in the UFC from 2011 to 2025. Beat Conor McGregor twice, Max Holloway, Justin Gaethje and Eddie Alvarez, and retired after a five-round loss to Holloway in their BMF trilogy at UFC 318 in his home state of Louisiana.",
+   "next": "Retired — no fights planned.",
+   "fans": "Loved for his toughness, his all-action fights and his charity work through The Good Fight Foundation.",
+   "critics": "Never won the undisputed title — he lost all three of his undisputed lightweight title fights (Khabib, Oliveira, Makhachev).",
+   "debate": "Is he the greatest fighter never to win an undisputed UFC title?",
+   "ht": "5'9\" (175 cm)",
+   "reach": "72\" (183 cm)",
+   "stance": "Southpaw",
+   "team": "American Top Team",
+   "streak": "1 loss",
+   "stats": {
+    "slpm": 5.24,
+    "acc": 50,
+    "sapm": 4.57,
+    "df": 52,
+    "td": 1.15,
+    "tdacc": 31,
+    "tddef": 64,
+    "sub": 1.24,
+    "aft": "10:43",
+    "kd": 0.62
+   },
+   "wm": {
+    "ko": 16,
+    "sub": 7,
+    "dec": 7,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 3,
+    "sub": 4,
+    "dec": 3,
+    "dq": 0
+   },
+   "recs": [
+    "Former UFC interim lightweight champion (beat Max Holloway at UFC 236, 2019).",
+    "Beat Conor McGregor twice in 2021 (UFC 257 and UFC 264).",
+    "10 Fight of the Night bonuses — among the most in UFC history.",
+    "22 UFC wins, one of the highest totals ever.",
+    "Fought for the undisputed lightweight title three times and the BMF title twice."
+   ],
+   "goat": "Poirier is one of the best lightweights of his era and a fan favourite who beat a long list of champions. The main argument against him is that he never won the undisputed belt. Many fans still rank him in the lightweight top 10 of all time.",
+   "hist": [
+    [
+     "2025-07-19",
+     "Max Holloway",
+     "L",
+     "Decision (unanimous)",
+     5,
+     "5:00",
+     "UFC 318 (BMF title)"
+    ],
+    [
+     "2024-06-01",
+     "Islam Makhachev",
+     "L",
+     "Submission (D'Arce choke)",
+     5,
+     "2:42",
+     "UFC 302 (title)"
+    ],
+    [
+     "2024-03-09",
+     "Benoit Saint Denis",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "2:32",
+     "UFC 299"
+    ],
+    [
+     "2023-07-29",
+     "Justin Gaethje",
+     "L",
+     "KO (head kick)",
+     2,
+     "1:00",
+     "UFC 291 (BMF title)"
+    ],
+    [
+     "2022-11-12",
+     "Michael Chandler",
+     "W",
+     "Submission (rear-naked choke)",
+     3,
+     "2:00",
+     "UFC 281"
+    ],
+    [
+     "2021-12-11",
+     "Charles Oliveira",
+     "L",
+     "Submission (rear-naked choke)",
+     3,
+     "1:02",
+     "UFC 269 (title)"
+    ],
+    [
+     "2021-07-10",
+     "Conor McGregor",
+     "W",
+     "TKO (doctor stoppage)",
+     1,
+     "5:00",
+     "UFC 264"
+    ],
+    [
+     "2021-01-24",
+     "Conor McGregor",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "2:32",
+     "UFC 257"
+    ],
+    [
+     "2020-06-27",
+     "Dan Hooker",
+     "W",
+     "Decision (unanimous)",
+     5,
+     "5:00",
+     "UFC on ESPN: Poirier vs. Hooker"
+    ],
+    [
+     "2019-09-07",
+     "Khabib Nurmagomedov",
+     "L",
+     "Submission (rear-naked choke)",
+     3,
+     "2:06",
+     "UFC 242 (title)"
+    ],
+    [
+     "2019-04-13",
+     "Max Holloway",
+     "W",
+     "Decision (unanimous)",
+     5,
+     "5:00",
+     "UFC 236 (interim title)"
+    ],
+    [
+     "2018-07-28",
+     "Eddie Alvarez",
+     "W",
+     "KO/TKO (strikes)",
+     2,
+     "4:05",
+     "UFC on FOX 30"
+    ]
+   ]
   }
  },
  "upcoming": [
-  {
-   "id": "fn-riyadh-2026-12-05",
-   "name": "UFC Fight Night: Adesanya vs. Kopylov",
-   "venue": "ANB Arena, Riyadh, Saudi Arabia",
-   "times": [
-    {
-     "seg": "Prelims",
-     "utc": "2026-12-05T15:00:00Z"
-    },
-    {
-     "seg": "Main card",
-     "utc": "2026-12-05T18:00:00Z"
-    }
-   ],
-   "bouts": [
-    {
-     "id": "fnriyadh-adesanya-kopylov",
-     "a": "Israel Adesanya",
-     "b": "Roman Kopylov",
-     "wc": "Middleweight",
-     "tag": "Main event",
-     "rds": 5,
-     "seg": "main"
-    },
-    {
-     "id": "fnriyadh-garry-amosov",
-     "a": "Ian Machado Garry",
-     "b": "Yaroslav Amosov",
-     "wc": "Welterweight",
-     "tag": "Co-main event",
-     "rds": 3,
-     "seg": "main"
-    },
-    {
-     "id": "fnriyadh-riley-santos",
-     "a": "Luke Riley",
-     "b": "Gabriel Santos",
-     "wc": "Featherweight",
-     "rds": 3,
-     "seg": "main"
-    },
-    {
-     "id": "fnriyadh-chokheli-dulatov",
-     "a": "Levan Chokheli",
-     "b": "Islam Dulatov",
-     "wc": "Welterweight",
-     "rds": 3,
-     "seg": "main"
-    },
-    {
-     "id": "fnriyadh-santos-abdullaev",
-     "a": "Mairon Santos",
-     "b": "Akbar Abdullaev",
-     "wc": "Lightweight",
-     "rds": 3,
-     "seg": "main"
-    },
-    {
-     "id": "fnriyadh-tuchalov-cutelaba",
-     "a": "Magomed Tuchalov",
-     "b": "Ion Cutelaba",
-     "wc": "Light heavyweight",
-     "rds": 3,
-     "seg": "main"
-    },
-    {
-     "id": "fnriyadh-satybaldiev-gnizditskiy",
-     "a": "Uran Satybaldiev",
-     "b": "Ivan Gnizditskiy",
-     "wc": "Light heavyweight",
-     "rds": 3,
-     "seg": "prelims"
-    },
-    {
-     "id": "fnriyadh-hussein-sosa",
-     "a": "Abdul Hussein",
-     "b": "Hecher Sosa",
-     "wc": "Bantamweight",
-     "rds": 3,
-     "seg": "prelims"
-    },
-    {
-     "id": "fnriyadh-rebecki-brener",
-     "a": "Mateusz Rebecki",
-     "b": "Elves Brener",
-     "wc": "Lightweight",
-     "rds": 3,
-     "seg": "prelims"
-    },
-    {
-     "id": "fnriyadh-rodrigues-duclos",
-     "a": "Modestino Rodrigues",
-     "b": "Matthieu Letho Duclos",
-     "wc": "Middleweight",
-     "rds": 3,
-     "seg": "prelims"
-    },
-    {
-     "id": "fnriyadh-silva-filho",
-     "a": "Bruno Silva",
-     "b": "Jafel Filho",
-     "wc": "Flyweight",
-     "rds": 3,
-     "seg": "prelims"
-    },
-    {
-     "id": "fnriyadh-andrusca-osmanli",
-     "a": "Pavel Andrusca",
-     "b": "Mehemmedeli Osmanli",
-     "wc": "Bantamweight",
-     "rds": 3,
-     "seg": "prelims"
-    },
-    {
-     "id": "fnriyadh-tulio-park",
-     "a": "Marco Tulio",
-     "b": "JunYong Park",
-     "wc": "Middleweight",
-     "rds": 3,
-     "seg": "prelims"
-    },
-    {
-     "id": "fnriyadh-daniyalbekov-bryczek",
-     "a": "Anvarbek Daniyalbekov",
-     "b": "Robert Bryczek",
-     "wc": "Middleweight",
-     "rds": 3,
-     "seg": "prelims"
-    }
-   ],
-   "note": "Shara Magomedov pulled out with illness on 3 December. #14-ranked Roman Kopylov stepped in on two days' notice and both men made weight."
-  },
   {
    "id": "ufc-335",
    "name": "UFC 335: Oliveira vs. Lopes",
@@ -11761,20 +12438,12 @@
      "seg": "main"
     },
     {
-     "id": "ufc335-cavalcanti-montague",
-     "a": "Jacqueline Cavalcanti",
-     "b": "Michelle Montague",
-     "wc": "Women's bantamweight",
+     "id": "ufc335-pinas-ewert",
+     "a": "Damian Pinas",
+     "b": "Chris Ewert",
+     "wc": "Light heavyweight",
      "rds": 3,
-     "seg": "early"
-    },
-    {
-     "id": "ufc335-hill-dyer",
-     "a": "Angela Hill",
-     "b": "Shanelle Dyer",
-     "wc": "Women's strawweight",
-     "rds": 3,
-     "seg": "tbc"
+     "seg": "main"
     },
     {
      "id": "ufc335-phillips-ewing",
@@ -11801,6 +12470,22 @@
      "seg": "prelims"
     },
     {
+     "id": "ufc335-hill-dyer",
+     "a": "Angela Hill",
+     "b": "Shanelle Dyer",
+     "wc": "Women's strawweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "ufc335-cavalcanti-montague",
+     "a": "Jacqueline Cavalcanti",
+     "b": "Michelle Montague",
+     "wc": "Women's bantamweight",
+     "rds": 3,
+     "seg": "early"
+    },
+    {
      "id": "ufc335-pasley-tafa",
      "a": "Quentin Pasley",
      "b": "Junior Tafa",
@@ -11815,9 +12500,25 @@
      "wc": "Flyweight",
      "rds": 3,
      "seg": "early"
+    },
+    {
+     "id": "ufc335-gordon-green",
+     "a": "Jared Gordon",
+     "b": "King Green",
+     "wc": "Catchweight (165 lb)",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "ufc335-wellmaker-yannis",
+     "a": "Malcolm Wellmaker",
+     "b": "John Yannis",
+     "wc": "Bantamweight",
+     "rds": 3,
+     "seg": "tbc"
     }
    ],
-   "note": "Maycee Barber pulled out, so her fight with Carli Judice is off. Damian Pinas is reported to face unbeaten Chris Ewert after Baisangur Susurkaev broke his foot — not official yet (UFC.com still lists Pinas vs Susurkaev). Ronald Humphrey vs Nikolay Veretennikov is no longer listed on the card. Angela Hill vs Shanelle Dyer is still booked, but its spot on the card isn't confirmed."
+   "note": "Damian Pinas now faces Chris Ewert at light heavyweight on the main card, after Baisangur Susurkaev broke his foot. Maycee Barber pulled out, so her fight with Carli Judice is off. Two late additions: Jared Gordon vs King Green (165-pound catchweight) and Malcolm Wellmaker vs John Yannis. Ronald Humphrey's UFC debut is off after his opponent Nikolay Veretennikov was injured and no replacement was found. Charles Oliveira had a dental procedure this week, but his fight with Lopes is still on."
   },
   {
    "id": "fn-dallas-2027-01-16",
@@ -12185,10 +12886,58 @@
    "times": [],
    "dateLocal": "2027-02-20",
    "bouts": [],
-   "note": "Fights not announced yet."
+   "note": "No fights officially announced yet. Billy Quarantillo vs Adam Livingston (lightweight) was reported on 2 Dec, and a Sean Strickland vs Nassourdine Imavov middleweight rematch has been rumoured as the headliner — neither is official."
   }
  ],
  "news": [
+  {
+   "d": "2026-12-06",
+   "tag": "Health",
+   "h": "Oliveira still set for UFC 335 after a dental procedure",
+   "s": "Charles Oliveira needed a dental procedure about a week before his BMF title fight with Diego Lopes. There's no sign the main event is in danger, though it could delay his arrival for fight week in Las Vegas.",
+   "src": "Yahoo Sports",
+   "u": "https://sports.yahoo.com/mma/articles/ufc-335-main-event-charles-132726672.html"
+  },
+  {
+   "d": "2026-12-06",
+   "tag": "Results",
+   "h": "Riyadh bonuses: four $100,000 Performance of the Night awards",
+   "s": "Roman Kopylov, Ian Machado Garry, Mairon Santos and Jafel Filho each earned a $100,000 Performance of the Night bonus at UFC Riyadh.",
+   "src": "Fightbook MMA",
+   "u": "https://www.fightbookmma.com/ufc-riyadh-2026-results/"
+  },
+  {
+   "d": "2026-12-06",
+   "tag": "Fight changes",
+   "h": "UFC 335 adds Gordon vs Green and Wellmaker vs Yannis",
+   "s": "Jared Gordon vs King Green (at 165 pounds) and Malcolm Wellmaker vs John Yannis have been added to UFC 335. Ronald Humphrey's debut is off after his opponent got injured.",
+   "src": "Nacionale",
+   "u": "https://www.nacionale.com/en/articles/when-is-ufc-335-date-start-time-fight-card-oliveira-lopes-how-to-watch"
+  },
+  {
+   "d": "2026-12-06",
+   "tag": "Results",
+   "h": "Roman Kopylov upsets Israel Adesanya in Riyadh",
+   "s": "Short-notice replacement Roman Kopylov beat former champion Israel Adesanya by unanimous decision (49-46, 48-47, 48-47) in the UFC Riyadh main event. It is Adesanya's fifth loss in a row, while Kopylov has now won three straight.",
+   "src": "ESPN",
+   "u": "https://www.espn.com.mx/mma/fightcenter/_/id/600062700/liga/ufc"
+  },
+  {
+   "d": "2026-12-06",
+   "tag": "Title picture",
+   "h": "Ian Machado Garry stops Yaroslav Amosov in round 4",
+   "s": "Ian Machado Garry handed Yaroslav Amosov only the second loss of his 31-fight career, finishing him with a body kick and punches at 3:48 of the fourth round in Riyadh. The win bounces Garry back from his title loss to Islam Makhachev and keeps him near the top of the welterweight rankings.",
+   "src": "ESPN",
+   "u": "https://www.espn.com.mx/mma/fightcenter/_/id/600062700/liga/ufc"
+  },
+  {
+   "d": "2026-12-06",
+   "tag": "Fight changes",
+   "h": "UFC 335: Pinas vs Ewert is now official",
+   "s": "Damian Pinas will face Chris Ewert at light heavyweight on the UFC 335 main card this weekend. Ewert replaces Baisangur Susurkaev, who broke his foot.",
+   "src": "UFC.com",
+   "u": "https://www.ufc.com/event/ufc-335"
+  },
   {
    "d": "2026-12-03",
    "tag": "Fight changes",
@@ -12286,14 +13035,6 @@
    "u": "https://cagesidepress.com/2026/11/14/mike-perry-re-signs-with-the-ufc-after-five-years/"
   },
   {
-   "d": "2026-11-09",
-   "tag": "Off the cage",
-   "h": "Dana White says no to a White House job offer",
-   "s": "President Trump publicly offered the UFC boss the White House press secretary role on 7 November; White turned it down to stay with the UFC.",
-   "src": "Complex",
-   "u": "https://www.complex.com/sports/a/treyalston/dana-white-trump-press-secretary-offer"
-  },
-  {
    "d": "2026-10-31",
    "tag": "Title picture",
    "h": "Islam Makhachev: next fight will be 'one of the last'",
@@ -12316,17 +13057,188 @@
    "s": "Lopes moves up to lightweight after two featherweight title fights with Volkanovski. Alex Pereira vs Sergei Pavlovich is the co-main.",
    "src": "Cageside Press",
    "u": "https://cagesidepress.com/2026/10/03/charles-oliveira-vs-diego-lopes-bmf-title-fight-tops-ufc-335/"
-  },
-  {
-   "d": "2026-09-14",
-   "tag": "Health",
-   "h": "Tom Aspinall vacates the heavyweight title",
-   "s": "He said he didn't want to hold up the division while he recovers from his eye injury.",
-   "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/9/14/tom-aspinall-vacates-ufc-heavyweight-title-due-to-eye-injury"
   }
  ],
  "past": [
+  {
+   "id": "fn-riyadh-2026-12-05",
+   "name": "UFC Fight Night: Adesanya vs. Kopylov",
+   "date": "2026-12-05",
+   "city": "Riyadh, Saudi Arabia",
+   "bouts": [
+    {
+     "wc": "Middleweight",
+     "w": "Roman Kopylov",
+     "l": "Israel Adesanya",
+     "m": "Decision (unanimous)",
+     "r": 5,
+     "t": "5:00",
+     "sc": [
+      "49-46",
+      "48-47",
+      "48-47"
+     ],
+     "id": "fnriyadh-adesanya-kopylov"
+    },
+    {
+     "wc": "Welterweight",
+     "w": "Ian Machado Garry",
+     "l": "Yaroslav Amosov",
+     "m": "KO/TKO (body kick and punches)",
+     "r": 4,
+     "t": "3:48",
+     "id": "fnriyadh-garry-amosov"
+    },
+    {
+     "wc": "Featherweight",
+     "w": "Luke Riley",
+     "l": "Gabriel Santos",
+     "m": "Decision (unanimous)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "29-28",
+      "29-28",
+      "29-28"
+     ],
+     "id": "fnriyadh-riley-santos"
+    },
+    {
+     "wc": "Welterweight",
+     "w": "Levan Chokheli",
+     "l": "Islam Dulatov",
+     "m": "Decision (split)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "30-27",
+      "29-28",
+      "28-29"
+     ],
+     "id": "fnriyadh-chokheli-dulatov"
+    },
+    {
+     "wc": "Lightweight",
+     "w": "Mairon Santos",
+     "l": "Akbar Abdullaev",
+     "m": "KO/TKO (head kick)",
+     "r": 2,
+     "t": "0:44",
+     "id": "fnriyadh-santos-abdullaev"
+    },
+    {
+     "wc": "Light heavyweight",
+     "w": "Magomed Tuchalov",
+     "l": "Ion Cutelaba",
+     "m": "Decision (split)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "29-28",
+      "29-28",
+      "28-29"
+     ],
+     "id": "fnriyadh-tuchalov-cutelaba"
+    },
+    {
+     "wc": "Light heavyweight",
+     "w": "Uran Satybaldiev",
+     "l": "Ivan Gnizditskiy",
+     "m": "KO/TKO (punches)",
+     "r": 2,
+     "t": "4:03",
+     "id": "fnriyadh-satybaldiev-gnizditskiy"
+    },
+    {
+     "wc": "Bantamweight",
+     "w": "Abdul Hussein",
+     "l": "Hecher Sosa",
+     "m": "Decision (unanimous)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "29-28",
+      "29-28",
+      "29-28"
+     ],
+     "id": "fnriyadh-hussein-sosa"
+    },
+    {
+     "wc": "Lightweight",
+     "w": "Elves Brener",
+     "l": "Mateusz Rebecki",
+     "m": "KO/TKO (punches)",
+     "r": 2,
+     "t": "4:01",
+     "id": "fnriyadh-rebecki-brener"
+    },
+    {
+     "wc": "Middleweight",
+     "w": "Matthieu Letho Duclos",
+     "l": "Modestino Rodrigues",
+     "m": "Decision (unanimous)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "29-28",
+      "29-28",
+      "29-28"
+     ],
+     "id": "fnriyadh-rodrigues-duclos"
+    },
+    {
+     "wc": "Flyweight",
+     "w": "Jafel Filho",
+     "l": "Bruno Silva",
+     "m": "Submission (triangle choke)",
+     "r": 1,
+     "t": "3:23",
+     "id": "fnriyadh-silva-filho"
+    },
+    {
+     "wc": "Bantamweight",
+     "w": "Pavel Andrusca",
+     "l": "Mehemmedeli Osmanli",
+     "m": "Decision (split)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "29-28",
+      "28-29",
+      "29-28"
+     ],
+     "id": "fnriyadh-andrusca-osmanli"
+    },
+    {
+     "wc": "Middleweight",
+     "w": "JunYong Park",
+     "l": "Marco Tulio",
+     "m": "Decision (split)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "29-28",
+      "28-29",
+      "29-28"
+     ],
+     "id": "fnriyadh-tulio-park"
+    },
+    {
+     "wc": "Middleweight",
+     "w": "Anvarbek Daniyalbekov",
+     "l": "Robert Bryczek",
+     "m": "Decision (unanimous)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "30-27",
+      "30-27",
+      "30-26"
+     ],
+     "id": "fnriyadh-daniyalbekov-bryczek"
+    }
+   ]
+  },
   {
    "id": "ufc-334",
    "name": "UFC 334: Gane vs. Hokit",
@@ -14397,40 +15309,6 @@
      "t": "3:18"
     }
    ]
-  },
-  {
-   "id": "ufc-323",
-   "name": "UFC 323: Dvalishvili vs. Yan 2",
-   "date": "2025-12-06",
-   "city": "Las Vegas, USA",
-   "num": true,
-   "cards": "https://www.ufc.com/news/official-judges-scorecards-ufc-323-dvalishvili-vs-yan-2",
-   "bouts": [
-    {
-     "wc": "Bantamweight",
-     "w": "Petr Yan",
-     "l": "Merab Dvalishvili",
-     "m": "Decision (unanimous)",
-     "r": 5,
-     "t": "5:00",
-     "sc": [
-      "49-46",
-      "49-46",
-      "48-47"
-     ],
-     "ti": "Bantamweight title"
-    },
-    {
-     "wc": "Flyweight",
-     "w": "Joshua Van",
-     "l": "Alexandre Pantoja",
-     "m": "KO/TKO (injury — Pantoja's elbow)",
-     "r": 1,
-     "t": "0:26",
-     "ti": "Flyweight title"
-    }
-   ],
-   "note": "Only the two title fights are listed for this event so far."
   }
  ],
  "classics": [
@@ -14674,30 +15552,6 @@
   }
  ],
  "tape": {
-  "Israel Adesanya": {
-   "cc": "NZ",
-   "rec": "24-6-0",
-   "ht": "6'4\" (193 cm)",
-   "reach": "80\" (203 cm)",
-   "born": "1989-07-22",
-   "stance": "Switch"
-  },
-  "Ian Machado Garry": {
-   "cc": "IE",
-   "rec": "17-2-0",
-   "ht": "6'3\" (191 cm)",
-   "reach": "74.5\" (189 cm)",
-   "born": "1997-11-17",
-   "stance": "Orthodox"
-  },
-  "Yaroslav Amosov": {
-   "cc": "UA",
-   "rec": "30-1-0",
-   "ht": "6'0\" (183 cm)",
-   "reach": "75\" (191 cm)",
-   "born": "1993-09-09",
-   "stance": "Orthodox"
-  },
   "Charles Oliveira": {
    "cc": "BR",
    "rec": "37-11-0",
@@ -14873,14 +15727,6 @@
    "reach": "70.5\" (179 cm)",
    "born": "1995-11-30",
    "stance": "Switch"
-  },
-  "Roman Kopylov": {
-   "cc": "RU",
-   "rec": "16-5-0",
-   "ht": "6'0\" (183 cm)",
-   "reach": "75\" (191 cm)",
-   "born": "1992-05-04",
-   "stance": "Southpaw"
   }
  },
  "rankHistory": [
@@ -20854,8 +21700,8 @@
   }
  ],
  "records": {
-  "asOf": "2026-12-02",
-  "src": "AgentMMA UFC record book (all UFC fights since UFC 1), checked 2 Dec 2026. The official UFC Record Book only counts fights from UFC 28, so a few numbers differ",
+  "asOf": "2026-12-07",
+  "src": "AgentMMA UFC record book (all UFC fights since UFC 1), checked 7 Dec 2026. The official UFC Record Book only counts fights from UFC 28, so a few numbers differ",
   "singles": [
    {
     "t": "Fastest knockout",
