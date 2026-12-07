@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:10:00+11:00",
+ "updated": "2026-12-08T05:45:00+11:00",
  "rankingsAsOf": "2026-11-25",
  "p4pAsOf": "2026-11-25",
  "windowStart": "2025-12-07",
@@ -12386,6 +12386,321 @@
      2,
      "4:05",
      "UFC on FOX 30"
+    ]
+   ]
+  },
+  "Daniel Rodriguez": {
+   "nick": "D-Rod",
+   "cc": "US",
+   "from": "Alhambra, California, USA",
+   "born": "1986-12-31",
+   "style": "High-volume southpaw boxer who likes to stand and trade",
+   "status": "Unranked welterweight",
+   "rec": "20-6-0",
+   "div": "Welterweight",
+   "bio": "A tough veteran who came to the UFC through Dana White's Contender Series. He won three straight in 2024-25, including a decision over Kevin Holland, but was knocked out by Uros Medic in 30 seconds in August 2026.",
+   "next": "Co-main vs Roberto Soldic, UFC Fight Night: Rodriguez vs. Garcia (Dallas) — Sun 17 Jan 2027 (Sydney).",
+   "fans": "Entertaining and durable, with a big work rate — he throws a lot of strikes every round.",
+   "critics": "Has come up short against the best welterweights he's faced, like Ian Machado Garry and Neil Magny.",
+   "debate": "At 40, can he still hang with younger contenders, or is this a gatekeeper fight for Soldic?",
+   "nc": 0,
+   "ufcRec": "10-5-0",
+   "ht": "6'1\" (185 cm)",
+   "reach": "74\" (188 cm)",
+   "stance": "Southpaw",
+   "team": "10th Planet Jiu-Jitsu",
+   "streak": "1 loss",
+   "stats": {
+    "slpm": 7.18,
+    "acc": 49,
+    "sapm": 5.36,
+    "df": 57,
+    "td": 0.2,
+    "tdacc": 29,
+    "tddef": 64,
+    "sub": 0.1,
+    "ctrl": 4.9,
+    "aft": "10:52",
+    "kd": 0.67
+   },
+   "wm": {
+    "ko": 3,
+    "sub": 1,
+    "dec": 6,
+    "scope": "UFC"
+   },
+   "lm": {
+    "ko": 2,
+    "sub": 1,
+    "dec": 2,
+    "dq": 0
+   },
+   "recs": [
+    "Lands about 7 significant strikes a minute — one of the busiest strikers at welterweight.",
+    "10 UFC wins, including Kevin Holland, Li Jingliang and Kevin Lee."
+   ],
+   "goat": "Not part of the all-time conversation — he's known as a reliable, fun veteran rather than a title contender.",
+   "hist": [
+    [
+     "2026-08-01",
+     "Uros Medic",
+     "L",
+     "KO/TKO",
+     1,
+     "0:30",
+     "UFC Fight Night: Medic vs. Rodriguez"
+    ],
+    [
+     "2025-07-19",
+     "Kevin Holland",
+     "W",
+     "Decision",
+     3,
+     "5:00",
+     "UFC 318"
+    ],
+    [
+     "2025-05-03",
+     "Santiago Ponzinibbio",
+     "W",
+     "KO/TKO",
+     3,
+     "1:12",
+     "UFC Fight Night: Sandhagen vs. Figueiredo"
+    ],
+    [
+     "2024-10-12",
+     "Alex Morono",
+     "W",
+     "Decision",
+     3,
+     "5:00",
+     "UFC Fight Night: Royval vs. Taira"
+    ],
+    [
+     "2024-06-22",
+     "Kelvin Gastelum",
+     "L",
+     "Decision",
+     3,
+     "5:00",
+     "UFC Fight Night: Whittaker vs. Aliskerov"
+    ],
+    [
+     "2023-05-13",
+     "Ian Machado Garry",
+     "L",
+     "KO/TKO",
+     1,
+     "2:57",
+     "UFC Fight Night: Rozenstruik vs. Almeida"
+    ],
+    [
+     "2022-11-05",
+     "Neil Magny",
+     "L",
+     "Submission",
+     3,
+     "3:33",
+     "UFC Fight Night: Rodriguez vs. Lemos"
+    ],
+    [
+     "2022-09-10",
+     "Li Jingliang",
+     "W",
+     "Decision",
+     3,
+     "5:00",
+     "UFC 279"
+    ],
+    [
+     "2021-08-28",
+     "Kevin Lee",
+     "W",
+     "Decision",
+     3,
+     "5:00",
+     "UFC Fight Night: Barboza vs. Chikadze"
+    ],
+    [
+     "2021-07-17",
+     "Preston Parsons",
+     "W",
+     "KO/TKO",
+     1,
+     "3:47",
+     "UFC Fight Night: Makhachev vs. Moises"
+    ]
+   ]
+  },
+  "Roberto Soldic": {
+   "nick": "Robocop",
+   "cc": "HR",
+   "from": "Born in Nova Bila, Bosnia and Herzegovina; fights for Croatia",
+   "born": "1995-01-25",
+   "style": "Aggressive southpaw striker with heavy power",
+   "status": "Unranked welterweight (UFC newcomer)",
+   "rec": "22-4-0",
+   "div": "Welterweight",
+   "bio": "A former two-division KSW champion in Poland who also fought in ONE Championship before joining the UFC. He won his UFC debut by decision over Khaos Williams at UFC 332 in October 2026.",
+   "next": "Co-main vs Daniel Rodriguez, UFC Fight Night: Rodriguez vs. Garcia (Dallas) — Sun 17 Jan 2027 (Sydney).",
+   "fans": "One of the best-known European fighters outside the UFC — fans see him as a real threat at welterweight.",
+   "critics": "Has only one UFC fight so far, so he still has to prove himself against ranked opposition.",
+   "debate": "How high can he climb at welterweight now that he's finally in the UFC?",
+   "nc": 1,
+   "ufcRec": "1-0-0",
+   "ht": "5'10.5\" (179 cm)",
+   "reach": "73\" (185 cm)",
+   "stance": "Southpaw",
+   "team": "",
+   "streak": "1 win",
+   "stats": {
+    "slpm": 6.27,
+    "acc": 58,
+    "sapm": 1.8,
+    "df": 75,
+    "td": 3.0,
+    "tdacc": 100,
+    "tddef": null,
+    "sub": 0.0,
+    "ctrl": 30.2,
+    "aft": "15:00",
+    "kd": 0.0
+   },
+   "wm": {
+    "ko": 0,
+    "sub": 0,
+    "dec": 1,
+    "scope": "UFC"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 0,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Former KSW champion in two weight classes.",
+    "Won his UFC debut over Khaos Williams at UFC 332."
+   ],
+   "goat": "Too early — he only has one UFC fight. His KSW title run makes him one of the most accomplished European fighters to join the UFC recently.",
+   "hist": [
+    [
+     "2026-10-03",
+     "Khaos Williams",
+     "W",
+     "Decision",
+     3,
+     "5:00",
+     "UFC 332"
+    ]
+   ]
+  },
+  "Vinicius Oliveira": {
+   "nick": "LokDog",
+   "cc": "BR",
+   "from": "Porto Alegre, Brazil",
+   "born": "1995-11-30",
+   "style": "Switch-stance striker with knockout power and decent wrestling",
+   "status": "Unranked featherweight",
+   "rec": "24-4-0",
+   "div": "Featherweight",
+   "bio": "Came to the UFC through Dana White's Contender Series and won his first five UFC fights, beating Said Nurmagomedov and Kyler Phillips. His only UFC loss was a submission to Mario Bautista in February 2026, and he bounced back by stopping Andre Fili.",
+   "next": "Co-main vs Pat Sabatini, UFC Fight Night: Bonfim vs. Brady (Las Vegas) — Sun 24 Jan 2027 (Sydney).",
+   "fans": "Exciting, powerful striker who has beaten solid names quickly.",
+   "critics": "The Bautista loss showed he can be caught on the ground — Sabatini is a grappler too.",
+   "debate": "Can his striking keep him off the mat against Sabatini's grappling?",
+   "nc": 0,
+   "ufcRec": "5-1-0",
+   "ht": "5'9\" (175 cm)",
+   "reach": "70.5\" (179 cm)",
+   "stance": "Switch",
+   "team": "Sombra Team",
+   "streak": "1 win",
+   "stats": {
+    "slpm": 5.28,
+    "acc": 48,
+    "sapm": 2.88,
+    "df": 59,
+    "td": 1.3,
+    "tdacc": 44,
+    "tddef": 70,
+    "sub": 0.2,
+    "ctrl": 16.8,
+    "aft": "13:14",
+    "kd": 0.63
+   },
+   "wm": {
+    "ko": 2,
+    "sub": 0,
+    "dec": 3,
+    "scope": "UFC"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 1,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Won his first five UFC fights.",
+    "Wins over Said Nurmagomedov, Kyler Phillips and Andre Fili."
+   ],
+   "goat": "Not in the all-time debate yet — he's a rising contender still building his UFC résumé.",
+   "hist": [
+    [
+     "2026-06-20",
+     "Andre Fili",
+     "W",
+     "KO/TKO",
+     2,
+     "4:56",
+     "UFC Fight Night: Kape vs. Horiguchi"
+    ],
+    [
+     "2026-02-07",
+     "Mario Bautista",
+     "L",
+     "Submission",
+     2,
+     "4:46",
+     "UFC Fight Night: Bautista vs. Oliveira"
+    ],
+    [
+     "2025-07-19",
+     "Kyler Phillips",
+     "W",
+     "Decision",
+     3,
+     "5:00",
+     "UFC 318"
+    ],
+    [
+     "2025-02-01",
+     "Said Nurmagomedov",
+     "W",
+     "Decision",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Imavov"
+    ],
+    [
+     "2024-06-29",
+     "Ricky Simon",
+     "W",
+     "Decision",
+     3,
+     "5:00",
+     "UFC 303"
+    ],
+    [
+     "2024-03-02",
+     "Benardo Sopaj",
+     "W",
+     "KO/TKO",
+     3,
+     "4:41",
+     "UFC Fight Night: Rozenstruik vs. Gaziev"
     ]
    ]
   }
