@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T05:49:05+11:00",
+ "updated": "2026-12-11T06:10:00+11:00",
  "rankingsAsOf": "2026-12-05",
  "p4pAsOf": "2026-11-25",
- "windowStart": "2025-12-10",
+ "windowStart": "2025-12-11",
  "favourites": [
   "Islam Makhachev",
   "Khamzat Chimaev",
@@ -13520,6 +13520,726 @@
      "UFC Fight Night: Makhachev vs. Green"
     ]
    ]
+  },
+  "David Martinez": {
+   "cc": "MX",
+   "nick": "",
+   "from": "Mexico City, Mexico",
+   "born": "1998-08-03",
+   "style": "Sharp, patient kickboxer with heavy power — 10 of his 15 wins are knockouts",
+   "status": "#7 bantamweight",
+   "bio": "David Martinez is a Mexican bantamweight who won the Combate Global bantamweight tournament before earning his UFC contract on Dana White's Contender Series in 2024. He is unbeaten in the UFC, knocking out Saimon Oliveira on debut and then outpointing veterans Rob Font, Marlon Vera and Dan Ige. His only pro loss was a split decision back in 2021.",
+   "next": "Not booked yet",
+   "fans": "See him as Mexico's next big bantamweight — calm, technical and still improving fast.",
+   "critics": "Say his last three wins all went the distance and he still needs a statement win over a top-5 opponent.",
+   "debate": "Is Martinez ready for the bantamweight top five?",
+   "nc": 0,
+   "ufcRec": "4-0-0",
+   "ht": "5'6\" (168 cm)",
+   "reach": "67.5\" (171 cm)",
+   "stance": "",
+   "team": "Bonebreakers MMA",
+   "streak": "11 wins",
+   "stats": {
+    "slpm": 4.5,
+    "acc": 45,
+    "sapm": 2.65,
+    "df": 71,
+    "td": 0.7,
+    "tdacc": 0,
+    "tddef": 100,
+    "sub": 0.0,
+    "ctrl": "",
+    "aft": "12:56",
+    "kd": 0.23
+   },
+   "wm": {
+    "ko": 10,
+    "sub": 0,
+    "dec": 5,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 0,
+    "dec": 1,
+    "dq": 0
+   },
+   "recs": [
+    "Unbeaten in the UFC (4-0)",
+    "Former Combate Global bantamweight champion",
+    "Performance of the Night on his UFC debut vs Saimon Oliveira",
+    "Won 11 fights in a row"
+   ],
+   "goat": "Martinez is a rising contender rather than an all-time great. If he keeps beating ranked veterans the way he has, he could become one of Mexico's most important bantamweights.",
+   "hist": [
+    [
+     "2026-09-12",
+     "Dan Ige",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "Noche UFC: Silva vs. Delgado"
+    ],
+    [
+     "2026-02-28",
+     "Marlon Vera",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Moreno vs. Kavanagh"
+    ],
+    [
+     "2025-09-13",
+     "Rob Font",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "Noche UFC: Lopes vs. Silva"
+    ],
+    [
+     "2025-03-29",
+     "Saimon Oliveira",
+     "W",
+     "KO/TKO (knee and punches)",
+     1,
+     "4:38",
+     "UFC on ESPN: Moreno vs. Erceg"
+    ],
+    [
+     "2024-10-01",
+     "Xavier Franklin",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "Dana White's Contender Series 74"
+    ],
+    [
+     "2023-05-28",
+     "Jose Zarauz",
+     "W",
+     "KO (spinning wheel kick)",
+     4,
+     "4:17",
+     "Combate Global"
+    ],
+    [
+     "2022-10-07",
+     "Axel Osuna",
+     "W",
+     "KO/TKO (punches)",
+     4,
+     "4:14",
+     "Combate Global"
+    ],
+    [
+     "2022-05-27",
+     "Arturo Vergara",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "2:08",
+     "Combate Global"
+    ],
+    [
+     "2021-05-29",
+     "Francisco Rivera",
+     "W",
+     "KO (head kick and punches)",
+     2,
+     "0:17",
+     "Combate Global (tournament final)"
+    ],
+    [
+     "2021-05-29",
+     "Alan Cantú",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "Combate Global (tournament semi-final)"
+    ]
+   ]
+  },
+  "Mike Malott": {
+   "cc": "CA",
+   "nick": "Proper",
+   "from": "Burlington, Ontario, Canada",
+   "born": "1991-11-07",
+   "style": "Aggressive all-rounder — hard hitter with dangerous chokes",
+   "status": "#8 welterweight",
+   "bio": "Mike Malott is a Canadian welterweight who earned his UFC contract with a 39-second guillotine on Dana White's Contender Series in 2021. His only UFC loss was a late knockout against Neil Magny in 2024. Since then he has won four in a row, including knockouts of Gilbert Burns and Joaquin Buckley in 2026 that pushed him into the top 10.",
+   "next": "Not booked yet",
+   "fans": "Love his finishing instinct and say he is Canada's best welterweight right now.",
+   "critics": "Point out he has been finished before (by Magny) and still hasn't beaten a top-5 welterweight.",
+   "debate": "Can Malott crack the welterweight top five in 2027?",
+   "nc": 0,
+   "ufcRec": "8-1-0",
+   "ht": "6'1\" (185 cm)",
+   "reach": "73\" (185 cm)",
+   "stance": "",
+   "team": "Niagara Top Team",
+   "streak": "4 wins",
+   "stats": {
+    "slpm": 4.09,
+    "acc": 50,
+    "sapm": 2.99,
+    "df": 58,
+    "td": 1.51,
+    "tdacc": 0,
+    "tddef": 57,
+    "sub": 0.6,
+    "ctrl": "",
+    "aft": "9:03",
+    "kd": 0.9
+   },
+   "wm": {
+    "ko": 7,
+    "sub": 6,
+    "dec": 2,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 2,
+    "sub": 0,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Three Performance of the Night bonuses",
+    "Knocked out Gilbert Burns and Joaquin Buckley in 2026",
+    "Four UFC wins in under a minute (per UFC.com)",
+    "Former XFFC lightweight champion"
+   ],
+   "goat": "Malott isn't part of the all-time debate yet. His 2026 run makes him one of the best Canadian fighters on the roster, and a top-5 win would make him a real title threat.",
+   "hist": [
+    [
+     "2026-10-17",
+     "Joaquin Buckley",
+     "W",
+     "KO/TKO",
+     2,
+     "2:32",
+     "UFC Fight Night: Buckley vs. Malott"
+    ],
+    [
+     "2026-04-18",
+     "Gilbert Burns",
+     "W",
+     "KO/TKO (punches)",
+     3,
+     "2:08",
+     "UFC Fight Night: Burns vs. Malott"
+    ],
+    [
+     "2025-10-18",
+     "Kevin Holland",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: de Ridder vs. Allen"
+    ],
+    [
+     "2025-05-10",
+     "Charles Radtke",
+     "W",
+     "KO (punches)",
+     2,
+     "0:26",
+     "UFC 315"
+    ],
+    [
+     "2024-11-02",
+     "Trevin Giles",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Moreno vs. Albazi"
+    ],
+    [
+     "2024-01-20",
+     "Neil Magny",
+     "L",
+     "KO/TKO (punches)",
+     3,
+     "4:45",
+     "UFC 297"
+    ],
+    [
+     "2023-06-10",
+     "Adam Fugitt",
+     "W",
+     "Submission (guillotine choke)",
+     2,
+     "1:06",
+     "UFC 289"
+    ],
+    [
+     "2023-02-25",
+     "Yohan Lainesse",
+     "W",
+     "Submission (arm-triangle choke)",
+     1,
+     "4:15",
+     "UFC Fight Night: Muniz vs. Allen"
+    ],
+    [
+     "2022-04-09",
+     "Mickey Gall",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "3:41",
+     "UFC 273"
+    ],
+    [
+     "2021-10-05",
+     "Shimon Smotritsky",
+     "W",
+     "Submission (guillotine choke)",
+     1,
+     "0:39",
+     "Dana White's Contender Series 42"
+    ]
+   ]
+  },
+  "Uros Medic": {
+   "cc": "RS",
+   "nick": "The Doctor",
+   "from": "Novi Sad, Serbia · fights out of Anchorage, Alaska",
+   "born": "1993-04-25",
+   "style": "Explosive knockout striker — most of his fights end in round one",
+   "status": "#9 welterweight",
+   "bio": "Uroš Medić is a Serbian striker and former K-1 champion who lives and trains in the USA. Almost all of his wins are knockouts, and in 2025-26 he won four in a row by first-round stoppage, including a 30-second knockout of Daniel Rodriguez in Belgrade, Serbia's first UFC event. His last fight, against Kevin Holland at UFC 334, ended in a majority draw after he lost a point for groin strikes.",
+   "next": "Not booked yet",
+   "fans": "Love that he's one of the most dangerous first-round finishers in the whole UFC.",
+   "critics": "Say his defence is risky — he has been knocked out and submitted — and he hasn't been tested over five rounds.",
+   "debate": "Is Medić's power enough to beat the welterweight elite?",
+   "nc": 0,
+   "ufcRec": "8-3-1",
+   "ht": "6'1\" (185 cm)",
+   "reach": "71\" (180 cm)",
+   "stance": "",
+   "team": "Kings MMA",
+   "streak": "Draw (after 4 straight KO wins)",
+   "stats": {
+    "slpm": 4.9,
+    "acc": 61,
+    "sapm": 3.44,
+    "df": 55,
+    "td": 0.25,
+    "tdacc": 0,
+    "tddef": 63,
+    "sub": 0.0,
+    "ctrl": "",
+    "aft": "4:34",
+    "kd": 2.78
+   },
+   "wm": {
+    "ko": 12,
+    "sub": 2,
+    "dec": 0,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 1,
+    "sub": 2,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Four Performance of the Night bonuses",
+    "Tied for the most first-round KOs in UFC welterweight history",
+    "Never needed the judges for a pro win",
+    "Headlined the UFC's first event in Serbia (Belgrade, 2026)"
+   ],
+   "goat": "Medić isn't in the all-time conversation, but his knockdown rate and first-round finishes are among the best in welterweight history. Winning against top-5 opposition would decide how far he can go.",
+   "hist": [
+    [
+     "2026-11-14",
+     "Kevin Holland",
+     "D",
+     "Draw (majority)",
+     3,
+     "5:00",
+     "UFC 334: Gane vs. Hokit"
+    ],
+    [
+     "2026-08-01",
+     "Daniel Rodriguez",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "0:30",
+     "UFC Fight Night: Medic vs. Rodriguez"
+    ],
+    [
+     "2026-02-21",
+     "Geoff Neal",
+     "W",
+     "KO (punches)",
+     1,
+     "1:19",
+     "UFC Fight Night: Strickland vs. Hernandez"
+    ],
+    [
+     "2025-11-08",
+     "Muslim Salikhov",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "1:03",
+     "UFC Fight Night: Bonfim vs. Brown"
+    ],
+    [
+     "2025-08-09",
+     "Gilbert Urbina",
+     "W",
+     "KO (punch)",
+     1,
+     "1:03",
+     "UFC on ESPN: Dolidze vs. Hernandez"
+    ],
+    [
+     "2025-01-11",
+     "Punahele Soriano",
+     "L",
+     "KO (punches)",
+     1,
+     "0:31",
+     "UFC Fight Night: Dern vs. Ribas 2"
+    ],
+    [
+     "2024-04-27",
+     "Tim Means",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "2:09",
+     "UFC on ESPN: Nicolau vs. Perez"
+    ],
+    [
+     "2023-11-18",
+     "Myktybek Orolbai",
+     "L",
+     "Submission (neck crank)",
+     2,
+     "4:12",
+     "UFC Fight Night: Allen vs. Craig"
+    ],
+    [
+     "2023-07-29",
+     "Matthew Semelsberger",
+     "W",
+     "KO/TKO (spinning backfist and punches)",
+     3,
+     "2:36",
+     "UFC 291"
+    ],
+    [
+     "2022-05-21",
+     "Omar Morales",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "3:05",
+     "UFC Fight Night: Holm vs. Vieira"
+    ]
+   ]
+  },
+  "Youssef Zalal": {
+   "cc": "MA",
+   "nick": "The Moroccan Devil",
+   "from": "Casablanca, Morocco · fights out of Englewood, Colorado",
+   "born": "1996-09-04",
+   "style": "Slick grappler and submission artist with an awkward kickboxing game",
+   "status": "#9 featherweight",
+   "bio": "Youssef Zalal is a Moroccan featherweight who was cut by the UFC in 2021, rebuilt himself on the regional scene and came back in 2024. He then went on a 9-fight unbeaten run, submitting Josh Emmett in the first round at UFC 320. In April 2026 he headlined against former champion Aljamain Sterling and lost a five-round decision. None of his six pro losses have been finishes.",
+   "next": "Not booked yet",
+   "fans": "Love his comeback story and say his submission game is one of the best at featherweight.",
+   "critics": "Point out he lost clearly to Sterling in his biggest fight and his takedown success rate is very low.",
+   "debate": "Can Zalal bounce back and get into the featherweight top five?",
+   "nc": 0,
+   "ufcRec": "8-4-1",
+   "ht": "5'10\" (178 cm)",
+   "reach": "72\" (183 cm)",
+   "stance": "Orthodox",
+   "team": "Factory X",
+   "streak": "1 loss",
+   "stats": {
+    "slpm": 2.78,
+    "acc": 51,
+    "sapm": 1.79,
+    "df": 65,
+    "td": 1.84,
+    "tdacc": 10,
+    "tddef": 56,
+    "sub": 1.29,
+    "ctrl": "",
+    "aft": "12:34",
+    "kd": 0.18
+   },
+   "wm": {
+    "ko": 4,
+    "sub": 10,
+    "dec": 4,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 0,
+    "dec": 6,
+    "dq": 0
+   },
+   "recs": [
+    "Went 9 fights unbeaten (8-0-1) after returning to the UFC",
+    "Submitted Josh Emmett in round 1 at UFC 320",
+    "Two Performance of the Night bonuses",
+    "Has never been finished as a pro"
+   ],
+   "goat": "Zalal isn't an all-time great, but his return to the UFC is one of the best comeback stories of recent years. His next few fights will show whether he can be a real title contender.",
+   "hist": [
+    [
+     "2026-04-25",
+     "Aljamain Sterling",
+     "L",
+     "Decision (unanimous)",
+     5,
+     "5:00",
+     "UFC Fight Night: Sterling vs. Zalal"
+    ],
+    [
+     "2025-10-04",
+     "Josh Emmett",
+     "W",
+     "Submission (armbar)",
+     1,
+     "1:38",
+     "UFC 320"
+    ],
+    [
+     "2025-02-15",
+     "Calvin Kattar",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Cannonier vs. Rodrigues"
+    ],
+    [
+     "2024-11-02",
+     "Jack Shore",
+     "W",
+     "Submission (arm-triangle choke)",
+     2,
+     "0:59",
+     "UFC Fight Night: Moreno vs. Albazi"
+    ],
+    [
+     "2024-08-10",
+     "Jarno Errens",
+     "W",
+     "Submission (rear-naked choke)",
+     1,
+     "3:52",
+     "UFC on ESPN: Tybura vs. Spivac 2"
+    ],
+    [
+     "2024-03-23",
+     "Billy Quarantillo",
+     "W",
+     "Submission (rear-naked choke)",
+     2,
+     "1:50",
+     "UFC on ESPN: Ribas vs. Namajunas"
+    ],
+    [
+     "2023-08-19",
+     "Vadim Zadnipryanyi",
+     "W",
+     "Submission (arm-triangle choke)",
+     1,
+     "3:48",
+     "Sparta Combat League 98"
+    ],
+    [
+     "2023-01-20",
+     "Jake Childers",
+     "W",
+     "TKO (punches)",
+     1,
+     "1:53",
+     "Sparta Combat League: Fight Night 14"
+    ],
+    [
+     "2022-11-18",
+     "Edwin Chavez",
+     "W",
+     "TKO (punches)",
+     1,
+     "3:44",
+     "Sparta Combat League 93"
+    ],
+    [
+     "2022-08-13",
+     "Da'Mon Blackshear",
+     "D",
+     "Draw (majority)",
+     3,
+     "5:00",
+     "UFC on ESPN: Vera vs. Cruz"
+    ]
+   ]
+  },
+  "Ikram Aliskerov": {
+   "cc": "RU",
+   "nick": "",
+   "from": "Makhachkala, Dagestan, Russia",
+   "born": "1992-12-07",
+   "style": "Combat sambo world champion with fast, heavy hands",
+   "status": "#9 middleweight",
+   "bio": "Ikram Aliskerov is a four-time combat sambo world champion from Dagestan and a teammate of Khabib Nurmagomedov and Islam Makhachev. He won his first two UFC fights by first-round knockout, then took a short-notice main event against Robert Whittaker in 2024 and was knocked out. He has since won four straight, most recently a decision over Jared Cannonier in November 2026.",
+   "next": "Not booked yet",
+   "fans": "Say he's a dangerous all-rounder whose only UFC loss came on short notice against a former champion.",
+   "critics": "Point out his recent wins have gone to decision and he hasn't yet beaten a current top-5 middleweight.",
+   "debate": "Is Aliskerov ready for a second shot at the middleweight elite?",
+   "nc": 0,
+   "ufcRec": "6-1-0",
+   "ht": "6'0\" (183 cm)",
+   "reach": "76\" (193 cm)",
+   "stance": "Southpaw",
+   "team": "Nurmagomedov School / KHK MMA",
+   "streak": "4 wins",
+   "stats": {
+    "slpm": 4.8,
+    "acc": 59,
+    "sapm": 3.32,
+    "df": 51,
+    "td": 3.87,
+    "tdacc": 0,
+    "tddef": 100,
+    "sub": 1.29,
+    "ctrl": "",
+    "aft": "7:16",
+    "kd": 0.77
+   },
+   "wm": {
+    "ko": 7,
+    "sub": 5,
+    "dec": 7,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 2,
+    "sub": 0,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Four-time combat sambo world champion",
+    "Only two pro losses: Khamzat Chimaev (2019) and Robert Whittaker (2024)",
+    "Performance of the Night vs Warlley Alves at UFC 294",
+    "Has never been taken down in the UFC (100% takedown defence)"
+   ],
+   "goat": "Aliskerov isn't in the all-time debate. He is one of the most decorated sambo athletes in the UFC, and a win over a top-5 middleweight would make him a genuine contender.",
+   "hist": [
+    [
+     "2026-11-21",
+     "Jared Cannonier",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Prochazka vs. Stirling"
+    ],
+    [
+     "2026-06-27",
+     "Brunno Ferreira",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Fiziev vs. Torres"
+    ],
+    [
+     "2025-10-25",
+     "Jun-yong Park",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 321"
+    ],
+    [
+     "2025-04-26",
+     "André Muniz",
+     "W",
+     "TKO (punches)",
+     1,
+     "4:54",
+     "UFC on ESPN: Machado Garry vs. Prates"
+    ],
+    [
+     "2024-06-22",
+     "Robert Whittaker",
+     "L",
+     "KO (punches)",
+     1,
+     "1:49",
+     "UFC on ABC: Whittaker vs. Aliskerov"
+    ],
+    [
+     "2023-10-21",
+     "Warlley Alves",
+     "W",
+     "TKO (flying knee and punches)",
+     1,
+     "2:07",
+     "UFC 294"
+    ],
+    [
+     "2023-05-06",
+     "Phil Hawes",
+     "W",
+     "KO (punches)",
+     1,
+     "2:10",
+     "UFC 288"
+    ],
+    [
+     "2022-09-13",
+     "Mário Sousa",
+     "W",
+     "Submission (kimura)",
+     1,
+     "2:09",
+     "Dana White's Contender Series 54"
+    ],
+    [
+     "2022-03-11",
+     "Nah-Shon Burrell",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "Eagle FC 46"
+    ],
+    [
+     "2021-03-25",
+     "Miro Jurković",
+     "W",
+     "Submission (kimura)",
+     2,
+     "1:11",
+     "Brave CF 49"
+    ]
+   ]
   }
  },
  "upcoming": [
@@ -13842,14 +14562,6 @@
      "seg": "tbc"
     },
     {
-     "id": "fnvegas-miller-alvidrez",
-     "a": "Ty Miller",
-     "b": "Christopher Alvidrez",
-     "wc": "Welterweight",
-     "rds": 3,
-     "seg": "tbc"
-    },
-    {
      "id": "fnvegas-sundell-mullins",
      "a": "Smilla Sundell",
      "b": "Melissa Mullins",
@@ -13866,7 +14578,7 @@
      "seg": "tbc"
     }
    ],
-   "note": "Full 11-fight lineup revealed on 25 Nov. The UFC hasn't confirmed the prelim order yet."
+   "note": "Full lineup revealed on 25 Nov. The UFC hasn't confirmed the prelim order yet. Christopher Alvidrez pulled out of his fight with Ty Miller with an injury (10 Dec); no replacement has been named yet."
   },
   {
    "id": "ufc-336",
@@ -14018,7 +14730,7 @@
    "times": [],
    "dateLocal": "2027-02-20",
    "bouts": [],
-   "note": "No fights officially announced yet. Blurry photos of Dana White's matchmaking board (reported 5-6 Dec) suggest a Sean Strickland vs Nassourdine Imavov middleweight title rematch as the main event and Jorge Masvidal vs Mike Perry as the co-main. Billy Quarantillo vs Adam Livingston (lightweight) was reported on 2 Dec. None of these are official yet."
+   "note": "No fights officially announced yet. Blurry photos of Dana White's matchmaking board (reported 5-6 Dec) suggest a Sean Strickland vs Nassourdine Imavov middleweight title rematch as the main event and Jorge Masvidal vs Mike Perry as the co-main. Billy Quarantillo vs Adam Livingston (lightweight) was reported on 2 Dec. None of these are official yet. Also reported (not yet official): Ryan Gandra vs Brunno Ferreira at middleweight."
   }
  ],
  "news": [
@@ -14697,7 +15409,7 @@
      "l": "Joaquin Buckley",
      "m": "KO/TKO",
      "r": 2,
-     "t": ""
+     "t": "2:32"
     }
    ]
   },
