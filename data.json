@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:10:00+11:00",
+ "updated": "2026-12-12T06:30:00+11:00",
  "rankingsAsOf": "2026-12-05",
  "p4pAsOf": "2026-11-25",
  "windowStart": "2025-12-11",
@@ -14240,6 +14240,494 @@
      "Brave CF 49"
     ]
    ]
+  },
+  "Marcus McGhee": {
+   "cc": "US",
+   "nick": "The Maniac",
+   "from": "Detroit, Michigan, USA",
+   "born": "1990-05-07",
+   "style": "Aggressive power puncher with a high knockout rate",
+   "status": "#9 bantamweight",
+   "bio": "Marcus McGhee grew up in Detroit, was raised by a single mother, and now trains at The MMA Lab in Phoenix, Arizona. He came into the UFC in 2023 and won his first three fights with Performance of the Night bonuses. His only UFC loss came by decision against former champion Petr Yan in 2025. He bounced back in 2026 with a decision over John Yannis and a first-round knockout of Anthony Romero.",
+   "next": "Not booked yet",
+   "fans": "Fans like his fearless, forward-moving style and his punching power; nine of his twelve pro wins have come by knockout, and he earned bonuses in his first three UFC fights.",
+   "critics": "Critics point out that he lost clearly on the scorecards when he stepped up against Petr Yan, and that he rarely uses takedowns, so he depends heavily on his striking.",
+   "debate": "Can McGhee's knockout power carry him past the elite names at the top of the bantamweight division?",
+   "nc": 0,
+   "ufcRec": "6-1-0",
+   "ht": "5'8\" (173 cm)",
+   "reach": "69\" (175 cm)",
+   "stance": "Orthodox",
+   "team": "The MMA Lab",
+   "streak": "2 wins",
+   "stats": {
+    "slpm": 5.54,
+    "acc": 44,
+    "sapm": 3.57,
+    "df": 57,
+    "td": 0.22,
+    "tdacc": 11,
+    "tddef": 82,
+    "sub": 0.22,
+    "ctrl": "",
+    "aft": "9:41",
+    "kd": 1.11
+   },
+   "wm": {
+    "ko": 9,
+    "sub": 1,
+    "dec": 2,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 1,
+    "dec": 1,
+    "dq": 0
+   },
+   "recs": [
+    "Won UFC Performance of the Night bonuses in each of his first three UFC fights (Newson, Buys, Bolanos)",
+    "Beat Jonathan Martinez by unanimous decision at UFC 309 in Madison Square Garden",
+    "Former Iron Boy MMA featherweight champion",
+    "Nine of his twelve pro wins have come by KO/TKO",
+    "Named to MMA Fighting's 2023 Third Team All-Stars"
+   ],
+   "goat": "McGhee is not in the all-time conversation yet; he is a late-starting contender who has gone 6-1 in the UFC. His power and bonus-winning run make him one of the more exciting bantamweights of his era. To build a legacy he would need wins over top-five opponents, which he has not yet achieved.",
+   "hist": [
+    [
+     "2026-10-03",
+     "Anthony Romero",
+     "W",
+     "KO/TKO",
+     1,
+     "4:58",
+     "UFC 332"
+    ],
+    [
+     "2026-06-06",
+     "John Yannis",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Muhammad vs. Bonfim"
+    ],
+    [
+     "2025-07-26",
+     "Petr Yan",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ABC: Whittaker vs. De Ridder"
+    ],
+    [
+     "2024-11-16",
+     "Jonathan Martinez",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 309"
+    ],
+    [
+     "2024-01-13",
+     "Gaston Bolanos",
+     "W",
+     "KO/TKO",
+     2,
+     "3:29",
+     "UFC Fight Night: Ankalaev vs. Walker 2"
+    ],
+    [
+     "2023-08-12",
+     "JP Buys",
+     "W",
+     "KO/TKO",
+     1,
+     "2:19",
+     "UFC on ESPN: Luque vs. Dos Anjos"
+    ],
+    [
+     "2023-04-29",
+     "Journey Newson",
+     "W",
+     "Submission (rear-naked choke)",
+     2,
+     "2:03",
+     "UFC Fight Night: Song vs. Simon"
+    ]
+   ]
+  },
+  "Vitor Petrino": {
+   "cc": "BR",
+   "nick": "",
+   "from": "Santa Luzia, Minas Gerais, Brazil",
+   "born": "1997-08-28",
+   "style": "Heavy-handed striker who mixes in takedowns and top control",
+   "status": "#9 heavyweight",
+   "bio": "Vitor Petrino is a Brazilian fighter from Santa Luzia who trains with CM System. He earned his UFC contract on Dana White's Contender Series in 2022 and started his pro career 11-0. After back-to-back losses in 2024 at light heavyweight, he moved up to heavyweight. Since then he has won four fights in a row, including decision wins over Steven Asplund and former title challenger Serghei Spivac in 2026.",
+   "next": "Not booked yet",
+   "fans": "Fans see him as a young, powerful heavyweight who has shown he can bounce back from losses and win in different ways, by knockout, submission or decision.",
+   "critics": "Critics note his two 2024 stoppage losses, to Anthony Smith and Dustin Jacoby, and question whether his recent decision wins show he can beat the division's top contenders.",
+   "debate": "Was moving up to heavyweight the move that turns Petrino into a real title contender?",
+   "nc": 0,
+   "ufcRec": "8-2-0",
+   "ht": "6'2\" (188 cm)",
+   "reach": "77.5\" (197 cm)",
+   "stance": "Orthodox",
+   "team": "CM System",
+   "streak": "4 wins",
+   "stats": {
+    "slpm": 3.37,
+    "acc": 51,
+    "sapm": 2.56,
+    "df": 53,
+    "td": 2.78,
+    "tdacc": 49,
+    "tddef": 81,
+    "sub": 0.63,
+    "ctrl": "",
+    "aft": "10:48",
+    "kd": 0.51
+   },
+   "wm": {
+    "ko": 8,
+    "sub": 2,
+    "dec": 5,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 1,
+    "sub": 1,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Earned a UFC contract with a KO/TKO win over Rodolfo Bellato on Dana White's Contender Series (2022)",
+    "Started his pro career 11-0",
+    "Won four straight UFC fights after moving up to heavyweight (2025-2026)",
+    "Beat former heavyweight title challenger Serghei Spivac by unanimous decision (2026)"
+   ],
+   "goat": "Petrino is still early in his career and far from all-time status. At 29 he is young for a heavyweight, and an 8-2 UFC record with a four-fight win streak makes him a rising contender. His legacy depends on whether he can beat ranked opponents near the top of the division.",
+   "hist": [
+    [
+     "2026-08-22",
+     "Serghei Spivac",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Hernandez vs. Rodrigues"
+    ],
+    [
+     "2026-03-14",
+     "Steven Asplund",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Emmett vs. Vallejos"
+    ],
+    [
+     "2025-10-11",
+     "Thomas Petersen",
+     "W",
+     "KO/TKO",
+     3,
+     "0:26",
+     "UFC Fight Night: Oliveira vs. Gamrot"
+    ],
+    [
+     "2025-07-12",
+     "Austen Lane",
+     "W",
+     "Submission (rear-naked choke)",
+     1,
+     "4:16",
+     "UFC on ESPN: Lewis vs. Teixeira"
+    ],
+    [
+     "2024-12-14",
+     "Dustin Jacoby",
+     "L",
+     "KO/TKO",
+     3,
+     "3:44",
+     "UFC on ESPN: Covington vs. Buckley"
+    ],
+    [
+     "2024-05-04",
+     "Anthony Smith",
+     "L",
+     "Submission (guillotine choke)",
+     1,
+     "2:00",
+     "UFC 301"
+    ],
+    [
+     "2024-03-02",
+     "Tyson Pedro",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Rozenstruik vs. Gaziev"
+    ],
+    [
+     "2023-11-04",
+     "Modestas Bukauskas",
+     "W",
+     "KO/TKO",
+     2,
+     "1:03",
+     "UFC Fight Night: Almeida vs. Lewis"
+    ],
+    [
+     "2023-07-08",
+     "Marcin Prachnio",
+     "W",
+     "Submission (arm-triangle choke)",
+     3,
+     "3:42",
+     "UFC 290"
+    ],
+    [
+     "2023-03-11",
+     "Anton Turkalj",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Yan vs. Dvalishvili"
+    ]
+   ]
+  },
+  "Alonzo Menifield": {
+   "cc": "US",
+   "nick": "Atomic",
+   "from": "Los Angeles, California, USA",
+   "born": "1987-10-18",
+   "style": "Explosive power puncher with fast first-round finishes",
+   "status": "#9 light heavyweight",
+   "bio": "Alonzo Menifield is an American light heavyweight known for his punching power. He earned his UFC spot through Dana White's Contender Series and won his first nine pro fights. He has fought in the UFC since 2019 and has had ups and downs, including knockout losses and big comeback wins. In 2026 he knocked out Zhang Mingyang and then beat the previously unbeaten Iwo Baraniewski at UFC 331 while fighting with a broken thumb.",
+   "next": "Not booked yet",
+   "fans": "Fans enjoy his knockout power and toughness, pointing to his quick finishes and his win over Iwo Baraniewski despite a badly broken thumb.",
+   "critics": "Critics point to his six UFC losses, four of them by knockout, including a 12-second loss to Carlos Ulberg, and question whether he can beat the very top of the division.",
+   "debate": "At 39, does Menifield still have time to make a real run at the light heavyweight top five?",
+   "nc": 0,
+   "ufcRec": "12-6-1",
+   "ht": "6'0\" (183 cm)",
+   "reach": "76\" (193 cm)",
+   "stance": "Orthodox",
+   "team": "",
+   "streak": "2 wins",
+   "stats": {
+    "slpm": 3.87,
+    "acc": 51,
+    "sapm": 3.86,
+    "df": 51,
+    "td": 0.53,
+    "tdacc": 32,
+    "tddef": 78,
+    "sub": 0.18,
+    "ctrl": "",
+    "aft": "7:45",
+    "kd": 0.7
+   },
+   "wm": {
+    "ko": 11,
+    "sub": 3,
+    "dec": 5,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 4,
+    "sub": 0,
+    "dec": 2,
+    "dq": 0
+   },
+   "recs": [
+    "Won two Dana White's Contender Series fights, including an 8-second KO/TKO of Dashawn Boatwright (2018)",
+    "Started his pro career 9-0",
+    "Submitted Fabio Cherant with a rare von Flue choke at UFC 260",
+    "Won the rematch with Jimmy Crute by guillotine choke at UFC 290 after their majority draw at UFC 284",
+    "Handed Iwo Baraniewski his first pro loss at UFC 331 while fighting with a broken thumb"
+   ],
+   "goat": "Menifield is not an all-time great, but he has built a long UFC career with 19 fights in the promotion and many highlight finishes. Supporters credit his power and durability in a tough division, while his losses to top opponents keep him below the elite. He is best seen as a dangerous, long-serving ranked contender.",
+   "hist": [
+    [
+     "2026-09-19",
+     "Iwo Baraniewski",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC 331"
+    ],
+    [
+     "2026-05-30",
+     "Zhang Mingyang",
+     "W",
+     "KO/TKO",
+     1,
+     "4:15",
+     "UFC Fight Night: Song vs. Figueiredo"
+    ],
+    [
+     "2025-11-22",
+     "Volkan Oezdemir",
+     "L",
+     "KO/TKO",
+     1,
+     "1:27",
+     "UFC Fight Night: Tsarukyan vs. Hooker"
+    ],
+    [
+     "2025-06-14",
+     "Oumar Sy",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN: Usman vs. Buckley"
+    ],
+    [
+     "2025-02-22",
+     "Julius Walker",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Cejudo vs. Song"
+    ],
+    [
+     "2024-08-03",
+     "Azamat Murzakanov",
+     "L",
+     "KO/TKO",
+     2,
+     "3:18",
+     "UFC on ABC: Sandhagen vs. Nurmagomedov"
+    ],
+    [
+     "2024-05-11",
+     "Carlos Ulberg",
+     "L",
+     "KO/TKO",
+     1,
+     "0:12",
+     "UFC on ESPN: Lewis vs. Nascimento"
+    ],
+    [
+     "2023-12-16",
+     "Dustin Jacoby",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 296"
+    ],
+    [
+     "2023-07-08",
+     "Jimmy Crute",
+     "W",
+     "Submission (guillotine choke)",
+     2,
+     "1:55",
+     "UFC 290"
+    ],
+    [
+     "2023-02-12",
+     "Jimmy Crute",
+     "D",
+     "Decision (majority)",
+     3,
+     "5:00",
+     "UFC 284"
+    ],
+    [
+     "2022-10-15",
+     "Misha Cirkunov",
+     "W",
+     "KO/TKO",
+     1,
+     "1:28",
+     "UFC Fight Night: Grasso vs. Araujo"
+    ],
+    [
+     "2022-06-04",
+     "Askar Mozharov",
+     "W",
+     "KO/TKO",
+     1,
+     "4:40",
+     "UFC Fight Night: Volkov vs. Rozenstruik"
+    ],
+    [
+     "2021-12-04",
+     "William Knight",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Font vs. Aldo"
+    ],
+    [
+     "2021-08-07",
+     "Ed Herman",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 265"
+    ],
+    [
+     "2021-03-27",
+     "Fabio Cherant",
+     "W",
+     "Submission (von Flue choke)",
+     1,
+     "1:11",
+     "UFC 260"
+    ],
+    [
+     "2020-09-05",
+     "Ovince Saint Preux",
+     "L",
+     "KO/TKO",
+     2,
+     "4:07",
+     "UFC Fight Night: Overeem vs. Sakai"
+    ],
+    [
+     "2020-06-06",
+     "Devin Clark",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 250"
+    ],
+    [
+     "2019-06-29",
+     "Paul Craig",
+     "W",
+     "KO/TKO",
+     1,
+     "3:19",
+     "UFC Fight Night: Ngannou vs. Dos Santos"
+    ],
+    [
+     "2019-01-19",
+     "Vinicius Moreira",
+     "W",
+     "KO/TKO",
+     1,
+     "3:56",
+     "UFC Fight Night: Cejudo vs. Dillashaw"
+    ]
+   ]
   }
  },
  "upcoming": [
@@ -14670,7 +15158,7 @@
      "seg": "tbc"
     }
    ],
-   "note": "The interim welterweight winner is next in line for Islam Makhachev. Bout order below the two title fights isn't confirmed yet."
+   "note": "The interim welterweight winner is next in line for Islam Makhachev. Bout order below the two title fights isn't confirmed yet. Also reported (not yet official from the UFC): Alice Ardelean vs Delphine Benouaich at women's strawweight."
   },
   {
    "id": "fn-sydney-2027-02-06",
@@ -14720,8 +15208,58 @@
      "tag": "Main event",
      "rds": 5,
      "seg": "main"
+    },
+    {
+     "id": "fncleveland-garbrandt-vera",
+     "a": "Cody Garbrandt",
+     "b": "Carlos Vera",
+     "wc": "Bantamweight",
+     "rds": 3,
+     "seg": "main",
+     "tag": "Co-main event"
+    },
+    {
+     "id": "fncleveland-trembley-zecchini",
+     "a": "Taner Trembley",
+     "b": "Manolo Zecchini",
+     "wc": "Featherweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fncleveland-raposo-perez",
+     "a": "Mitch Raposo",
+     "b": "Alex Perez",
+     "wc": "Flyweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fncleveland-king-schmid",
+     "a": "Sean King III",
+     "b": "Ollie Schmid",
+     "wc": "Featherweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fncleveland-oleksiejczuk-loder",
+     "a": "Cezary Oleksiejczuk",
+     "b": "Ryan Loder",
+     "wc": "Middleweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fncleveland-leka-petersen",
+     "a": "Jovan Leka",
+     "b": "Thomas Petersen",
+     "wc": "Heavyweight",
+     "rds": 3,
+     "seg": "tbc"
     }
-   ]
+   ],
+   "note": "Former bantamweight champion Cody Garbrandt says his fight with Carlos Vera will be the last of his career. The UFC hasn't confirmed the prelim order or start times yet."
   },
   {
    "id": "ufc-337",
@@ -14734,6 +15272,22 @@
   }
  ],
  "news": [
+  {
+   "d": "2026-12-09",
+   "tag": "Fight changes",
+   "h": "Cody Garbrandt's retirement fight set for UFC Cleveland",
+   "s": "Former bantamweight champion Cody Garbrandt will face Ecuador's Carlos Vera in the co-main event of UFC Cleveland on 13 February. Garbrandt has said it will be the final fight of his career. The UFC also added five more bouts to the card, including Mitch Raposo vs Alex Perez.",
+   "src": "Cageside Press",
+   "u": "https://cagesidepress.com/2026/12/09/garbrandt-retirement-fight-ufc-cleveland/"
+  },
+  {
+   "d": "2026-12-09",
+   "tag": "Off the cage",
+   "h": "Dana White: Jon Jones is retired, no timeline for McGregor",
+   "s": "Asked if Jon Jones will fight again, Dana White said no and that Jones is retired. He also said there is no timeline yet for Conor McGregor, who is recovering from a knee injury suffered at UFC 329.",
+   "src": "Low Kick MMA",
+   "u": "https://www.lowkickmma.com/dana-white-shuts-down-jon-jones-comeback-hopes-gives-uncertain-conor-mcgregor-update/"
+  },
   {
    "d": "2026-12-08",
    "tag": "Results",
@@ -14861,22 +15415,6 @@
    "s": "The bare-knuckle star is coming back to the Octagon, his manager announced.",
    "src": "Cageside Press",
    "u": "https://cagesidepress.com/2026/11/14/mike-perry-re-signs-with-the-ufc-after-five-years/"
-  },
-  {
-   "d": "2026-10-31",
-   "tag": "Title picture",
-   "h": "Islam Makhachev: next fight will be 'one of the last'",
-   "s": "The welterweight champ hinted retirement is close and said his mother may have the final say.",
-   "src": "The National",
-   "u": "https://www.thenationalnews.com/sport/combat-sports/2026/10/31/ufc-star-islam-makhachevs-next-fight-will-be-one-of-the-last/"
-  },
-  {
-   "d": "2026-10-25",
-   "tag": "Title picture",
-   "h": "Prates vs Morales for the interim welterweight title at UFC 336",
-   "s": "Makhachev isn't available until at least May, so the UFC booked an interim title fight in Toronto on 30 Jan (31 Jan Sydney). Joshua Van defends the flyweight belt against Manel Kape in the main event.",
-   "src": "Cageside Press",
-   "u": "https://cagesidepress.com/2026/10/24/prates-vs-morales-for-interim-gold-van-vs-kape-announced-for-ufc-336/"
   }
  ],
  "past": [
@@ -17547,6 +18085,22 @@
    "reach": "70.5\" (179 cm)",
    "born": "1995-11-30",
    "stance": "Switch"
+  },
+  "Cody Garbrandt": {
+   "cc": "US",
+   "rec": "15-8-0",
+   "ht": "5'8\" (173 cm)",
+   "reach": "65.5\" (166 cm)",
+   "born": "1991-07-07",
+   "stance": "Orthodox"
+  },
+  "Carlos Vera": {
+   "cc": "EC",
+   "rec": "12-4-0",
+   "ht": "5'6\" (168 cm)",
+   "reach": "69\" (175 cm)",
+   "born": "1987-11-05",
+   "stance": "Orthodox"
   }
  },
  "rankHistory": [
