@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:30:00+11:00",
+ "updated": "2026-12-13T05:55:00+11:00",
  "rankingsAsOf": "2026-12-05",
  "p4pAsOf": "2026-11-25",
  "windowStart": "2025-12-11",
@@ -14728,6 +14728,300 @@
      "UFC Fight Night: Cejudo vs. Dillashaw"
     ]
    ]
+  },
+  "Mitch Raposo": {
+   "cc": "US",
+   "nick": "",
+   "from": "Fall River, Massachusetts, USA",
+   "born": "1998-10-16",
+   "style": "Switch-stance all-rounder who wins on pace over three rounds",
+   "status": "#12 flyweight",
+   "bio": "Mitch Raposo is a flyweight from Fall River, Massachusetts. In 2021 he tried out for the UFC twice, on The Ultimate Fighter and on Dana White's Contender Series, and came up short both times. He went back to the New England regional scene, won titles at CES MMA and Cage Titans, and made his UFC debut at UFC 302 in June 2024. After losing his first two UFC fights by split decision, he won three in a row to break into the flyweight rankings.",
+   "next": "vs Alex Perez — UFC Fight Night: Pyfer vs. Nickal (2027-02-13)",
+   "fans": "Supporters like his toughness and the way he kept improving after early setbacks, turning two close losses into a three-fight win streak.",
+   "critics": "Critics point out that all of his UFC fights have gone to the judges and that his wins have been close, so he has yet to prove he can finish top opponents.",
+   "debate": "Is Raposo ready for the flyweight top 10, or will a veteran like Alex Perez be too big a step up?",
+   "nc": 0,
+   "ufcRec": "3-2-0",
+   "ht": "5'5\" (165 cm)",
+   "reach": "64.5\" (164 cm)",
+   "stance": "Switch",
+   "team": "Regiment Training Center",
+   "streak": "3 wins",
+   "stats": {
+    "slpm": 2.42,
+    "acc": 38,
+    "sapm": 2.97,
+    "df": 61,
+    "td": 1.8,
+    "tddef": 70,
+    "sub": 0.0,
+    "aft": "13:52",
+    "kd": 0.0
+   },
+   "wm": {
+    "ko": 4,
+    "sub": 3,
+    "dec": 5,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 1,
+    "dec": 2,
+    "dq": 0
+   },
+   "recs": [
+    "Competed on both The Ultimate Fighter 29 and Dana White's Contender Series in 2021 before reaching the UFC.",
+    "Won regional title fights at CES MMA 71 (2022) and Cage Titans 63 (2024) on the way to the UFC.",
+    "Both of his UFC losses came by split decision, the closest kind of loss.",
+    "Won three straight UFC fights (Azat Maksum, Allan Nascimento, Marcos Degli) from 2025 to 2026 to earn a ranking."
+   ],
+   "goat": "Raposo is a newly ranked flyweight who is still building his name in the UFC. His 3-2 UFC record and three-fight win streak make him a solid contender in the lower half of the top 15. The fight with Alex Perez should show whether he can move higher.",
+   "hist": [
+    [
+     "2026-11-07",
+     "Marcos Degli",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Cortes Acosta vs. Walker"
+    ],
+    [
+     "2026-06-20",
+     "Allan Nascimento",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Kape vs. Horiguchi 2"
+    ],
+    [
+     "2025-10-25",
+     "Azat Maksum",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 321: Aspinall vs. Gane"
+    ],
+    [
+     "2025-04-12",
+     "Sumudaerji",
+     "L",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC 314: Volkanovski vs. Lopes"
+    ],
+    [
+     "2024-06-01",
+     "Andre Lima",
+     "L",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC 302: Makhachev vs. Poirier"
+    ],
+    [
+     "2021-10-12",
+     "Jake Hadley",
+     "L",
+     "Submission (rear-naked choke)",
+     2,
+     "3:11",
+     "Dana White's Contender Series 2021: Week 7"
+    ]
+   ]
+  },
+  "Montel Jackson": {
+   "cc": "US",
+   "nick": "Quik",
+   "from": "Milwaukee, Wisconsin, USA",
+   "born": "1992-04-24",
+   "style": "Long, powerful southpaw striker with a big reach advantage",
+   "status": "#11 bantamweight",
+   "bio": "Montel Jackson is a bantamweight from Milwaukee, Wisconsin, who trains at Pura Vida BJJ & MMA and holds a brown belt in jiu-jitsu. He won all of his early pro fights and earned a UFC contract on Dana White's Contender Series in 2018. After losing his UFC debut to Ricky Simon, he built a six-fight win streak from 2021 to 2025, including an 18-second knockout of Da'Mon Blackshear. Close decision losses to Deiveson Figueiredo and Raoni Barcelos followed, but he bounced back in September 2026 by knocking out Ricky Simon, the man who beat him in his debut.",
+   "next": "No fight booked",
+   "fans": "Supporters highlight his reach and one-punch power, saying few bantamweights can match his size and finishing ability.",
+   "critics": "Critics note that he lost both of his fights against top-ranked opponents in 2025 and 2026 and question whether he can beat the division's elite.",
+   "debate": "Is Montel Jackson's power enough to make him a real title threat, or is he a gatekeeper to the bantamweight top 10?",
+   "nc": 0,
+   "ufcRec": "10-4-0",
+   "ht": "5'10\" (178 cm)",
+   "reach": "75.5\" (192 cm)",
+   "stance": "Southpaw",
+   "team": "Pura Vida BJJ & MMA",
+   "streak": "1 win",
+   "stats": {
+    "slpm": 3.06,
+    "acc": 53,
+    "sapm": 1.42,
+    "df": 61,
+    "td": 2.58,
+    "tddef": 66,
+    "sub": 0.37,
+    "aft": "10:50",
+    "kd": 1.48
+   },
+   "wm": {
+    "ko": 9,
+    "sub": 1,
+    "dec": 6,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 0,
+    "dec": 4,
+    "dq": 0
+   },
+   "recs": [
+    "Earned a UFC contract on Dana White's Contender Series in 2018 with a third-round TKO of Rico DiSciullo.",
+    "Won six UFC fights in a row from 2021 to 2025.",
+    "Knocked out Da'Mon Blackshear in just 18 seconds in July 2024.",
+    "Avenged his UFC debut loss to Ricky Simon with a second-round knockout in September 2026.",
+    "Has never been knocked out or submitted as a pro; all four of his losses went to the judges."
+   ],
+   "goat": "Jackson is a long-time ranked bantamweight with real knockout power and a 10-4 UFC record. His losses to Figueiredo and Barcelos show the gap he still has to close against the top tier. He is a tough out for anyone in the rankings, but not yet a title contender.",
+   "hist": [
+    [
+     "2026-09-26",
+     "Ricky Simon",
+     "W",
+     "KO/TKO (strikes)",
+     2,
+     "2:39",
+     "UFC Fight Night: Rosas Jr. vs. Barcelos"
+    ],
+    [
+     "2026-04-25",
+     "Raoni Barcelos",
+     "L",
+     "Decision",
+     3,
+     "5:00",
+     "UFC Fight Night: Sterling vs. Zalal"
+    ],
+    [
+     "2025-10-11",
+     "Deiveson Figueiredo",
+     "L",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Oliveira vs. Gamrot"
+    ],
+    [
+     "2025-05-03",
+     "Daniel Marcos",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Sandhagen vs. Figueiredo"
+    ],
+    [
+     "2024-07-13",
+     "Da'Mon Blackshear",
+     "W",
+     "KO/TKO",
+     1,
+     "0:18",
+     "UFC Fight Night: Namajunas vs. Cortez"
+    ],
+    [
+     "2023-04-22",
+     "Rani Yahya",
+     "W",
+     "KO/TKO",
+     1,
+     "3:42",
+     "UFC Fight Night: Pavlovich vs. Blaydes"
+    ],
+    [
+     "2022-11-12",
+     "Julio Arce",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 281: Adesanya vs. Pereira"
+    ],
+    [
+     "2021-09-18",
+     "JP Buys",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Smith vs. Spann"
+    ],
+    [
+     "2021-03-20",
+     "Jesse Strader",
+     "W",
+     "KO/TKO",
+     1,
+     "1:58",
+     "UFC Fight Night: Brunson vs. Holland"
+    ],
+    [
+     "2020-07-19",
+     "Brett Johns",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Figueiredo vs. Benavidez 2"
+    ],
+    [
+     "2020-01-25",
+     "Felipe Colares",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Blaydes vs. Dos Santos"
+    ],
+    [
+     "2019-04-13",
+     "Andre Soukhamthath",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 236: Holloway vs. Poirier 2"
+    ],
+    [
+     "2018-12-29",
+     "Brian Kelleher",
+     "W",
+     "Submission (D'Arce choke)",
+     1,
+     "1:40",
+     "UFC 232: Jones vs. Gustafsson 2"
+    ],
+    [
+     "2018-08-04",
+     "Ricky Simon",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 227: Dillashaw vs. Garbrandt 2"
+    ],
+    [
+     "2018-06-12",
+     "Rico DiSciullo",
+     "W",
+     "KO/TKO",
+     3,
+     "2:15",
+     "Dana White's Contender Series 2018: Week 1"
+    ]
+   ]
   }
  },
  "upcoming": [
@@ -15272,6 +15566,14 @@
   }
  ],
  "news": [
+  {
+   "d": "2026-12-10",
+   "tag": "Legal",
+   "h": "Ex-UFC coach James Krause and two fighters charged in fight-fixing case",
+   "s": "A federal indictment unsealed in Brooklyn charges former fighter and coach James Krause and fighters Darrick Minner and Jeffrey Molina over an alleged scheme to help gamblers, including a November 2022 fight in Las Vegas. Prosecutors say they shared inside information and fixed fights; these are charges, not proven, and the case will now go through the courts. Krause has been suspended from coaching since 2022.",
+   "src": "theScore (AP)",
+   "u": "https://www.thescore.com/mma/news/3680546/ex-ufc-fighters-coach-indicted-in-fight-fixing-case"
+  },
   {
    "d": "2026-12-09",
    "tag": "Fight changes",
