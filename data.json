@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:55:00+11:00",
+ "updated": "2026-12-13T11:50:00+11:00",
  "rankingsAsOf": "2026-12-05",
  "p4pAsOf": "2026-11-25",
  "windowStart": "2025-12-11",
@@ -15263,9 +15263,17 @@
      "wc": "Heavyweight",
      "rds": 3,
      "seg": "tbc"
+    },
+    {
+     "id": "fndallas-coria-aljarouj",
+     "a": "Alden Coria",
+     "b": "Michael Aljarouj",
+     "wc": "Flyweight",
+     "rds": 3,
+     "seg": "tbc"
     }
    ],
-   "note": "Card officially announced by the UFC on 19 Nov. Prelim order not confirmed yet."
+   "note": "Card officially announced by the UFC on 19 Nov. Prelim order not confirmed yet. Added: Alden Coria vs Michael Aljarouj at flyweight (listed on UFC.com)."
   },
   {
    "id": "fn-vegas-2027-01-23",
