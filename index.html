@@ -559,7 +559,8 @@ let cdTimer=null;
 const isNum=e=>/^UFC \d/.test(e.name);
 const typeTag=e=>`<span class="pill ${isNum(e)?'num':'fn'}">${isNum(e)?'Numbered event':'Fight Night'}</span>`+(e.live?' <span class="pill live"><i></i>LIVE</span>':'');
 const resCount=e=>{const n=e.bouts.filter(b=>b.res).length;return n?`${n} of ${e.bouts.length} results in`:''};
-function liveEvents(){const now=Date.now();return D.upcoming.filter(e=>{const s=evStart(e);return !s||new Date(s).getTime()+6*3600e3>now})}
+function evDone(e){if(e.finished)return true;const m=mainOf(e);return !!(m&&m.res&&(m.res.w||m.res.draw||m.res.nc))}
+function liveEvents(){const now=Date.now();return D.upcoming.filter(e=>{if(e.bouts.length&&evDone(e))return false;const s=evStart(e);return !s||new Date(s).getTime()+6*3600e3>now})}
 function nextEvent(){return liveEvents().find(e=>evStart(e)&&e.bouts.length)}
 const mainOf=e=>e.bouts.find(x=>x.tag==='Main event')||e.bouts[0];
 const coOf=e=>e.bouts.find(x=>x.tag==='Co-main event');
@@ -1539,7 +1540,7 @@ function show(){
  if(page==='rankings'){const t=h==='titles',rc=h==='records';$('#v-rankings').hidden=t||rc;$('#v-titles').hidden=!t;$('#v-records').hidden=!rc;if(t)renderTitles();if(rc)renderRecords();document.querySelectorAll('#rknav .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.go===(t?'titles':rc?'records':'rankings')))}
  if(page==='profile'){pfSub=['picks','photos','h2h','watch','fantasy','glossary'].includes(h)?h:'';renderProfile()}
 }
-const APPV='2026.12.13-1';
+const APPV='2026.12.13-2';
 function renderAll(){SIDX=null;renderHome();renderRankings();renderUpcoming();renderNews();renderPast();renderClassics();show();
  $('#foot').innerHTML=`Data updated ${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(D.updated)))} (Sydney) and refreshed automatically every day. Fighter photos are ones you add yourself on each full profile. Sources: ${D.sources.map(s=>`<a href="${esc(safeUrl(s.u))}" target="_blank" rel="noopener">${esc(s.n)}</a>`).join(' · ')}, plus the outlets linked on each story. · App version ${APPV}`}
 
