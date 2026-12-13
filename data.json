@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T16:58:00+11:00",
+ "updated": "2026-12-14T06:00:00+11:00",
  "rankingsAsOf": "2026-12-05",
  "p4pAsOf": "2026-11-25",
- "windowStart": "2025-12-11",
+ "windowStart": "2025-12-14",
  "favourites": [
   "Islam Makhachev",
   "Khamzat Chimaev",
@@ -78,7 +78,7 @@
     {
      "r": 9,
      "n": "Brandon Moreno",
-     "rec": "24-10-2",
+     "rec": "25-10-2",
      "cc": "MX"
     },
     {
@@ -374,7 +374,7 @@
     {
      "r": 2,
      "n": "Diego Lopes",
-     "rec": "28-8",
+     "rec": "29-8",
      "cc": "BR"
     },
     {
@@ -483,7 +483,7 @@
     {
      "r": 3,
      "n": "Charles Oliveira",
-     "rec": "37-11",
+     "rec": "37-12",
      "cc": "BR"
     },
     {
@@ -912,7 +912,7 @@
     {
      "r": 1,
      "n": "Alex Pereira",
-     "rec": "13-4",
+     "rec": "14-4",
      "cc": "BR"
     },
     {
@@ -1027,13 +1027,13 @@
     {
      "r": 3,
      "n": "Alex Pereira",
-     "rec": "13-4",
+     "rec": "14-4",
      "cc": "BR"
     },
     {
      "r": 4,
      "n": "Sergei Pavlovich",
-     "rec": "21-3",
+     "rec": "21-4",
      "cc": "RU"
     },
     {
@@ -1180,7 +1180,7 @@
    "r": 11,
    "n": "Alex Pereira",
    "div": "Light heavyweight #1 · Heavyweight #3",
-   "rec": "13-4",
+   "rec": "14-4",
    "cc": "BR"
   },
   {
@@ -1904,19 +1904,19 @@
    "from": "Guarujá, São Paulo, Brazil",
    "born": "1989-10-17",
    "style": "BJJ black belt — the UFC's all-time leader in submission wins",
-   "status": "Lightweight #3 and BMF champion",
-   "bio": "Former lightweight champion (2021–22) who beat Michael Chandler and Dustin Poirier. Lost to Islam Makhachev and Ilia Topuria, then bounced back. Won the BMF belt by beating Max Holloway on all three cards (50-45 x3) at UFC 326 (Mar 2026).",
-   "next": "Defends the BMF title vs Diego Lopes, UFC 335 — Sun 13 Dec (Sydney).",
+   "status": "#3 lightweight (lost the BMF belt at UFC 335)",
+   "bio": "Former lightweight champion (2021–22) who beat Michael Chandler and Dustin Poirier. Lost to Islam Makhachev and Ilia Topuria, then bounced back. Won the BMF belt by beating Max Holloway on all three cards (50-45 x3) at UFC 326 (Mar 2026). Lost the BMF belt to Diego Lopes by first-round knockout at UFC 335 (Dec 2026).",
+   "next": "No fight booked yet.",
    "fans": "A massive fan favourite — he never stops hunting for finishes and has amazing comeback wins.",
    "critics": "Critics note he's lost to the very best (Islam, Topuria) and can start slow or get hurt early.",
    "debate": "At 37, is he still a title contender or a 'legend' fighting for the BMF belt?",
    "nc": 1,
-   "ufcRec": "25-11 (1 NC)",
+   "ufcRec": "25-12 (1 NC)",
    "ht": "5'10\" (178 cm)",
    "reach": "74\" (188 cm)",
    "stance": "Orthodox",
    "team": "Chute Boxe Diego Lima",
-   "streak": "2 wins",
+   "streak": "1 loss",
    "stats": {
     "slpm": 3.35,
     "acc": 54,
@@ -1933,7 +1933,7 @@
     "scope": "Pro career"
    },
    "lm": {
-    "ko": 5,
+    "ko": 6,
     "sub": 4,
     "dec": 2
    },
@@ -1942,10 +1942,19 @@
     "Most finishes in UFC history.",
     "Among the most post-fight bonuses ever won in the UFC.",
     "Holds the record for most UFC fights before becoming champion (28).",
-    "Current BMF belt holder after a 50-45 shutout of Max Holloway (UFC 326)."
+    "Won the BMF belt with a 50-45 shutout of Max Holloway (UFC 326), then lost it to Diego Lopes at UFC 335."
    ],
    "goat": "Not usually in the overall GOAT debate, but many call him the greatest submission artist the UFC has ever seen.",
    "hist": [
+    [
+     "2026-12-12",
+     "Diego Lopes",
+     "L",
+     "KO/TKO (punch)",
+     1,
+     "0:58",
+     "UFC 335"
+    ],
     [
      "2026-03-07",
      "Max Holloway",
@@ -3243,18 +3252,18 @@
    "born": "1987-07-07",
    "style": "Kickboxing — famous left hook",
    "status": "#1 light heavyweight and #3 heavyweight (former two-division champ)",
-   "bio": "Former middleweight and light heavyweight champion. Moved to heavyweight and was knocked out by Ciryl Gane at UFC Freedom 250.",
-   "next": "Faces Sergei Pavlovich (heavyweight), UFC 335 co-main — Sun 13 Dec (Sydney).",
+   "bio": "Former middleweight and light heavyweight champion. Moved to heavyweight and was knocked out by Ciryl Gane at UFC Freedom 250. Bounced back by knocking out Sergei Pavlovich in round 2 at UFC 335 (Dec 2026).",
+   "next": "No fight booked yet.",
    "fans": "One of the UFC's biggest stars.",
    "critics": "Questions about whether he's too small for heavyweight.",
    "debate": "Should he go back to 205?",
    "nc": 0,
-   "ufcRec": "10-3-0",
+   "ufcRec": "11-3-0",
    "ht": "6'4\" (193 cm)",
    "reach": "79\" (201 cm)",
    "stance": "Orthodox",
    "team": "Teixeira MMA & Fitness",
-   "streak": "Coming off a loss",
+   "streak": "1 win",
    "stats": {
     "slpm": 5.16,
     "acc": 62,
@@ -3269,7 +3278,7 @@
     "kd": 0.87
    },
    "wm": {
-    "ko": 8,
+    "ko": 9,
     "sub": 0,
     "dec": 2,
     "scope": "UFC"
@@ -3286,6 +3295,15 @@
    ],
    "goat": "Not a GOAT pick, but one of the most fearsome strikers ever.",
    "hist": [
+    [
+     "2026-12-12",
+     "Sergei Pavlovich",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "2:28",
+     "UFC 335"
+    ],
     [
      "2026-06-14",
      "Ciryl Gane",
@@ -7051,9 +7069,9 @@
    "from": "Manaus, Brazil · fights out of Mexico",
    "born": "1994-12-30",
    "style": "Wild, creative finisher — dangerous everywhere, especially with submissions",
-   "status": "#2 featherweight",
-   "bio": "Diego Lopes is a Brazilian who built his career in Mexico. He took his UFC debut against Movsar Evloev on short notice and nearly submitted him, then went on a run of exciting finishes. He has fought Alexander Volkanovski twice for the featherweight title and lost both by decision. In between he knocked out Jean Silva in Mexico City, and in June 2026 he stopped Steve Garcia at the White House card.",
-   "next": "vs Charles Oliveira — UFC 335: Oliveira vs. Lopes (2026-12-12, BMF (ceremonial belt))",
+   "status": "#2 featherweight and BMF champion",
+   "bio": "Diego Lopes is a Brazilian who built his career in Mexico. He took his UFC debut against Movsar Evloev on short notice and nearly submitted him, then went on a run of exciting finishes. He has fought Alexander Volkanovski twice for the featherweight title and lost both by decision. In between he knocked out Jean Silva in Mexico City, and in June 2026 he stopped Steve Garcia at the White House card. In December 2026 he knocked out Charles Oliveira in 58 seconds at UFC 335 to win the BMF belt.",
+   "next": "No fight booked yet.",
    "fans": "Love that he always goes for the finish — he's one of the most fun fighters in the UFC.",
    "critics": "Point out he's 0-2 against Volkanovski and still loses the technical battles against the very best.",
    "debate": "Can Lopes take the BMF belt off Charles Oliveira at UFC 335?",
@@ -7061,13 +7079,23 @@
    "ht": "5'11\" (180 cm)",
    "reach": "72.5\" (184 cm)",
    "team": "Lobo Gym",
-   "streak": "1 win",
+   "streak": "2 wins",
    "recs": [
     "Fought for the featherweight title twice",
     "Knocked out Jean Silva at Noche UFC 2025",
-    "Debuted on short notice against Movsar Evloev"
+    "Debuted on short notice against Movsar Evloev",
+    "Won the BMF belt by knocking out Charles Oliveira in 58 seconds (UFC 335)."
    ],
    "hist": [
+    [
+     "2026-12-12",
+     "Charles Oliveira",
+     "W",
+     "KO/TKO (punch)",
+     1,
+     "0:58",
+     "UFC 335"
+    ],
     [
      "2026-06-14",
      "Steve Garcia",
@@ -7135,7 +7163,7 @@
    "style": "Well-rounded, high-pace fighter with great cardio and heart",
    "status": "#9 flyweight",
    "bio": "Brandon Moreno became Mexico's first UFC champion when he submitted Deiveson Figueiredo in 2021, and he won the belt again in their fourth fight in 2023. He's had a mixed run since: wins over Amir Albazi, Steve Erceg and Joseph Morales, and losses to Brandon Royval, Tatsuro Taira (by knockout at UFC 323) and Lone'er Kavanagh.",
-   "next": "vs Charles Johnson — UFC 335: Oliveira vs. Lopes (2026-12-12)",
+   "next": "No fight booked yet.",
    "fans": "Love his story and his heart — he's a two-time champion and a hero in Mexico.",
    "critics": "Say he's lost two of his last three and the new generation at flyweight is catching up.",
    "debate": "Does Moreno have one more title run in him?",
@@ -7144,13 +7172,22 @@
    "reach": "70\" (178 cm)",
    "stance": "Orthodox",
    "team": "Team Moreno",
-   "streak": "1 win",
+   "streak": "2 wins",
    "recs": [
     "Two-time UFC flyweight champion",
     "First Mexican-born UFC champion",
     "Fought Deiveson Figueiredo four times"
    ],
    "hist": [
+    [
+     "2026-12-12",
+     "Charles Johnson",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 335"
+    ],
     [
      "2026-09-12",
      "Joseph Morales",
@@ -10729,21 +10766,30 @@
    "born": "1992-05-13",
    "style": "Huge-punching heavyweight with long arms",
    "status": "#4 heavyweight",
-   "bio": "Sergei Pavlovich has some of the scariest power in the heavyweight division, with a 84-inch reach. He knocked out Curtis Blaydes and Tai Tuivasa on his way to an interim title fight with Tom Aspinall, who stopped him in 69 seconds. He also lost to Alexander Volkov, but has won three straight since, most recently knocking out Tallison Teixeira in 39 seconds in May 2026. He fights Alex Pereira at UFC 335.",
-   "next": "vs Alex Pereira — UFC 335: Oliveira vs. Lopes (2026-12-12)",
+   "bio": "Sergei Pavlovich has some of the scariest power in the heavyweight division, with a 84-inch reach. He knocked out Curtis Blaydes and Tai Tuivasa on his way to an interim title fight with Tom Aspinall, who stopped him in 69 seconds. He also lost to Alexander Volkov, but has won three straight since, most recently knocking out Tallison Teixeira in 39 seconds in May 2026. His win streak ended when Alex Pereira knocked him out in round 2 at UFC 335 (Dec 2026).",
+   "next": "No fight booked yet.",
    "fans": "Fear his power — almost nobody survives when he lands clean.",
    "critics": "Say he struggles if he can't get the early knockout, like against Volkov.",
    "debate": "Can Pavlovich knock out Alex Pereira?",
    "nc": 0,
    "ht": "6'3\" (190 cm)",
    "reach": "84\" (213 cm)",
-   "streak": "3 wins",
+   "streak": "1 loss (3-fight win streak ended)",
    "recs": [
     "Knocked out Curtis Blaydes and Tai Tuivasa",
     "Fought Tom Aspinall for the interim heavyweight title",
     "39-second KO of Tallison Teixeira"
    ],
    "hist": [
+    [
+     "2026-12-12",
+     "Alex Pereira",
+     "L",
+     "KO/TKO (punches)",
+     2,
+     "2:28",
+     "UFC 335"
+    ],
     [
      "2026-05-30",
      "Tallison Teixeira",
@@ -11820,19 +11866,19 @@
    "from": "St. Louis, Missouri, USA",
    "born": "1991-01-10",
    "style": "Switch-stance striker with fast hands and real knockout power for a flyweight",
-   "status": "Unranked flyweight (dropped out of the top 15 on 5 Dec) · fights Brandon Moreno at UFC 335",
+   "status": "Unranked flyweight",
    "bio": "Born in Topeka, Kansas and raised in St. Louis, Johnson won the LFA flyweight title before joining the UFC in 2022. His biggest moment came in July 2024 when he knocked out Joshua Van, now the flyweight champion, in the third round. In 2025 he also knocked out Lone'er Kavanagh, and in August 2026 he submitted Eduardo Henrique with a rare twister at UFC 330.",
-   "next": "vs Brandon Moreno — UFC 335: Oliveira vs. Lopes (2026-12-12)",
+   "next": "No fight booked yet.",
    "fans": "Fans like that he always comes to fight and can end things with one punch. Beating Van and Kavanagh shows he can upset top names.",
    "critics": "Critics point out he has never strung together a long winning run in the UFC — he has gone win, loss, win, loss lately — and that strong wrestlers like Almabayev can control him.",
    "debate": "The big question is whether he can beat a former champion like Brandon Moreno and finally become a steady top-10 contender, or whether he stays a dangerous gatekeeper.",
    "nc": 0,
-   "ufcRec": "9-7-0",
+   "ufcRec": "9-8-0",
    "ht": "5'9\" (175 cm)",
    "reach": "70\" (178 cm)",
    "stance": "Switch",
    "team": "Murcielago MMA",
-   "streak": "1 win",
+   "streak": "1 loss",
    "stats": {
     "slpm": 4.6,
     "acc": 50,
@@ -11854,7 +11900,7 @@
    "lm": {
     "ko": 1,
     "sub": 1,
-    "dec": 7,
+    "dec": 8,
     "dq": 0
    },
    "recs": [
@@ -11864,6 +11910,15 @@
    ],
    "goat": "Johnson isn't part of the all-time debate. He is best known as a dangerous ranked flyweight who has beaten a future champion. A win over Brandon Moreno would be the biggest of his career and push him toward the top 10.",
    "hist": [
+    [
+     "2026-12-12",
+     "Brandon Moreno",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 335"
+    ],
     [
      "2026-08-15",
      "Eduardo Henrique",
@@ -11974,7 +12029,7 @@
     ]
    ],
    "div": "Flyweight",
-   "rec": "20-9-0"
+   "rec": "20-10-0"
   },
   "Asu Almabayev": {
    "cc": "KZ",
@@ -15026,245 +15081,6 @@
  },
  "upcoming": [
   {
-   "id": "ufc-335",
-   "name": "UFC 335: Oliveira vs. Lopes",
-   "venue": "T-Mobile Arena, Las Vegas, USA",
-   "times": [
-    {
-     "seg": "Early prelims",
-     "utc": "2026-12-12T22:00:00Z"
-    },
-    {
-     "seg": "Prelims",
-     "utc": "2026-12-13T00:00:00Z"
-    },
-    {
-     "seg": "Main card",
-     "utc": "2026-12-13T02:00:00Z"
-    }
-   ],
-   "bouts": [
-    {
-     "id": "ufc335-oliveira-lopes",
-     "a": "Charles Oliveira",
-     "b": "Diego Lopes",
-     "wc": "Lightweight",
-     "tag": "Main event",
-     "title": "BMF (ceremonial belt)",
-     "rds": 5,
-     "seg": "main",
-     "res": {
-      "w": "Diego Lopes",
-      "m": "KO/TKO (punch)",
-      "r": 1,
-      "t": "0:58"
-     }
-    },
-    {
-     "id": "ufc335-pereira-pavlovich",
-     "a": "Alex Pereira",
-     "b": "Sergei Pavlovich",
-     "wc": "Heavyweight",
-     "tag": "Co-main event",
-     "rds": 3,
-     "seg": "main",
-     "res": {
-      "w": "Alex Pereira",
-      "m": "KO/TKO (punches)",
-      "r": 2,
-      "t": "2:28"
-     }
-    },
-    {
-     "id": "ufc335-moreno-johnson",
-     "a": "Brandon Moreno",
-     "b": "Charles Johnson",
-     "wc": "Flyweight",
-     "rds": 3,
-     "seg": "main",
-     "res": {
-      "w": "Brandon Moreno",
-      "m": "Decision (unanimous)",
-      "r": 3,
-      "t": "5:00",
-      "sc": [
-       "29-28",
-       "29-28",
-       "29-28"
-      ]
-     }
-    },
-    {
-     "id": "ufc335-gordon-green",
-     "a": "Jared Gordon",
-     "b": "King Green",
-     "wc": "Catchweight (165 lb)",
-     "rds": 3,
-     "seg": "main",
-     "res": {
-      "w": "Jared Gordon",
-      "m": "Decision (unanimous)",
-      "r": 3,
-      "t": "5:00",
-      "sc": [
-       "29-27",
-       "29-27",
-       "29-27"
-      ]
-     }
-    },
-    {
-     "id": "ufc335-pinas-ewert",
-     "a": "Damian Pinas",
-     "b": "Chris Ewert",
-     "wc": "Light heavyweight",
-     "rds": 3,
-     "seg": "main",
-     "res": {
-      "w": "Damian Pinas",
-      "m": "KO/TKO (punches)",
-      "r": 1,
-      "t": "2:31"
-     }
-    },
-    {
-     "id": "ufc335-phillips-ewing",
-     "a": "Kyler Phillips",
-     "b": "Ethyn Ewing",
-     "wc": "Bantamweight",
-     "rds": 3,
-     "seg": "prelims",
-     "res": {
-      "w": "Ethyn Ewing",
-      "m": "Decision (unanimous)",
-      "r": 3,
-      "t": "5:00",
-      "sc": [
-       "29-28",
-       "29-28",
-       "30-27"
-      ]
-     }
-    },
-    {
-     "id": "ufc335-padilla-hooper",
-     "a": "Chris Padilla",
-     "b": "Chase Hooper",
-     "wc": "Lightweight",
-     "rds": 3,
-     "seg": "prelims",
-     "res": {
-      "nc": true,
-      "m": "No contest (accidental low blow)",
-      "r": 2,
-      "t": "1:28"
-     }
-    },
-    {
-     "id": "ufc335-gutierrez-haddon",
-     "a": "Chris Gutierrez",
-     "b": "Cody Haddon",
-     "wc": "Bantamweight",
-     "rds": 3,
-     "seg": "prelims",
-     "res": {
-      "w": "Cody Haddon",
-      "m": "Submission (rear-naked choke)",
-      "r": 2,
-      "t": "1:36"
-     }
-    },
-    {
-     "id": "ufc335-pasley-tafa",
-     "a": "Quentin Pasley",
-     "b": "Junior Tafa",
-     "wc": "Light heavyweight",
-     "rds": 3,
-     "seg": "prelims",
-     "res": {
-      "w": "Junior Tafa",
-      "m": "KO/TKO (punches)",
-      "r": 1,
-      "t": "3:54"
-     }
-    },
-    {
-     "id": "ufc335-cavalcanti-montague",
-     "a": "Jacqueline Cavalcanti",
-     "b": "Michelle Montague",
-     "wc": "Women's bantamweight",
-     "rds": 3,
-     "seg": "early",
-     "res": {
-      "w": "Michelle Montague",
-      "m": "Technical submission (kimura)",
-      "r": 2,
-      "t": "2:20"
-     }
-    },
-    {
-     "id": "ufc335-wellmaker-yannis",
-     "a": "Malcolm Wellmaker",
-     "b": "John Yannis",
-     "wc": "Bantamweight",
-     "rds": 3,
-     "seg": "early",
-     "res": {
-      "w": "John Yannis",
-      "m": "Decision (split)",
-      "r": 3,
-      "t": "5:00",
-      "sc": [
-       "29-28",
-       "28-29",
-       "29-28"
-      ]
-     }
-    },
-    {
-     "id": "ufc335-hill-dyer",
-     "a": "Angela Hill",
-     "b": "Shanelle Dyer",
-     "wc": "Women's strawweight",
-     "rds": 3,
-     "seg": "early",
-     "res": {
-      "w": "Angela Hill",
-      "m": "Decision (unanimous)",
-      "r": 3,
-      "t": "5:00",
-      "sc": [
-       "29-28",
-       "29-28",
-       "29-28"
-      ]
-     }
-    },
-    {
-     "id": "ufc335-conceicao-rojas",
-     "a": "Roque Conceição",
-     "b": "Nilson Rojas",
-     "wc": "Flyweight",
-     "rds": 3,
-     "seg": "early",
-     "res": {
-      "w": "Roque Conceição",
-      "m": "Decision (unanimous)",
-      "r": 3,
-      "t": "5:00",
-      "sc": [
-       "30-27",
-       "29-27",
-       "29-27"
-      ]
-     }
-    }
-   ],
-   "note": "Damian Pinas now faces Chris Ewert at light heavyweight on the main card, after Baisangur Susurkaev broke his foot. Maycee Barber pulled out, so her fight with Carli Judice is off. Two late additions: Jared Gordon vs King Green (165-pound catchweight) and Malcolm Wellmaker vs John Yannis. Ronald Humphrey's UFC debut is off after his opponent Nikolay Veretennikov was injured and no replacement was found. Charles Oliveira had a dental procedure this week, but his fight with Lopes is still on.",
-   "live": false,
-   "finished": true
-  },
-  {
    "id": "fn-dallas-2027-01-16",
    "name": "UFC Fight Night: Rodriguez vs. Garcia",
    "venue": "American Airlines Center, Dallas, USA",
@@ -15570,7 +15386,7 @@
      "seg": "tbc"
     }
    ],
-   "note": "The interim welterweight winner is next in line for Islam Makhachev. Bout order below the two title fights isn't confirmed yet. Also reported (not yet official from the UFC): Alice Ardelean vs Delphine Benouaich at women's strawweight."
+   "note": "The interim welterweight winner is next in line for Islam Makhachev. Bout order below the two title fights isn't confirmed yet. Also reported (not yet official from the UFC): Alice Ardelean vs Delphine Benouaich at women's strawweight. The main card is listed for 9pm ET (1pm Sunday Sydney time), but one report says the UFC is moving to an 8pm ET start, so the time may change."
   },
   {
    "id": "fn-sydney-2027-02-06",
@@ -15609,7 +15425,13 @@
    "id": "fn-cleveland-2027-02-13",
    "name": "UFC Fight Night: Pyfer vs. Nickal",
    "venue": "Rocket Arena, Cleveland, USA",
-   "times": [],
+   "times": [
+    {
+     "seg": "Main card",
+     "utc": "2027-02-14T01:00:00Z",
+     "approx": true
+    }
+   ],
    "dateLocal": "2027-02-13",
    "bouts": [
     {
@@ -15671,7 +15493,7 @@
      "seg": "tbc"
     }
    ],
-   "note": "Former bantamweight champion Cody Garbrandt says his fight with Carlos Vera will be the last of his career. The UFC hasn't confirmed the prelim order or start times yet."
+   "note": "Former bantamweight champion Cody Garbrandt says his fight with Carlos Vera will be the last of his career. The UFC hasn't confirmed the prelim order yet. Start time is based on the US broadcast listing (8pm ET) and may change."
   },
   {
    "id": "ufc-337",
@@ -15681,9 +15503,32 @@
    "dateLocal": "2027-02-20",
    "bouts": [],
    "note": "No fights officially announced yet. Blurry photos of Dana White's matchmaking board (reported 5-6 Dec) suggest a Sean Strickland vs Nassourdine Imavov middleweight title rematch as the main event and Jorge Masvidal vs Mike Perry as the co-main. Billy Quarantillo vs Adam Livingston (lightweight) was reported on 2 Dec. None of these are official yet. Also reported (not yet official): Ryan Gandra vs Brunno Ferreira at middleweight."
+  },
+  {
+   "id": "fn-vegas-2027-02-27",
+   "name": "UFC Fight Night",
+   "venue": "Meta APEX, Las Vegas, USA",
+   "times": [
+    {
+     "seg": "Main card",
+     "utc": "2027-02-28T01:00:00Z",
+     "approx": true
+    }
+   ],
+   "dateLocal": "2027-02-27",
+   "bouts": [],
+   "note": "Event date and venue are on the official schedule, but no fights have been announced yet. Start time is based on the US broadcast listing (8pm ET) and may change."
   }
  ],
  "news": [
+  {
+   "d": "2026-12-13",
+   "tag": "Results",
+   "h": "UFC 335: Lopes knocks out Oliveira in 58 seconds to win the BMF belt",
+   "s": "Diego Lopes stopped Charles Oliveira with punches just 58 seconds into their main event in Las Vegas to take the BMF belt. In the co-main, Alex Pereira bounced back from his loss to Ciryl Gane by knocking out #4 heavyweight Sergei Pavlovich in round 2. Brandon Moreno also beat Charles Johnson by unanimous decision.",
+   "src": "ESPN",
+   "u": "https://espndeportes.espn.com/mma/fightcenter/_/id/600061401"
+  },
   {
    "d": "2026-12-10",
    "tag": "Legal",
@@ -15731,14 +15576,6 @@
    "s": "Charles Oliveira needed a dental procedure about a week before his BMF title fight with Diego Lopes. There's no sign the main event is in danger, though it could delay his arrival for fight week in Las Vegas.",
    "src": "Yahoo Sports",
    "u": "https://sports.yahoo.com/mma/articles/ufc-335-main-event-charles-132726672.html"
-  },
-  {
-   "d": "2026-12-06",
-   "tag": "Results",
-   "h": "Riyadh bonuses: four $100,000 Performance of the Night awards",
-   "s": "Roman Kopylov, Ian Machado Garry, Mairon Santos and Jafel Filho each earned a $100,000 Performance of the Night bonus at UFC Riyadh.",
-   "src": "Fightbook MMA",
-   "u": "https://www.fightbookmma.com/ufc-riyadh-2026-results/"
   },
   {
    "d": "2026-12-06",
@@ -15827,17 +15664,167 @@
    "s": "Khabib's cousin (22-0 in MMA) and five others were convicted after a brawl at a Real American Freestyle event on 11 Nov in which Merab Dvalishvili and his friend were hurt. Each got 6 months, a fine of about US$81,700 and a deportation order. Merab and his friend were fined and released; Merab said he wouldn't press charges and wanted peace.",
    "src": "Complex",
    "u": "https://complex.com/sports/a/markelibert/usman-nurmagomedov-prison-merab-dvalishvili-abu-dhabi"
-  },
-  {
-   "d": "2026-11-13",
-   "tag": "Signings",
-   "h": "Mike Perry re-signs with the UFC after five years away",
-   "s": "The bare-knuckle star is coming back to the Octagon, his manager announced.",
-   "src": "Cageside Press",
-   "u": "https://cagesidepress.com/2026/11/14/mike-perry-re-signs-with-the-ufc-after-five-years/"
   }
  ],
  "past": [
+  {
+   "id": "ufc-335",
+   "name": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "city": "Las Vegas, USA",
+   "num": true,
+   "bouts": [
+    {
+     "wc": "Lightweight",
+     "w": "Diego Lopes",
+     "l": "Charles Oliveira",
+     "m": "KO/TKO (punch)",
+     "r": 1,
+     "t": "0:58",
+     "ti": "BMF (ceremonial belt)",
+     "id": "ufc335-oliveira-lopes"
+    },
+    {
+     "wc": "Heavyweight",
+     "w": "Alex Pereira",
+     "l": "Sergei Pavlovich",
+     "m": "KO/TKO (punches)",
+     "r": 2,
+     "t": "2:28",
+     "id": "ufc335-pereira-pavlovich"
+    },
+    {
+     "wc": "Flyweight",
+     "w": "Brandon Moreno",
+     "l": "Charles Johnson",
+     "m": "Decision (unanimous)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "29-28",
+      "29-28",
+      "29-28"
+     ],
+     "id": "ufc335-moreno-johnson"
+    },
+    {
+     "wc": "Catchweight (165 lb)",
+     "w": "Jared Gordon",
+     "l": "King Green",
+     "m": "Decision (unanimous)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "29-27",
+      "29-27",
+      "29-27"
+     ],
+     "id": "ufc335-gordon-green"
+    },
+    {
+     "wc": "Light heavyweight",
+     "w": "Damian Pinas",
+     "l": "Chris Ewert",
+     "m": "KO/TKO (punches)",
+     "r": 1,
+     "t": "2:31",
+     "id": "ufc335-pinas-ewert"
+    },
+    {
+     "wc": "Bantamweight",
+     "w": "Ethyn Ewing",
+     "l": "Kyler Phillips",
+     "m": "Decision (unanimous)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "29-28",
+      "29-28",
+      "30-27"
+     ],
+     "id": "ufc335-phillips-ewing"
+    },
+    {
+     "wc": "Lightweight",
+     "w": "Chris Padilla",
+     "l": "Chase Hooper",
+     "m": "No contest (accidental low blow)",
+     "r": 2,
+     "t": "1:28",
+     "nc": true,
+     "id": "ufc335-padilla-hooper"
+    },
+    {
+     "wc": "Bantamweight",
+     "w": "Cody Haddon",
+     "l": "Chris Gutierrez",
+     "m": "Submission (rear-naked choke)",
+     "r": 2,
+     "t": "1:36",
+     "id": "ufc335-gutierrez-haddon"
+    },
+    {
+     "wc": "Light heavyweight",
+     "w": "Junior Tafa",
+     "l": "Quentin Pasley",
+     "m": "KO/TKO (punches)",
+     "r": 1,
+     "t": "3:54",
+     "id": "ufc335-pasley-tafa"
+    },
+    {
+     "wc": "Women's bantamweight",
+     "w": "Michelle Montague",
+     "l": "Jacqueline Cavalcanti",
+     "m": "Technical submission (kimura)",
+     "r": 2,
+     "t": "2:20",
+     "id": "ufc335-cavalcanti-montague"
+    },
+    {
+     "wc": "Bantamweight",
+     "w": "John Yannis",
+     "l": "Malcolm Wellmaker",
+     "m": "Decision (split)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "29-28",
+      "28-29",
+      "29-28"
+     ],
+     "id": "ufc335-wellmaker-yannis"
+    },
+    {
+     "wc": "Women's strawweight",
+     "w": "Angela Hill",
+     "l": "Shanelle Dyer",
+     "m": "Decision (unanimous)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "29-28",
+      "29-28",
+      "29-28"
+     ],
+     "id": "ufc335-hill-dyer"
+    },
+    {
+     "wc": "Flyweight",
+     "w": "Roque Conceição",
+     "l": "Nilson Rojas",
+     "m": "Decision (unanimous)",
+     "r": 3,
+     "t": "5:00",
+     "sc": [
+      "30-27",
+      "29-27",
+      "29-27"
+     ],
+     "id": "ufc335-conceicao-rojas"
+    }
+   ]
+  },
   {
    "id": "fn-riyadh-2026-12-05",
    "name": "UFC Fight Night: Adesanya vs. Kopylov",
@@ -18071,22 +18058,6 @@
      "t": "4:59"
     }
    ]
-  },
-  {
-   "id": "fn-2025-12-13",
-   "name": "UFC Fight Night: Royval vs. Kape",
-   "date": "2025-12-13",
-   "city": "Las Vegas, USA",
-   "bouts": [
-    {
-     "wc": "Flyweight",
-     "w": "Manel Kape",
-     "l": "Brandon Royval",
-     "m": "KO/TKO",
-     "r": 1,
-     "t": "3:18"
-    }
-   ]
   }
  ],
  "classics": [
@@ -18330,38 +18301,6 @@
   }
  ],
  "tape": {
-  "Charles Oliveira": {
-   "cc": "BR",
-   "rec": "37-11-0",
-   "ht": "5'10\" (178 cm)",
-   "reach": "74\" (188 cm)",
-   "born": "1989-10-17",
-   "stance": "Orthodox"
-  },
-  "Diego Lopes": {
-   "cc": "BR",
-   "rec": "28-8-0",
-   "ht": "5'11\" (180 cm)",
-   "reach": "72.5\" (184 cm)",
-   "born": "1994-12-30",
-   "stance": "Orthodox"
-  },
-  "Alex Pereira": {
-   "cc": "BR",
-   "rec": "13-4-0",
-   "ht": "6'4\" (193 cm)",
-   "reach": "79\" (201 cm)",
-   "born": "1987-07-07",
-   "stance": "Orthodox"
-  },
-  "Sergei Pavlovich": {
-   "cc": "RU",
-   "rec": "21-3-0",
-   "ht": "6'3\" (190 cm)",
-   "reach": "84\" (213 cm)",
-   "born": "1992-05-13",
-   "stance": "Southpaw"
-  },
   "Gabriel Bonfim": {
    "cc": "BR",
    "rec": "20-1-0",
