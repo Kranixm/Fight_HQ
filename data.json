@@ -15303,9 +15303,17 @@
      "wc": "Heavyweight",
      "rds": 3,
      "seg": "tbc"
+    },
+    {
+     "id": "fndallas-coria-aljarouj",
+     "a": "Alden Coria",
+     "b": "Michael Aljarouj",
+     "wc": "Flyweight",
+     "rds": 3,
+     "seg": "tbc"
     }
    ],
-   "note": "Card officially announced by the UFC on 19 Nov. Prelim order not confirmed yet."
+   "note": "Card officially announced by the UFC on 19 Nov. Prelim order not confirmed yet. Added: Alden Coria vs Michael Aljarouj at flyweight (listed on UFC.com)."
   },
   {
    "id": "fn-vegas-2027-01-23",
