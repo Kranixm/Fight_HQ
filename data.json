@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:50:00+11:00",
+ "updated": "2026-12-13T11:56:35+11:00",
  "rankingsAsOf": "2026-12-05",
  "p4pAsOf": "2026-11-25",
  "windowStart": "2025-12-11",
@@ -15117,7 +15117,13 @@
      "b": "Junior Tafa",
      "wc": "Light heavyweight",
      "rds": 3,
-     "seg": "prelims"
+     "seg": "prelims",
+     "res": {
+      "w": "Junior Tafa",
+      "m": "KO/TKO (punches)",
+      "r": 1,
+      "t": "3:54"
+     }
     },
     {
      "id": "ufc335-cavalcanti-montague",
@@ -15125,7 +15131,13 @@
      "b": "Michelle Montague",
      "wc": "Women's bantamweight",
      "rds": 3,
-     "seg": "early"
+     "seg": "early",
+     "res": {
+      "w": "Michelle Montague",
+      "m": "Technical submission (kimura)",
+      "r": 2,
+      "t": "2:20"
+     }
     },
     {
      "id": "ufc335-wellmaker-yannis",
@@ -15133,7 +15145,18 @@
      "b": "John Yannis",
      "wc": "Bantamweight",
      "rds": 3,
-     "seg": "early"
+     "seg": "early",
+     "res": {
+      "w": "John Yannis",
+      "m": "Decision (split)",
+      "r": 3,
+      "t": "5:00",
+      "sc": [
+       "29-28",
+       "28-29",
+       "29-28"
+      ]
+     }
     },
     {
      "id": "ufc335-hill-dyer",
@@ -15141,7 +15164,13 @@
      "b": "Shanelle Dyer",
      "wc": "Women's strawweight",
      "rds": 3,
-     "seg": "early"
+     "seg": "early",
+     "res": {
+      "w": "Angela Hill",
+      "m": "Decision (unanimous)",
+      "r": 3,
+      "t": "5:00"
+     }
     },
     {
      "id": "ufc335-conceicao-rojas",
@@ -15149,7 +15178,18 @@
      "b": "Nilson Rojas",
      "wc": "Flyweight",
      "rds": 3,
-     "seg": "early"
+     "seg": "early",
+     "res": {
+      "w": "Roque Conceição",
+      "m": "Decision (unanimous)",
+      "r": 3,
+      "t": "5:00",
+      "sc": [
+       "30-27",
+       "29-27",
+       "29-27"
+      ]
+     }
     }
    ],
    "note": "Damian Pinas now faces Chris Ewert at light heavyweight on the main card, after Baisangur Susurkaev broke his foot. Maycee Barber pulled out, so her fight with Carli Judice is off. Two late additions: Jared Gordon vs King Green (165-pound catchweight) and Malcolm Wellmaker vs John Yannis. Ronald Humphrey's UFC debut is off after his opponent Nikolay Veretennikov was injured and no replacement was found. Charles Oliveira had a dental procedure this week, but his fight with Lopes is still on.",
@@ -15263,17 +15303,9 @@
      "wc": "Heavyweight",
      "rds": 3,
      "seg": "tbc"
-    },
-    {
-     "id": "fndallas-coria-aljarouj",
-     "a": "Alden Coria",
-     "b": "Michael Aljarouj",
-     "wc": "Flyweight",
-     "rds": 3,
-     "seg": "tbc"
     }
    ],
-   "note": "Card officially announced by the UFC on 19 Nov. Prelim order not confirmed yet. Added: Alden Coria vs Michael Aljarouj at flyweight (listed on UFC.com)."
+   "note": "Card officially announced by the UFC on 19 Nov. Prelim order not confirmed yet."
   },
   {
    "id": "fn-vegas-2027-01-23",
