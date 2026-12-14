@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T06:00:00+11:00",
+ "updated": "2026-12-15T05:50:00+11:00",
  "rankingsAsOf": "2026-12-05",
  "p4pAsOf": "2026-11-25",
- "windowStart": "2025-12-14",
+ "windowStart": "2025-12-15",
  "favourites": [
   "Islam Makhachev",
   "Khamzat Chimaev",
@@ -15077,6 +15077,631 @@
      "Dana White's Contender Series 2018: Week 1"
     ]
    ]
+  },
+  "Aaron Pico": {
+   "cc": "US",
+   "nick": null,
+   "from": "Whittier, California, USA",
+   "born": "1996-09-23",
+   "style": "Former elite wrestler who now fights mostly as a hard-hitting boxer, with takedowns as a backup.",
+   "status": "Featherweight #10",
+   "bio": "Aaron Pico was one of the best young wrestlers in the United States, winning a world title at under-17 level and finishing second at the 2016 US Olympic Trials. He switched to MMA and fought for Bellator from 2017 to 2024, where he lost his first pro fight but went on to build a 13-4 record. He joined the UFC in 2025 and was knocked out by Lerone Murphy in his debut. He bounced back with a decision win over former Bellator champion Patricio Pitbull and a first-round knockout of Losene Keita.",
+   "next": "No fight booked yet.",
+   "fans": "Fans like his fast, powerful punching and his wrestling background, and many see him as a fun, aggressive fighter who goes for the finish.",
+   "critics": "Critics point out that he has been knocked out several times, including in his UFC debut, and say his defense can be loose when he trades punches.",
+   "debate": "Can he beat the top featherweights now, or will the hype from his teenage wrestling days keep running ahead of his results?",
+   "nc": 0,
+   "ufcRec": "2-1-0",
+   "ht": "5'8\" (173 cm)",
+   "reach": "70.5\" (179 cm)",
+   "stance": "Orthodox",
+   "team": "Jackson Wink MMA Academy",
+   "streak": "2 wins",
+   "stats": {
+    "slpm": 6.08,
+    "acc": 54,
+    "sapm": 3.01,
+    "df": 45,
+    "td": 6.89,
+    "tdacc": 50,
+    "tddef": null,
+    "sub": 0.0,
+    "ctrl": "2:01",
+    "aft": "6:32",
+    "kd": 0.77
+   },
+   "wm": {
+    "ko": 10,
+    "sub": 2,
+    "dec": 3,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 4,
+    "sub": 1,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Won the 2013 under-17 world freestyle wrestling title.",
+    "Finished second at the 2016 US Olympic Team Trials in wrestling.",
+    "10 of his 15 pro MMA wins came by KO or TKO.",
+    "Beat former Bellator champion Patricio Pitbull by unanimous decision at UFC 327 (April 2026).",
+    "Knocked out Losene Keita in 1 minute 14 seconds at UFC 333 (October 2026)."
+   ],
+   "goat": "Pico is not part of any all-time debate yet; he has only three UFC fights. Supporters say his athletic gifts and recent wins make him a real future contender at featherweight. Doubters note that his only UFC test against a top-ranked opponent ended in a first-round knockout loss, so he still has to prove himself against the elite.",
+   "hist": [
+    [
+     "2026-10-24",
+     "Losene Keita",
+     "W",
+     "KO/TKO",
+     1,
+     "1:14",
+     "UFC 333: Volkanovski vs. Evloev"
+    ],
+    [
+     "2026-04-11",
+     "Patricio Pitbull",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 327: Prochazka vs. Ulberg"
+    ],
+    [
+     "2025-08-16",
+     "Lerone Murphy",
+     "L",
+     "KO/TKO",
+     1,
+     "3:21",
+     "UFC 319: Du Plessis vs. Chimaev"
+    ]
+   ]
+  },
+  "Ramazan Temirov": {
+   "cc": "UZ",
+   "nick": "Temurlan",
+   "from": "Karshi, Uzbekistan",
+   "born": "1997-01-31",
+   "style": "Aggressive striker with heavy hands who looks for early knockouts.",
+   "status": "Flyweight #10",
+   "bio": "Ramazan Temirov is a flyweight from Uzbekistan who fought in China, Russia, Kazakhstan and Japan's Rizin before reaching the UFC. He arrived on a long winning run and won his first three UFC fights, knocking out CJ Vergara and Steve Erceg in the first round and outpointing Charles Johnson. His 12-fight winning streak ended at UFC 333 in October 2026, when Lone'er Kavanagh stopped him in the first round.",
+   "next": "No fight booked yet.",
+   "fans": "Fans enjoy his power for a flyweight, since big knockouts are rare in the lightest men's division, and his forward-moving, all-action style.",
+   "critics": "Critics say he can be hit while he is attacking, and his first-round loss to Kavanagh raised questions about his defense against fast, skilled strikers.",
+   "debate": "Was the Kavanagh loss just one bad night, or does it show he is a level below the division's top contenders?",
+   "nc": 0,
+   "ufcRec": "3-1-0",
+   "ht": "5'4\" (163 cm)",
+   "reach": "63\" (160 cm)",
+   "stance": "Orthodox",
+   "team": "Legion Fight Club",
+   "streak": "1 loss",
+   "stats": {
+    "slpm": 4.62,
+    "acc": 42,
+    "sapm": 3.9,
+    "df": 60,
+    "td": 0.56,
+    "tdacc": 50,
+    "tddef": 100,
+    "sub": 0.0,
+    "ctrl": null,
+    "aft": "6:40",
+    "kd": 2.81
+   },
+   "wm": {
+    "ko": 12,
+    "sub": 1,
+    "dec": 7,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 1,
+    "sub": 1,
+    "dec": 2,
+    "dq": 0
+   },
+   "recs": [
+    "Won 12 fights in a row from 2021 to 2026.",
+    "Won two fights in Japan's Rizin in 2023, both by first-round KO or TKO.",
+    "Won his first three UFC fights, two by first-round knockout.",
+    "Avenged a 2019 loss to Talgat Zhumagaliyev by beating him in 2021.",
+    "12 of his 20 pro wins came by KO or TKO."
+   ],
+   "goat": "Temirov is not in any all-time discussion; he has four UFC fights. Supporters point to his knockout power and his 3-0 start as signs he can stay in the top 10. Others say the quick loss to Kavanagh shows he still needs to prove he belongs with the best flyweights.",
+   "hist": [
+    [
+     "2026-10-24",
+     "Lone'er Kavanagh",
+     "L",
+     "TKO (punches)",
+     1,
+     "4:28",
+     "UFC 333: Volkanovski vs. Evloev"
+    ],
+    [
+     "2026-07-25",
+     "Steve Erceg",
+     "W",
+     "KO (punch)",
+     1,
+     "4:21",
+     "UFC Fight Night: Ankalaev vs. Guskov"
+    ],
+    [
+     "2025-03-01",
+     "Charles Johnson",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Kape vs. Almabayev"
+    ],
+    [
+     "2024-10-12",
+     "CJ Vergara",
+     "W",
+     "TKO (punches)",
+     1,
+     "2:50",
+     "UFC Fight Night: Royval vs. Taira"
+    ]
+   ]
+  },
+  "Mario Pinto": {
+   "cc": "PT",
+   "nick": null,
+   "from": "Lisbon, Portugal",
+   "born": "1998-03-14",
+   "style": "Big, powerful heavyweight who mixes heavy punches with takedowns and top control.",
+   "status": "Heavyweight #10",
+   "bio": "Mario Pinto is an unbeaten heavyweight from Lisbon, Portugal, who trains at Fightzone London. He earned his UFC contract on Dana White's Contender Series in October 2024 with a first-round knockout. He has won all four of his UFC fights, three by knockout, including a second-round stoppage of Ryan Spann in Paris in September 2026. A planned fight with Serghei Spivac in Saudi Arabia in early December 2026 was called off shortly before the event.",
+   "next": "No fight booked yet.",
+   "fans": "Fans like that he is young for a heavyweight, still unbeaten, and finishes most of his fights while also being able to wrestle.",
+   "critics": "Critics say he has not yet fought a top-ranked heavyweight, so his perfect record has not been fully tested.",
+   "debate": "Is he a future heavyweight title contender, or will his record take its first loss when he steps up to the top 10's best?",
+   "nc": 0,
+   "ufcRec": "4-0-0",
+   "ht": "6'5\" (196 cm)",
+   "reach": "79\" (201 cm)",
+   "stance": "Orthodox",
+   "team": "Fightzone London",
+   "streak": "13 wins",
+   "stats": {
+    "slpm": 3.47,
+    "acc": 69,
+    "sapm": 1.88,
+    "df": 59,
+    "td": 4.6,
+    "tdacc": 42,
+    "tddef": 100,
+    "sub": 0.8,
+    "ctrl": "4:23",
+    "aft": "8:56",
+    "kd": 0.41
+   },
+   "wm": {
+    "ko": 8,
+    "sub": 1,
+    "dec": 4,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 0,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Unbeaten as a pro at 13-0.",
+    "Won a UFC contract on Dana White's Contender Series in October 2024 with a first-round knockout of Lucas Camacho.",
+    "Won his first four UFC fights, three by KO or TKO.",
+    "Knocked out veteran Ryan Spann in the second round in Paris in September 2026."
+   ],
+   "goat": "Pinto is far too early in his career for any all-time debate. Supporters see a rare young, unbeaten heavyweight with power and wrestling. Others say he still needs wins over proven top-10 opponents before he can be called a real contender.",
+   "hist": [
+    [
+     "2026-09-05",
+     "Ryan Spann",
+     "W",
+     "KO/TKO",
+     2,
+     "0:55",
+     "UFC Fight Night: Hooker vs. Parnasse"
+    ],
+    [
+     "2026-03-21",
+     "Felipe Franco",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Evloev vs. Murphy"
+    ],
+    [
+     "2025-10-11",
+     "Jhonata Diniz",
+     "W",
+     "KO/TKO",
+     2,
+     "4:10",
+     "UFC Fight Night: Oliveira vs. Gamrot"
+    ],
+    [
+     "2025-03-01",
+     "Austen Lane",
+     "W",
+     "KO/TKO",
+     2,
+     "0:39",
+     "UFC Fight Night: Kape vs. Almabayev"
+    ]
+   ]
+  },
+  "Grant Dawson": {
+   "cc": "US",
+   "nick": "KGD",
+   "from": "Cambria, Wisconsin, USA",
+   "born": "1994-02-20",
+   "style": "Wrestler and jiu-jitsu black belt who takes opponents down, controls them and hunts for chokes.",
+   "status": "Lightweight #11",
+   "bio": "Grant Dawson was born in Wisconsin, grew up in Nebraska, and wrestled in high school before turning to MMA. He won a UFC contract on Dana White's Contender Series in 2017 and has fought in the UFC since 2019, now training at American Top Team. He is known for strong top control and rear-naked chokes, but has been knocked out in the first round by Bobby Green (2023) and Manuel Torres (2025). In 2026 he bounced back by submitting Mateusz Rebecki and then handing the previously unbeaten Nurullo Aliev his first loss.",
+   "next": "No fight booked yet.",
+   "fans": "Fans respect his grappling: once he gets on top, few lightweights can get back up, and he finishes many fights with chokes.",
+   "critics": "Critics say his striking defense is a weak spot, pointing to two quick knockout losses, and some find his control-heavy style less exciting. He also missed weight twice early in his UFC run.",
+   "debate": "Can his wrestling carry him past top-10 lightweights, or will elite strikers keep exposing his defense on the feet?",
+   "nc": 0,
+   "ufcRec": "13-2-1",
+   "ht": "5'10\" (178 cm)",
+   "reach": "72\" (183 cm)",
+   "stance": "Switch",
+   "team": "American Top Team",
+   "streak": "2 wins",
+   "stats": {
+    "slpm": 3.39,
+    "acc": 51,
+    "sapm": 2.31,
+    "df": 44,
+    "td": 3.69,
+    "tdacc": null,
+    "tddef": 64,
+    "sub": 1.34,
+    "ctrl": null,
+    "aft": "11:14",
+    "kd": 0.08
+   },
+   "wm": {
+    "ko": 5,
+    "sub": 14,
+    "dec": 6,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 3,
+    "sub": 0,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Earned a UFC contract on Dana White's Contender Series in August 2017.",
+    "14 of his 25 pro wins came by submission.",
+    "Five UFC wins by rear-naked choke.",
+    "Two Performance of the Night bonuses (vs. Michael Trizano, 2019, and Leonardo Santos, 2021).",
+    "Gave Nurullo Aliev (12-0 at the time) his first pro loss at UFC 333."
+   ],
+   "goat": "Dawson is not in the all-time conversation at lightweight, one of the UFC's deepest divisions. Supporters point to his 13-2-1 UFC record and how hard he is to escape from on the ground. Doubters note that both of his UFC losses came by quick knockout and that he has not yet beaten a top-five lightweight.",
+   "hist": [
+    [
+     "2026-10-24",
+     "Nurullo Aliev",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 333: Volkanovski vs. Evloev"
+    ],
+    [
+     "2026-05-09",
+     "Mateusz Rebecki",
+     "W",
+     "Submission (rear-naked choke)",
+     3,
+     "4:42",
+     "UFC 328: Chimaev vs. Strickland"
+    ],
+    [
+     "2025-12-06",
+     "Manuel Torres",
+     "L",
+     "KO/TKO (strikes)",
+     1,
+     "2:25",
+     "UFC 323: Dvalishvili vs. Yan 2"
+    ],
+    [
+     "2025-01-18",
+     "Diego Ferreira",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 311: Makhachev vs. Moicano"
+    ],
+    [
+     "2024-10-12",
+     "Rafa Garcia",
+     "W",
+     "KO/TKO (strikes)",
+     2,
+     "1:42",
+     "UFC Fight Night: Royval vs. Taira"
+    ],
+    [
+     "2024-06-01",
+     "Joe Solecki",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 302: Makhachev vs. Poirier"
+    ],
+    [
+     "2023-10-07",
+     "Bobby Green",
+     "L",
+     "KO (strikes)",
+     1,
+     "0:33",
+     "UFC Fight Night: Dawson vs. Green"
+    ],
+    [
+     "2023-07-01",
+     "Damir Ismagulov",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN: Strickland vs. Magomedov"
+    ],
+    [
+     "2022-11-05",
+     "Mark Madsen",
+     "W",
+     "Submission (rear-naked choke)",
+     3,
+     "2:04",
+     "UFC Fight Night: Rodriguez vs. Lemos"
+    ],
+    [
+     "2022-04-30",
+     "Jared Gordon",
+     "W",
+     "Submission (rear-naked choke)",
+     3,
+     "4:11",
+     "UFC on ESPN: Font vs. Vera"
+    ],
+    [
+     "2021-10-23",
+     "Ricky Glenn",
+     "D",
+     "Draw",
+     3,
+     "5:00",
+     "UFC Fight Night: Costa vs. Vettori"
+    ],
+    [
+     "2021-03-20",
+     "Leonardo Santos",
+     "W",
+     "KO",
+     3,
+     "4:59",
+     "UFC on ESPN: Brunson vs. Holland"
+    ],
+    [
+     "2020-07-18",
+     "Nad Narimani",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Figueiredo vs. Benavidez 2"
+    ],
+    [
+     "2020-02-29",
+     "Darrick Minner",
+     "W",
+     "Submission (rear-naked choke)",
+     2,
+     "1:38",
+     "UFC Fight Night: Benavidez vs. Figueiredo"
+    ],
+    [
+     "2019-05-18",
+     "Michael Trizano",
+     "W",
+     "Submission (rear-naked choke)",
+     2,
+     "2:27",
+     "UFC Fight Night: Dos Anjos vs. Lee"
+    ],
+    [
+     "2019-03-09",
+     "Julian Erosa",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Lewis vs. Dos Santos"
+    ]
+   ]
+  },
+  "Sumudaerji": {
+   "cc": "CN",
+   "nick": "The Tibetan Eagle",
+   "from": "Aba, Sichuan, China",
+   "born": "1996-01-20",
+   "style": "Tall southpaw kickboxer (Sanda background) who uses his reach to score from range.",
+   "status": "Flyweight #11",
+   "bio": "Sumudaerji is a Tibetan flyweight from Sichuan, China, who herded cattle as a child before starting Sanda (Chinese kickboxing) as a teenager at Enbo Fight Club. He joined the UFC in 2018, and is described as the first UFC fighter of Tibetan background. After three straight losses from 2022 to 2024, he turned things around with four wins in a row. His first fight with Alex Perez in May 2026 was ruled a no contest after an accidental low blow, and he won the rematch by decision in August 2026.",
+   "next": "No fight booked yet.",
+   "fans": "Fans like his unusual story, his long reach and southpaw kicks, and how he rebuilt his career after a losing streak.",
+   "critics": "Critics point out that he has been submitted several times and that his recent wins have mostly been close decisions rather than finishes.",
+   "debate": "Has he fixed the grappling problems that cost him earlier, well enough to beat a top-10 flyweight?",
+   "nc": 1,
+   "ufcRec": "7-4-0",
+   "ht": "5'8\" (173 cm)",
+   "reach": "72\" (183 cm)",
+   "stance": "Southpaw",
+   "team": "Enbo Fight Club / Team Alpha Male",
+   "streak": "4 wins (plus 1 no contest)",
+   "stats": {
+    "slpm": 4.21,
+    "acc": 50,
+    "sapm": 2.1,
+    "df": 64,
+    "td": 0.7,
+    "tdacc": 33,
+    "tddef": 70,
+    "sub": 0.5,
+    "ctrl": null,
+    "aft": "11:05",
+    "kd": 0.33
+   },
+   "wm": {
+    "ko": 13,
+    "sub": 1,
+    "dec": 6,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 6,
+    "dec": 1,
+    "dq": 0
+   },
+   "recs": [
+    "Described as the first UFC fighter of Tibetan ethnicity.",
+    "Performance of the Night for knocking out Malcolm Gordon in 44 seconds (2020).",
+    "Fight of the Night against Matt Schnell (2022).",
+    "13 of his 20 pro wins came by KO or TKO.",
+    "Unbeaten in his last five UFC fights (four wins and a no contest)."
+   ],
+   "goat": "Sumudaerji is not part of any all-time debate. Supporters point to his comeback from three straight losses to a top-15 ranking and his win over veteran Alex Perez. Doubters note that all of his UFC losses came against experienced flyweights and that he has not yet beaten a top-10 opponent.",
+   "hist": [
+    [
+     "2026-08-29",
+     "Alex Perez",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Nurmagomedov vs. Song"
+    ],
+    [
+     "2026-05-30",
+     "Alex Perez",
+     "NC",
+     "No contest (accidental low blow)",
+     2,
+     "1:45",
+     "UFC Fight Night: Song vs. Figueiredo"
+    ],
+    [
+     "2026-03-07",
+     "Jesus Aguilar",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 326: Holloway vs. Oliveira 2"
+    ],
+    [
+     "2025-08-23",
+     "Kevin Borjas",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Walker vs. Zhang"
+    ],
+    [
+     "2025-04-12",
+     "Mitch Raposo",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC 314: Volkanovski vs. Lopes"
+    ],
+    [
+     "2024-10-19",
+     "Charles Johnson",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Hernandez vs. Pereira"
+    ],
+    [
+     "2023-12-09",
+     "Tim Elliott",
+     "L",
+     "Submission (arm-triangle choke)",
+     1,
+     "4:02",
+     "UFC Fight Night: Song vs. Gutierrez"
+    ],
+    [
+     "2022-07-16",
+     "Matt Schnell",
+     "L",
+     "Submission (triangle choke)",
+     2,
+     "4:24",
+     "UFC Fight Night: Ortega vs. Rodriguez"
+    ],
+    [
+     "2021-01-20",
+     "Zarrukh Adashev",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Chiesa vs. Magny"
+    ],
+    [
+     "2020-11-28",
+     "Malcolm Gordon",
+     "W",
+     "KO/TKO",
+     1,
+     "0:44",
+     "UFC Fight Night: Smith vs. Clark"
+    ],
+    [
+     "2019-08-31",
+     "Andre Soukhamthath",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Andrade vs. Zhang"
+    ],
+    [
+     "2018-11-24",
+     "Louis Smolka",
+     "L",
+     "Submission (armbar)",
+     2,
+     "2:07",
+     "UFC Fight Night: Blaydes vs. Ngannou 2"
+    ]
+   ]
   }
  },
  "upcoming": [
@@ -15502,7 +16127,7 @@
    "times": [],
    "dateLocal": "2027-02-20",
    "bouts": [],
-   "note": "No fights officially announced yet. Blurry photos of Dana White's matchmaking board (reported 5-6 Dec) suggest a Sean Strickland vs Nassourdine Imavov middleweight title rematch as the main event and Jorge Masvidal vs Mike Perry as the co-main. Billy Quarantillo vs Adam Livingston (lightweight) was reported on 2 Dec. None of these are official yet. Also reported (not yet official): Ryan Gandra vs Brunno Ferreira at middleweight."
+   "note": "No fights officially announced by the UFC yet. Blurry photos of Dana White's matchmaking board (reported 5-6 Dec) suggest a Sean Strickland vs Nassourdine Imavov middleweight title rematch as the main event and Jorge Masvidal vs Mike Perry as the co-main. Also reported (not yet official): Caio Borralho vs Gregory Rodrigues at middleweight (reported 10-12 Dec), Ryan Gandra vs Brunno Ferreira at middleweight, and Billy Quarantillo vs Adam Livingston at lightweight."
   },
   {
    "id": "fn-vegas-2027-02-27",
@@ -15528,6 +16153,14 @@
    "s": "Diego Lopes stopped Charles Oliveira with punches just 58 seconds into their main event in Las Vegas to take the BMF belt. In the co-main, Alex Pereira bounced back from his loss to Ciryl Gane by knocking out #4 heavyweight Sergei Pavlovich in round 2. Brandon Moreno also beat Charles Johnson by unanimous decision.",
    "src": "ESPN",
    "u": "https://espndeportes.espn.com/mma/fightcenter/_/id/600061401"
+  },
+  {
+   "d": "2026-12-12",
+   "tag": "Fight changes",
+   "h": "Report: Borralho vs Rodrigues set for UFC 337",
+   "s": "Middleweight contenders Caio Borralho (#5) and Gregory Rodrigues (#7) are reportedly set to fight at UFC 337 in Orlando on 20 February. The UFC has not officially announced the fight or the rest of the card yet.",
+   "src": "Heavy",
+   "u": "https://heavy.com/sports/ufc/gregory-rodrigues-vs-caio-borralho-added-to-ufc-337/"
   },
   {
    "d": "2026-12-10",
@@ -15656,14 +16289,6 @@
    "s": "Tom Aspinall vacated the heavyweight title in September because of ongoing problems from the eye poke at UFC 321. White says there is no deadline for his return.",
    "src": "ClutchPoints",
    "u": "https://clutchpoints.com/ufc/ufc-news-tom-aspinall-eye-injury-return-update"
-  },
-  {
-   "d": "2026-11-14",
-   "tag": "Legal",
-   "h": "Usman Nurmagomedov jailed for 6 months in Abu Dhabi after attacking Merab",
-   "s": "Khabib's cousin (22-0 in MMA) and five others were convicted after a brawl at a Real American Freestyle event on 11 Nov in which Merab Dvalishvili and his friend were hurt. Each got 6 months, a fine of about US$81,700 and a deportation order. Merab and his friend were fined and released; Merab said he wouldn't press charges and wanted peace.",
-   "src": "Complex",
-   "u": "https://complex.com/sports/a/markelibert/usman-nurmagomedov-prison-merab-dvalishvili-abu-dhabi"
   }
  ],
  "past": [
