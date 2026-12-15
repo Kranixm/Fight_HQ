@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T11:40:00+11:00",
+ "updated": "2026-12-16T05:58:45+11:00",
  "rankingsAsOf": "2026-12-05",
  "p4pAsOf": "2026-11-25",
- "windowStart": "2025-12-15",
+ "windowStart": "2025-12-16",
  "favourites": [
   "Islam Makhachev",
   "Khamzat Chimaev",
@@ -2849,7 +2849,7 @@
    "style": "Pressure boxing behind a long jab and tight defence",
    "status": "Middleweight champion (2nd reign)",
    "bio": "Shocked Israel Adesanya for the title in 2023, lost it to Du Plessis, then beat Khamzat Chimaev by split decision (47-48, 48-47, 48-47) at UFC 328 (May 2026).",
-   "next": "No fight booked — Nassourdine Imavov and Chimaev both want the shot.",
+   "next": "Defends the middleweight title against Nassourdine Imavov in a rematch at UFC 337 on 20 February 2027 in Orlando.",
    "fans": "Supporters praise his toughness and cardio.",
    "critics": "He's one of the UFC's most controversial personalities because of things he says outside the cage; some find his style unexciting.",
    "debate": "Did he really beat Chimaev? One judge said no.",
@@ -10113,10 +10113,10 @@
    "style": "Long, accurate striker with excellent takedown defence",
    "status": "#3 middleweight",
    "bio": "Nassourdine Imavov was born in Dagestan and grew up in France. He's won five in a row, including Jared Cannonier, Brendan Allen, a second-round knockout of Israel Adesanya in Saudi Arabia, and a dominant five-round win over Caio Borralho in Paris, where he stuffed every takedown attempt.",
-   "next": "No fight booked.",
+   "next": "Challenges Sean Strickland for the middleweight title at UFC 337 on 20 February 2027 in Orlando.",
    "fans": "Rate him as one of the most technical strikers at middleweight and a deserving title challenger.",
    "critics": "Say he can be too patient and hasn't fought since September 2025.",
-   "debate": "Should Imavov get the next shot at Sean Strickland?",
+   "debate": "Can Imavov beat Strickland this time, after losing their first fight in 2023?",
    "nc": 0,
    "ht": "6'3\" (190 cm)",
    "reach": "75\" (190 cm)",
@@ -15702,6 +15702,303 @@
      "UFC Fight Night: Blaydes vs. Ngannou 2"
     ]
    ]
+  },
+  "Aiemann Zahabi": {
+   "cc": "CA",
+   "nick": "Icemann",
+   "from": "Laval, Quebec, Canada",
+   "born": "1987-11-19",
+   "style": "Patient counter-striker who is very hard to hit and to take down",
+   "status": "#12 bantamweight",
+   "bio": "Aiemann Zahabi grew up in Quebec in a Lebanese family and trains at Tristar Gym in Montreal, where his older brother Firas is head coach. After a slow start in the UFC he won seven fights in a row between 2021 and 2025, including decisions over former champion José Aldo and Marlon Vera. Sean O'Malley ended the streak with a second-round finish in June 2026.",
+   "next": "No fight booked.",
+   "fans": "Love that he kept improving and made the rankings in his late 30s.",
+   "critics": "Say many of his wins are close decisions and that the step up to O'Malley was too much.",
+   "debate": "Can Zahabi still make a title run at his age?",
+   "nc": 0,
+   "ufcRec": "8-3-0",
+   "ht": "5'8\" (173 cm)",
+   "reach": "68.5\" (174 cm)",
+   "stance": "Orthodox",
+   "team": "Tristar Gym (Montreal)",
+   "streak": "1 loss",
+   "stats": {
+    "slpm": 4.47,
+    "acc": 48,
+    "sapm": 4.11,
+    "df": 68,
+    "td": 0.12,
+    "tdacc": 0,
+    "tddef": 84,
+    "sub": 0.0,
+    "aft": "11:50",
+    "kd": 0.35
+   },
+   "wm": {
+    "ko": 6,
+    "sub": 2,
+    "dec": 6,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 2,
+    "sub": 0,
+    "dec": 1,
+    "dq": 0
+   },
+   "recs": [
+    "Won seven UFC fights in a row (2021-2025)",
+    "Beat former featherweight champion José Aldo at UFC 315",
+    "Performance of the Night bonus for knocking out Drako Rodriguez",
+    "Knocked out Aoriqileng in 64 seconds at UFC 289"
+   ],
+   "goat": "Zahabi isn't part of the all-time bantamweight debate, and he has never fought for a UFC title. His seven-fight winning streak and win over José Aldo still make him one of the division's best late bloomers.",
+   "hist": [
+    [
+     "2026-06-14",
+     "Sean O'Malley",
+     "L",
+     "KO/TKO",
+     2,
+     "4:02",
+     "UFC Freedom 250"
+    ],
+    [
+     "2025-10-18",
+     "Marlon Vera",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: de Ridder vs. Allen"
+    ],
+    [
+     "2025-05-10",
+     "José Aldo",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 315"
+    ],
+    [
+     "2024-11-02",
+     "Pedro Munhoz",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Moreno vs. Albazi"
+    ],
+    [
+     "2024-03-02",
+     "Javid Basharat",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Rozenstruik vs. Gaziev"
+    ],
+    [
+     "2023-06-10",
+     "Aoriqileng",
+     "W",
+     "KO/TKO",
+     1,
+     "1:04",
+     "UFC 289"
+    ],
+    [
+     "2022-07-09",
+     "Ricky Turcios",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN: dos Anjos vs. Fiziev"
+    ],
+    [
+     "2021-02-20",
+     "Drako Rodriguez",
+     "W",
+     "KO/TKO",
+     1,
+     "3:05",
+     "UFC Fight Night: Blaydes vs. Lewis"
+    ],
+    [
+     "2019-05-04",
+     "Vince Morales",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Iaquinta vs. Cowboy"
+    ],
+    [
+     "2017-11-04",
+     "Ricardo Ramos",
+     "L",
+     "KO/TKO",
+     3,
+     "1:58",
+     "UFC 217"
+    ],
+    [
+     "2017-02-19",
+     "Reginaldo Vieira",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Lewis vs. Browne"
+    ]
+   ]
+  },
+  "Joanderson Brito": {
+   "cc": "BR",
+   "nick": "Tubarão",
+   "from": "Santa Helena, Maranhão, Brazil",
+   "born": "1995-02-11",
+   "style": "Explosive finisher with fast starts and dangerous chokes",
+   "status": "#11 featherweight",
+   "bio": "Joanderson Brito turned pro in 2013 and earned his UFC contract by beating Diego Lopes on Dana White's Contender Series in 2021. Seven of his eight UFC wins have come inside two rounds. After back-to-back decision losses to William Gomis and Pat Sabatini, he has won three in a row, most recently stopping Giga Chikadze in under two minutes at UFC 331.",
+   "next": "Faces Kaan Ofli at UFC Fight Night in Sydney on 7 February 2027 (Sydney time).",
+   "fans": "See him as one of the most exciting finishers at featherweight, and point to his Contender Series win over Diego Lopes.",
+   "critics": "Say he can be outworked when a fight goes the full three rounds: all three of his UFC losses were decisions.",
+   "debate": "Is Brito ready for a top-10 featherweight?",
+   "nc": 0,
+   "ufcRec": "8-3-0",
+   "ht": "5'8\" (173 cm)",
+   "reach": "72\" (183 cm)",
+   "stance": "Orthodox",
+   "team": "Chute Boxe",
+   "streak": "3 wins",
+   "stats": {
+    "slpm": 2.53,
+    "acc": 52,
+    "sapm": 2.31,
+    "df": 44,
+    "td": 3.16,
+    "tddef": 58,
+    "sub": 1.21,
+    "aft": "08:18",
+    "kd": 0.15
+   },
+   "wm": {
+    "ko": 9,
+    "sub": 8,
+    "dec": 3,
+    "scope": "Pro career"
+   },
+   "recs": [
+    "Beat Diego Lopes on Dana White's Contender Series in 2021",
+    "Stopped Andre Fili in 41 seconds",
+    "12 first-round finishes in his career",
+    "Three-fight winning streak"
+   ],
+   "goat": "Brito is not in the all-time featherweight conversation and hasn't fought for a title. He is better known as a dangerous finisher who is still climbing the rankings.",
+   "hist": [
+    [
+     "2026-09-19",
+     "Giga Chikadze",
+     "W",
+     "KO/TKO",
+     1,
+     "1:57",
+     "UFC 331"
+    ],
+    [
+     "2026-06-06",
+     "Jordan Leavitt",
+     "W",
+     "Submission (front choke)",
+     1,
+     "4:19",
+     "UFC Fight Night: Muhammad vs. Bonfim"
+    ],
+    [
+     "2025-12-13",
+     "Isaac Thomson",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night"
+    ],
+    [
+     "2025-04-05",
+     "Pat Sabatini",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN"
+    ],
+    [
+     "2024-09-28",
+     "William Gomis",
+     "L",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night (Paris)"
+    ],
+    [
+     "2024-05-04",
+     "Jack Shore",
+     "W",
+     "TKO (doctor stoppage)",
+     2,
+     "3:35",
+     "UFC 301"
+    ],
+    [
+     "2023-11-18",
+     "Jonathan Pearce",
+     "W",
+     "Submission (ninja choke)",
+     2,
+     "3:54",
+     "UFC Fight Night"
+    ],
+    [
+     "2023-07-01",
+     "Westin Wilson",
+     "W",
+     "KO",
+     1,
+     "2:54",
+     "UFC Fight Night"
+    ],
+    [
+     "2022-10-15",
+     "Lucas Alexander",
+     "W",
+     "Submission (rear-naked choke)",
+     1,
+     "2:02",
+     "UFC Fight Night"
+    ],
+    [
+     "2022-04-30",
+     "Andre Fili",
+     "W",
+     "TKO (strikes)",
+     1,
+     "0:41",
+     "UFC Fight Night"
+    ],
+    [
+     "2022-01-15",
+     "Bill Algeo",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night"
+    ]
+   ]
   }
  },
  "upcoming": [
@@ -15710,6 +16007,10 @@
    "name": "UFC Fight Night: Rodriguez vs. Garcia",
    "venue": "American Airlines Center, Dallas, USA",
    "times": [
+    {
+     "seg": "Prelims",
+     "utc": "2027-01-16T22:00:00Z"
+    },
     {
      "seg": "Main card",
      "utc": "2027-01-17T01:00:00Z"
@@ -15827,7 +16128,7 @@
   },
   {
    "id": "fn-vegas-2027-01-23",
-   "name": "UFC Fight Night: Bonfim vs. Brady",
+   "name": "UFC Fight Night: Brady vs. Bonfim",
    "venue": "Meta APEX, Las Vegas, USA",
    "times": [
     {
@@ -16027,9 +16328,13 @@
    "venue": "Afterpay Arena, Sydney, Australia",
    "times": [
     {
-     "seg": "Main card",
-     "utc": "2027-02-07T01:00:00Z",
+     "seg": "Prelims",
+     "utc": "2027-02-06T22:00:00Z",
      "approx": true
+    },
+    {
+     "seg": "Main card",
+     "utc": "2027-02-07T01:00:00Z"
     }
    ],
    "bouts": [
@@ -16050,9 +16355,89 @@
      "tag": "Co-main event",
      "rds": 3,
      "seg": "main"
+    },
+    {
+     "id": "fnsydney-micallef-patterson",
+     "a": "Jonathan Micallef",
+     "b": "Sam Patterson",
+     "wc": "Welterweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fnsydney-rahiki-yoo",
+     "a": "Marwan Rahiki",
+     "b": "JooSang Yoo",
+     "wc": "Featherweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fnsydney-ofli-brito",
+     "a": "Kaan Ofli",
+     "b": "Joanderson Brito",
+     "wc": "Featherweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fnsydney-bukauskas-crute",
+     "a": "Modestas Bukauskas",
+     "b": "Jimmy Crute",
+     "wc": "Light heavyweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fnsydney-johnston-lagrange",
+     "a": "Ben Johnston",
+     "b": "Preston LaGrange",
+     "wc": "Middleweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fnsydney-milosevic-nunes",
+     "a": "Nina Milosevic",
+     "b": "Josiane Nunes",
+     "wc": "Women's bantamweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fnsydney-mangos-chagnaadorj",
+     "a": "George Mangos",
+     "b": "Dagiisuren Chagnaadorj",
+     "wc": "Featherweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fnsydney-dhant-tajima",
+     "a": "Rabindra Dhant",
+     "b": "Ryo Tajima",
+     "wc": "Bantamweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fnsydney-jiniushiyue-suzuki",
+     "a": "Jiniushiyue",
+     "b": "Takaya Suzuki",
+     "wc": "Flyweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fnsydney-mengbo-park",
+     "a": "Meng Bo",
+     "b": "BoHyun Park",
+     "wc": "Women's strawweight",
+     "rds": 3,
+     "seg": "tbc"
     }
    ],
-   "note": "A home event! Start time is based on the US broadcast listing and may change. The four Road to UFC Season 5 finals (women's strawweight, flyweight, bantamweight and featherweight, including Australia's George Mangos) are also on this card, with UFC contracts for the winners."
+   "note": "A home event! The main card is listed on UFC.com for 8pm ET, which is 12pm Sunday in Sydney. The prelim start time may change and the bout order isn't confirmed yet. The last four fights listed are the Road to UFC Season 5 finals, with UFC contracts for the winners. Also reported (not on UFC.com yet): Tai Tuivasa vs Jhonata Diniz at heavyweight."
   },
   {
    "id": "fn-cleveland-2027-02-13",
@@ -16061,8 +16446,7 @@
    "times": [
     {
      "seg": "Main card",
-     "utc": "2027-02-14T01:00:00Z",
-     "approx": true
+     "utc": "2027-02-14T01:00:00Z"
     }
    ],
    "dateLocal": "2027-02-13",
@@ -16124,18 +16508,57 @@
      "wc": "Heavyweight",
      "rds": 3,
      "seg": "tbc"
+    },
+    {
+     "id": "fncleveland-fiorot-wang",
+     "a": "Manon Fiorot",
+     "b": "Wang Cong",
+     "wc": "Women's flyweight",
+     "rds": 3,
+     "seg": "tbc"
     }
    ],
-   "note": "Former bantamweight champion Cody Garbrandt says his fight with Carlos Vera will be the last of his career. The UFC hasn't confirmed the prelim order yet. Start time is based on the US broadcast listing (8pm ET) and may change."
+   "note": "Former bantamweight champion Cody Garbrandt says his fight with Carlos Vera will be the last of his career. Manon Fiorot vs Wang Cong was added on 15 Dec. The UFC hasn't confirmed the prelim order or prelim start time yet. Also reported (not confirmed by the UFC): Miranda Maverick vs Eduarda Moura."
   },
   {
    "id": "ufc-337",
-   "name": "UFC 337",
+   "name": "UFC 337: Strickland vs. Imavov 2",
    "venue": "Kia Center, Orlando, USA",
-   "times": [],
+   "times": [
+    {
+     "seg": "Prelims",
+     "utc": "2027-02-20T23:00:00Z",
+     "approx": true
+    },
+    {
+     "seg": "Main card",
+     "utc": "2027-02-21T01:00:00Z"
+    }
+   ],
    "dateLocal": "2027-02-20",
-   "bouts": [],
-   "note": "No fights officially announced by the UFC yet. Blurry photos of Dana White's matchmaking board (reported 5-6 Dec) suggest a Sean Strickland vs Nassourdine Imavov middleweight title rematch as the main event and Jorge Masvidal vs Mike Perry as the co-main. Also reported (not yet official): Caio Borralho vs Gregory Rodrigues at middleweight (reported 10-12 Dec), Ryan Gandra vs Brunno Ferreira at middleweight, and Billy Quarantillo vs Adam Livingston at lightweight."
+   "bouts": [
+    {
+     "id": "ufc337-strickland-imavov",
+     "a": "Sean Strickland",
+     "b": "Nassourdine Imavov",
+     "wc": "Middleweight",
+     "tag": "Main event",
+     "title": "Middleweight title",
+     "champ": "Sean Strickland",
+     "rds": 5,
+     "seg": "main"
+    },
+    {
+     "id": "ufc337-masvidal-perry",
+     "a": "Jorge Masvidal",
+     "b": "Mike Perry",
+     "wc": "Welterweight",
+     "rds": 3,
+     "seg": "main",
+     "tag": "Co-main event"
+    }
+   ],
+   "note": "The UFC announced the top two fights during UFC 335. Strickland beat Imavov when they first met in January 2023, and Masvidal is coming out of retirement. Reported but not on the UFC's own card page yet: Caio Borralho vs Gregory Rodrigues and Brunno Ferreira vs Ryan Gandra at middleweight, Billy Quarantillo vs Adam Livingston at lightweight, and Jessica Andrade vs Tina Black (Valesca Machado). The prelim start time may change."
   },
   {
    "id": "fn-vegas-2027-02-27",
@@ -16143,17 +16566,67 @@
    "venue": "Meta APEX, Las Vegas, USA",
    "times": [
     {
+     "seg": "Prelims",
+     "utc": "2027-02-27T22:00:00Z"
+    },
+    {
      "seg": "Main card",
-     "utc": "2027-02-28T01:00:00Z",
-     "approx": true
+     "utc": "2027-02-28T01:00:00Z"
     }
    ],
    "dateLocal": "2027-02-27",
    "bouts": [],
-   "note": "Event date and venue are on the official schedule, but no fights have been announced yet. Start time is based on the US broadcast listing (8pm ET) and may change."
+   "note": "The date, venue and start times are listed on UFC.com, but no fights have been announced yet."
+  },
+  {
+   "id": "fn-vegas-2027-03-06",
+   "name": "UFC Fight Night",
+   "venue": "Meta APEX, Las Vegas, USA",
+   "times": [
+    {
+     "seg": "Main card",
+     "utc": "2027-03-07T01:00:00Z",
+     "approx": true
+    }
+   ],
+   "dateLocal": "2027-03-06",
+   "bouts": [],
+   "note": "Date and venue are listed on UFC.com, but no fights have been announced yet. Start time may change."
   }
  ],
  "news": [
+  {
+   "d": "2026-12-15",
+   "tag": "Title picture",
+   "h": "New rankings: Diego Lopes goes straight in at #1 lightweight",
+   "s": "After knocking out Charles Oliveira at UFC 335, Diego Lopes is the new #1 contender at lightweight, ahead of Ilia Topuria and Arman Tsarukyan. Oliveira drops two spots to #5. Alex Pereira also moves up to #2 at heavyweight and Brandon Moreno to #8 at flyweight. The Rankings tab will follow once the full new lists have been double-checked.",
+   "src": "SI MMA Knockout",
+   "u": "https://www.si.com/fannation/mma/news/ufc-335-stars-lined-up-title-fights-latest-ufc-rankings-update"
+  },
+  {
+   "d": "2026-12-15",
+   "tag": "Fight changes",
+   "h": "Manon Fiorot vs Wang Cong added to UFC Cleveland",
+   "s": "The UFC has confirmed a women's flyweight fight between former title challenger Manon Fiorot and Wang Cong for 13 February in Cleveland. It joins a card headlined by Joe Pyfer vs Bo Nickal.",
+   "src": "SI MMA Knockout",
+   "u": "https://www.si.com/fannation/mma/news/ufc-cleveland-adds-huge-fight-featuring-former-ufc-title-challengers"
+  },
+  {
+   "d": "2026-12-15",
+   "tag": "Doping",
+   "h": "UFC signing Igor Cavalcanti suspended after a failed drug test",
+   "s": "Igor Cavalcanti tested positive for nandrolone, a banned steroid, around his Contender Series win in September. That win has been changed to a no contest. His manager says it came from injections a doctor gave him for a knee injury earlier in the year, and that he told the UFC about them.",
+   "src": "MMA Junkie",
+   "u": "https://sports.yahoo.com/mma/articles/ufc-signee-igor-cavalcanti-suspended-174514834.html"
+  },
+  {
+   "d": "2026-12-13",
+   "tag": "Title picture",
+   "h": "Official: Strickland vs Imavov 2 headlines UFC 337, Masvidal returns",
+   "s": "Sean Strickland will defend the middleweight title against Nassourdine Imavov in Orlando on 20 February. In the co-main, Jorge Masvidal comes out of retirement at 42 to fight Mike Perry, who is back in the UFC after more than five years away.",
+   "src": "UFC.com",
+   "u": "https://www.ufc.com/news/sean-strickland-defends-middleweight-title-against-nassourdine-imavov-orlando-jorge-masvidal-mike-perry"
+  },
   {
    "d": "2026-12-13",
    "tag": "Results",
@@ -16204,27 +16677,11 @@
   },
   {
    "d": "2026-12-06",
-   "tag": "Fight changes",
-   "h": "Leak hints at Strickland vs Imavov 2 for UFC 337",
-   "s": "Photos of Dana White's matchmaking board, seen in an interview, appear to show Sean Strickland defending the middleweight title against Nassourdine Imavov at UFC 337 in Orlando on 20 February. The same board seems to list Jorge Masvidal vs Mike Perry. The UFC hasn't confirmed either fight yet.",
-   "src": "Boxing News",
-   "u": "https://boxingnews.com/news/strickland-headlines-ufc-337-war-room-leak"
-  },
-  {
-   "d": "2026-12-06",
    "tag": "Health",
    "h": "Oliveira still set for UFC 335 after a dental procedure",
    "s": "Charles Oliveira needed a dental procedure about a week before his BMF title fight with Diego Lopes. There's no sign the main event is in danger, though it could delay his arrival for fight week in Las Vegas.",
    "src": "Yahoo Sports",
    "u": "https://sports.yahoo.com/mma/articles/ufc-335-main-event-charles-132726672.html"
-  },
-  {
-   "d": "2026-12-06",
-   "tag": "Fight changes",
-   "h": "UFC 335 adds Gordon vs Green and Wellmaker vs Yannis",
-   "s": "Jared Gordon vs King Green (at 165 pounds) and Malcolm Wellmaker vs John Yannis have been added to UFC 335. Ronald Humphrey's debut is off after his opponent got injured.",
-   "src": "Nacionale",
-   "u": "https://www.nacionale.com/en/articles/when-is-ufc-335-date-start-time-fight-card-oliveira-lopes-how-to-watch"
   },
   {
    "d": "2026-12-06",
@@ -16243,28 +16700,12 @@
    "u": "https://www.espn.com.mx/mma/fightcenter/_/id/600062700/liga/ufc"
   },
   {
-   "d": "2026-12-06",
-   "tag": "Fight changes",
-   "h": "UFC 335: Pinas vs Ewert is now official",
-   "s": "Damian Pinas will face Chris Ewert at light heavyweight on the UFC 335 main card this weekend. Ewert replaces Baisangur Susurkaev, who broke his foot.",
-   "src": "UFC.com",
-   "u": "https://www.ufc.com/event/ufc-335"
-  },
-  {
    "d": "2026-12-03",
    "tag": "Fight changes",
    "h": "Adesanya gets a new opponent: Roman Kopylov replaces Shara Magomedov",
    "s": "Shara Magomedov pulled out of Saturday's UFC Riyadh main event because of illness. #14-ranked Roman Kopylov stepped in on two days' notice, and both he and Israel Adesanya made weight for the five-round middleweight fight.",
    "src": "UFC.com",
    "u": "https://www.ufc.com/news/updates-ufc-saudi-arabia"
-  },
-  {
-   "d": "2026-11-30",
-   "tag": "Fight changes",
-   "h": "UFC 335: Damian Pinas stays on the card with a new opponent",
-   "s": "Baisangur Susurkaev broke his foot in sparring, but unbeaten-in-2026 middleweight Damian Pinas will still fight on 12 December against a short-notice replacement.",
-   "src": "Yahoo Sports / Heavy",
-   "u": "https://sports.yahoo.com/mma/articles/damian-pinas-gets-opponent-ufc-214410955.html"
   },
   {
    "d": "2026-11-28",
@@ -19092,6 +19533,38 @@
    "ht": "5'6\" (168 cm)",
    "reach": "69\" (175 cm)",
    "born": "1987-11-05",
+   "stance": "Orthodox"
+  },
+  "Sean Strickland": {
+   "cc": "US",
+   "rec": "31-7-0",
+   "ht": "6'1\" (185 cm)",
+   "reach": "76\" (193 cm)",
+   "born": "1991-02-27",
+   "stance": "Orthodox"
+  },
+  "Nassourdine Imavov": {
+   "cc": "FR",
+   "rec": "17-4-0",
+   "ht": "6'3\" (190 cm)",
+   "reach": "75\" (190 cm)",
+   "born": "1996-03-01",
+   "stance": "Orthodox"
+  },
+  "Jorge Masvidal": {
+   "cc": "US",
+   "rec": "35-17-0",
+   "ht": "5'11\" (180 cm)",
+   "reach": "74\" (188 cm)",
+   "born": "1984-11-12",
+   "stance": "Orthodox"
+  },
+  "Mike Perry": {
+   "cc": "US",
+   "rec": "15-8-0",
+   "ht": "5'10\" (178 cm)",
+   "reach": "71\" (180 cm)",
+   "born": "1991-09-15",
    "stance": "Orthodox"
   }
  },
