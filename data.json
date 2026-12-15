@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:50:00+11:00",
+ "updated": "2026-12-15T11:40:00+11:00",
  "rankingsAsOf": "2026-12-05",
  "p4pAsOf": "2026-11-25",
  "windowStart": "2025-12-15",
@@ -15927,8 +15927,16 @@
    "venue": "Scotiabank Arena, Toronto, Canada",
    "times": [
     {
+     "seg": "Early prelims",
+     "utc": "2027-01-30T21:00:00Z"
+    },
+    {
+     "seg": "Prelims",
+     "utc": "2027-01-30T23:00:00Z"
+    },
+    {
      "seg": "Main card",
-     "utc": "2027-01-31T02:00:00Z"
+     "utc": "2027-01-31T01:00:00Z"
     }
    ],
    "bouts": [
@@ -16011,7 +16019,7 @@
      "seg": "tbc"
     }
    ],
-   "note": "The interim welterweight winner is next in line for Islam Makhachev. Bout order below the two title fights isn't confirmed yet. Also reported (not yet official from the UFC): Alice Ardelean vs Delphine Benouaich at women's strawweight. The main card is listed for 9pm ET (1pm Sunday Sydney time), but one report says the UFC is moving to an 8pm ET start, so the time may change."
+   "note": "The interim welterweight winner is next in line for Islam Makhachev. Bout order below the two title fights isn't confirmed yet. Also reported (not yet official from the UFC): Alice Ardelean vs Delphine Benouaich at women's strawweight. Start times confirmed on UFC.com: early prelims 4pm ET, prelims 6pm ET and main card 8pm ET (12pm Sunday Sydney time)."
   },
   {
    "id": "fn-sydney-2027-02-06",
