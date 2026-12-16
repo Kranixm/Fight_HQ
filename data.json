@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T05:58:45+11:00",
- "rankingsAsOf": "2026-12-05",
+ "updated": "2026-12-17T05:48:34+11:00",
+ "rankingsAsOf": "2026-12-12",
  "p4pAsOf": "2026-11-25",
- "windowStart": "2025-12-16",
+ "windowStart": "2025-12-17",
  "favourites": [
   "Islam Makhachev",
   "Khamzat Chimaev",
@@ -20,7 +20,7 @@
    "id": "flw",
    "name": "Flyweight",
    "limit": "125 lb (56.7 kg)",
-   "asOf": "2026-12-05",
+   "asOf": "2026-12-12",
    "champ": {
     "n": "Joshua Van",
     "rec": "18-2",
@@ -71,15 +71,15 @@
     },
     {
      "r": 8,
-     "n": "Asu Almabayev",
-     "rec": "24-4",
-     "cc": "KZ"
-    },
-    {
-     "r": 9,
      "n": "Brandon Moreno",
      "rec": "25-10-2",
      "cc": "MX"
+    },
+    {
+     "r": 9,
+     "n": "Asu Almabayev",
+     "rec": "24-4",
+     "cc": "KZ"
     },
     {
      "r": 10,
@@ -119,7 +119,7 @@
     }
    ],
    "prev": {
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-05",
     "champ": "Joshua Van",
     "ranked": [
      {
@@ -176,11 +176,11 @@
      },
      {
       "r": 14,
-      "n": "Rei Tsuruya"
+      "n": "Jafel Filho"
      },
      {
       "r": 15,
-      "n": "Charles Johnson"
+      "n": "Rei Tsuruya"
      }
     ]
    }
@@ -189,7 +189,7 @@
    "id": "bw",
    "name": "Bantamweight",
    "limit": "135 lb (61.2 kg)",
-   "asOf": "2026-12-05",
+   "asOf": "2026-12-12",
    "champ": {
     "n": "Petr Yan",
     "rec": "21-5",
@@ -288,7 +288,7 @@
     }
    ],
    "prev": {
-    "asOf": "2026-11-25",
+    "asOf": "2026-12-05",
     "champ": "Petr Yan",
     "ranked": [
      {
@@ -349,7 +349,7 @@
      },
      {
       "r": 15,
-      "n": "Raoni Barcelos"
+      "n": "Pavel Andrusca"
      }
     ]
    }
@@ -358,7 +358,7 @@
    "id": "fw",
    "name": "Featherweight",
    "limit": "145 lb (65.8 kg)",
-   "asOf": "2026-11-25",
+   "asOf": "2026-12-12",
    "champ": {
     "n": "Alexander Volkanovski",
     "rec": "29-4",
@@ -455,13 +455,79 @@
      "rec": "23-6",
      "cc": "ENG"
     }
-   ]
+   ],
+   "prev": {
+    "asOf": "2026-11-25",
+    "champ": "Alexander Volkanovski",
+    "ranked": [
+     {
+      "r": 1,
+      "n": "Movsar Evloev"
+     },
+     {
+      "r": 2,
+      "n": "Diego Lopes"
+     },
+     {
+      "r": 3,
+      "n": "Kevin Vallejos"
+     },
+     {
+      "r": 4,
+      "n": "Lerone Murphy"
+     },
+     {
+      "r": 5,
+      "n": "Jean Silva"
+     },
+     {
+      "r": 6,
+      "n": "Aljamain Sterling"
+     },
+     {
+      "r": 7,
+      "n": "Arnold Allen"
+     },
+     {
+      "r": 8,
+      "n": "Pat Sabatini"
+     },
+     {
+      "r": 9,
+      "n": "Youssef Zalal"
+     },
+     {
+      "r": 10,
+      "n": "Aaron Pico"
+     },
+     {
+      "r": 11,
+      "n": "Joanderson Brito"
+     },
+     {
+      "r": 12,
+      "n": "Steve Garcia"
+     },
+     {
+      "r": 13,
+      "n": "Jamall Emmers"
+     },
+     {
+      "r": 14,
+      "n": "Patricio Pitbull"
+     },
+     {
+      "r": 15,
+      "n": "Nathaniel Wood"
+     }
+    ]
+   }
   },
   {
    "id": "lw",
    "name": "Lightweight",
    "limit": "155 lb (70.3 kg)",
-   "asOf": "2026-11-25",
+   "asOf": "2026-12-12",
    "champ": {
     "n": "Justin Gaethje",
     "rec": "28-5",
@@ -470,21 +536,21 @@
    "ranked": [
     {
      "r": 1,
+     "n": "Diego Lopes",
+     "rec": "29-8",
+     "cc": "BR"
+    },
+    {
+     "r": 2,
      "n": "Ilia Topuria",
      "rec": "17-1",
      "cc": "GE"
     },
     {
-     "r": 2,
+     "r": 3,
      "n": "Arman Tsarukyan",
      "rec": "24-3",
      "cc": "AM"
-    },
-    {
-     "r": 3,
-     "n": "Charles Oliveira",
-     "rec": "37-12",
-     "cc": "BR"
     },
     {
      "r": 4,
@@ -494,77 +560,143 @@
     },
     {
      "r": 5,
+     "n": "Charles Oliveira",
+     "rec": "37-12",
+     "cc": "BR"
+    },
+    {
+     "r": 6,
      "n": "Paddy Pimblett",
      "rec": "24-4",
      "cc": "ENG"
     },
     {
-     "r": 6,
+     "r": 7,
      "n": "Quillan Salkilld",
      "rec": "13-1",
      "cc": "AU"
     },
     {
-     "r": 7,
+     "r": 8,
      "n": "Tom Nolan",
      "rec": "12-1",
      "cc": "AU"
     },
     {
-     "r": 8,
+     "r": 9,
      "n": "Benoit Saint Denis",
      "rec": "17-4",
      "cc": "FR"
     },
     {
-     "r": 9,
+     "r": 10,
      "n": "Mateusz Gamrot",
      "rec": "26-5",
      "cc": "PL"
     },
     {
-     "r": 10,
+     "r": 11,
      "n": "Mauricio Ruffy",
      "rec": "14-3",
      "cc": "BR"
     },
     {
-     "r": 11,
+     "r": 12,
      "n": "Grant Dawson",
      "rec": "25-3-1",
      "cc": "US"
     },
     {
-     "r": 12,
+     "r": 13,
      "n": "Tofiq Musayev",
      "rec": "24-6",
      "cc": "AZ"
     },
     {
-     "r": 13,
+     "r": 14,
      "n": "Rafael Fiziev",
      "rec": "14-5",
      "cc": "AZ"
     },
     {
-     "r": 14,
+     "r": 15,
      "n": "Renato Moicano",
      "rec": "21-8-1",
      "cc": "BR"
-    },
-    {
-     "r": 15,
-     "n": "Esteban Ribovics",
-     "rec": "17-3",
-     "cc": "AR"
     }
-   ]
+   ],
+   "prev": {
+    "asOf": "2026-11-25",
+    "champ": "Justin Gaethje",
+    "ranked": [
+     {
+      "r": 1,
+      "n": "Ilia Topuria"
+     },
+     {
+      "r": 2,
+      "n": "Arman Tsarukyan"
+     },
+     {
+      "r": 3,
+      "n": "Charles Oliveira"
+     },
+     {
+      "r": 4,
+      "n": "Max Holloway"
+     },
+     {
+      "r": 5,
+      "n": "Paddy Pimblett"
+     },
+     {
+      "r": 6,
+      "n": "Quillan Salkilld"
+     },
+     {
+      "r": 7,
+      "n": "Tom Nolan"
+     },
+     {
+      "r": 8,
+      "n": "Benoit Saint Denis"
+     },
+     {
+      "r": 9,
+      "n": "Mateusz Gamrot"
+     },
+     {
+      "r": 10,
+      "n": "Mauricio Ruffy"
+     },
+     {
+      "r": 11,
+      "n": "Grant Dawson"
+     },
+     {
+      "r": 12,
+      "n": "Tofiq Musayev"
+     },
+     {
+      "r": 13,
+      "n": "Rafael Fiziev"
+     },
+     {
+      "r": 14,
+      "n": "Renato Moicano"
+     },
+     {
+      "r": 15,
+      "n": "Esteban Ribovics"
+     }
+    ]
+   }
   },
   {
    "id": "ww",
    "name": "Welterweight",
    "limit": "170 lb (77.1 kg)",
-   "asOf": "2026-12-05",
+   "asOf": "2026-12-12",
    "champ": {
     "n": "Islam Makhachev",
     "rec": "29-1",
@@ -663,7 +795,7 @@
     }
    ],
    "prev": {
-    "asOf": "2026-11-25",
+    "asOf": "2026-12-05",
     "champ": "Islam Makhachev",
     "ranked": [
      {
@@ -720,11 +852,11 @@
      },
      {
       "r": 14,
-      "n": "Yaroslav Amosov"
+      "n": "Jacobe Smith"
      },
      {
       "r": 15,
-      "n": "Jacobe Smith"
+      "n": "Yaroslav Amosov"
      }
     ]
    }
@@ -733,7 +865,7 @@
    "id": "mw",
    "name": "Middleweight",
    "limit": "185 lb (83.9 kg)",
-   "asOf": "2026-12-05",
+   "asOf": "2026-12-12",
    "champ": {
     "n": "Sean Strickland",
     "rec": "31-7",
@@ -832,7 +964,7 @@
     }
    ],
    "prev": {
-    "asOf": "2026-11-25",
+    "asOf": "2026-12-05",
     "champ": "Sean Strickland",
     "ranked": [
      {
@@ -873,11 +1005,11 @@
      },
      {
       "r": 10,
-      "n": "Abus Magomedov"
+      "n": "Roman Kopylov"
      },
      {
       "r": 11,
-      "n": "Israel Adesanya"
+      "n": "Abus Magomedov"
      },
      {
       "r": 12,
@@ -889,11 +1021,11 @@
      },
      {
       "r": 14,
-      "n": "Roman Kopylov"
+      "n": "Israel Adesanya"
      },
      {
       "r": 15,
-      "n": "Edmen Shahbazyan"
+      "n": "Shara Magomedov"
      }
     ]
    }
@@ -1005,7 +1137,7 @@
    "id": "hw",
    "name": "Heavyweight",
    "limit": "265 lb (120.2 kg)",
-   "asOf": "2026-11-25",
+   "asOf": "2026-12-12",
    "champ": {
     "n": "Ciryl Gane",
     "rec": "15-2",
@@ -1020,15 +1152,15 @@
     },
     {
      "r": 2,
-     "n": "Alexander Volkov",
-     "rec": "41-11",
-     "cc": "RU"
-    },
-    {
-     "r": 3,
      "n": "Alex Pereira",
      "rec": "14-4",
      "cc": "BR"
+    },
+    {
+     "r": 3,
+     "n": "Alexander Volkov",
+     "rec": "41-11",
+     "cc": "RU"
     },
     {
      "r": 4,
@@ -1102,7 +1234,73 @@
      "rec": "9-2",
      "cc": "BR"
     }
-   ]
+   ],
+   "prev": {
+    "asOf": "2026-11-25",
+    "champ": "Ciryl Gane",
+    "ranked": [
+     {
+      "r": 1,
+      "n": "Tom Aspinall"
+     },
+     {
+      "r": 2,
+      "n": "Alexander Volkov"
+     },
+     {
+      "r": 3,
+      "n": "Alex Pereira"
+     },
+     {
+      "r": 4,
+      "n": "Sergei Pavlovich"
+     },
+     {
+      "r": 5,
+      "n": "Josh Hokit"
+     },
+     {
+      "r": 6,
+      "n": "Rizvan Kuniev"
+     },
+     {
+      "r": 7,
+      "n": "Curtis Blaydes"
+     },
+     {
+      "r": 8,
+      "n": "Johnny Walker"
+     },
+     {
+      "r": 9,
+      "n": "Vitor Petrino"
+     },
+     {
+      "r": 10,
+      "n": "Mario Pinto"
+     },
+     {
+      "r": 11,
+      "n": "Valter Walker"
+     },
+     {
+      "r": 12,
+      "n": "Waldo Cortes Acosta"
+     },
+     {
+      "r": 13,
+      "n": "Brando Pericic"
+     },
+     {
+      "r": 14,
+      "n": "Serghei Spivac"
+     },
+     {
+      "r": 15,
+      "n": "Tallison Teixeira"
+     }
+    ]
+   }
   }
  ],
  "p4p": [
@@ -1179,7 +1377,7 @@
   {
    "r": 11,
    "n": "Alex Pereira",
-   "div": "Light heavyweight #1 · Heavyweight #3",
+   "div": "Light heavyweight #1 · Heavyweight #2",
    "rec": "14-4",
    "cc": "BR"
   },
@@ -1904,7 +2102,7 @@
    "from": "Guarujá, São Paulo, Brazil",
    "born": "1989-10-17",
    "style": "BJJ black belt — the UFC's all-time leader in submission wins",
-   "status": "#3 lightweight (lost the BMF belt at UFC 335)",
+   "status": "#5 lightweight (lost the BMF belt at UFC 335)",
    "bio": "Former lightweight champion (2021–22) who beat Michael Chandler and Dustin Poirier. Lost to Islam Makhachev and Ilia Topuria, then bounced back. Won the BMF belt by beating Max Holloway on all three cards (50-45 x3) at UFC 326 (Mar 2026). Lost the BMF belt to Diego Lopes by first-round knockout at UFC 335 (Dec 2026).",
    "next": "No fight booked yet.",
    "fans": "A massive fan favourite — he never stops hunting for finishes and has amazing comeback wins.",
@@ -2420,7 +2618,7 @@
    "from": "Born in Germany; Georgian-Spanish, lives in Spain",
    "born": "1997-01-21",
    "style": "Powerful boxing with strong wrestling",
-   "status": "Lightweight #1 (former two-division champion)",
+   "status": "Lightweight #2 (former two-division champion)",
    "bio": "Knocked out Volkanovski, Holloway and Oliveira to become a two-division champ. Suffered his first loss to Justin Gaethje at UFC Freedom 250 (June 2026).",
    "next": "No fight booked.",
    "fans": "Seen as one of the most dangerous strikers in MMA and a huge star in Spain.",
@@ -3251,7 +3449,7 @@
    "from": "São Bernardo do Campo, Brazil",
    "born": "1987-07-07",
    "style": "Kickboxing — famous left hook",
-   "status": "#1 light heavyweight and #3 heavyweight (former two-division champ)",
+   "status": "#1 light heavyweight and #2 heavyweight (former two-division champ)",
    "bio": "Former middleweight and light heavyweight champion. Moved to heavyweight and was knocked out by Ciryl Gane at UFC Freedom 250. Bounced back by knocking out Sergei Pavlovich in round 2 at UFC 335 (Dec 2026).",
    "next": "No fight booked yet.",
    "fans": "One of the UFC's biggest stars.",
@@ -6070,7 +6268,7 @@
    "from": "Liverpool, England",
    "born": "1995-01-03",
    "style": "Slick submission grappler with a chaotic, aggressive striking style",
-   "status": "#5 lightweight",
+   "status": "#6 lightweight",
    "bio": "Paddy Pimblett is a former Cage Warriors champion from Liverpool and one of the UFC's biggest stars. He's unbeaten in the UFC apart from one fight — a five-round decision loss to Justin Gaethje for the interim lightweight title at UFC 324 in January 2026. Before that he stopped Michael Chandler at UFC 314, and in July 2026 he bounced back by submitting Benoît Saint Denis with a d'arce choke in just 52 seconds at UFC 329.",
    "next": "No fight booked.",
    "fans": "Love his personality, his loyalty to Liverpool and how he keeps proving doubters wrong — his submission of Saint Denis was one of the wins of the year.",
@@ -6336,9 +6534,9 @@
    "from": "Akhalkalaki, Georgia (Armenian)",
    "born": "1996-10-11",
    "style": "Elite wrestler with fast, powerful striking",
-   "status": "#2 lightweight",
+   "status": "#3 lightweight",
    "bio": "Arman Tsarukyan is an Armenian lightweight who was born in Georgia and grew up in Russia. His only UFC losses are to Islam Makhachev (in his UFC debut) and Mateusz Gamrot. He beat Charles Oliveira at UFC 300 to earn a title shot, but withdrew from the fight with Makhachev in January 2025 with a back injury. Since then he has submitted Dan Hooker and, at UFC 331 in September 2026, knocked out Mauricio Ruffy in the first round.",
-   "next": "No fight booked.",
+   "next": "Nothing official. He says he's next for the lightweight title (reported for UFC 338).",
    "fans": "Think he's one of the most complete lightweights in the world and deserves a title shot.",
    "critics": "Still hold his late pull-out from the Makhachev title fight against him, and some find him hard to trust outside the cage.",
    "debate": "Should Tsarukyan be next for the lightweight belt?",
@@ -7069,7 +7267,7 @@
    "from": "Manaus, Brazil · fights out of Mexico",
    "born": "1994-12-30",
    "style": "Wild, creative finisher — dangerous everywhere, especially with submissions",
-   "status": "#2 featherweight and BMF champion",
+   "status": "#1 lightweight, #2 featherweight and BMF champion",
    "bio": "Diego Lopes is a Brazilian who built his career in Mexico. He took his UFC debut against Movsar Evloev on short notice and nearly submitted him, then went on a run of exciting finishes. He has fought Alexander Volkanovski twice for the featherweight title and lost both by decision. In between he knocked out Jean Silva in Mexico City, and in June 2026 he stopped Steve Garcia at the White House card. In December 2026 he knocked out Charles Oliveira in 58 seconds at UFC 335 to win the BMF belt.",
    "next": "No fight booked yet.",
    "fans": "Love that he always goes for the finish — he's one of the most fun fighters in the UFC.",
@@ -7161,7 +7359,7 @@
    "from": "Tijuana, Mexico",
    "born": "1993-12-07",
    "style": "Well-rounded, high-pace fighter with great cardio and heart",
-   "status": "#9 flyweight",
+   "status": "#8 flyweight",
    "bio": "Brandon Moreno became Mexico's first UFC champion when he submitted Deiveson Figueiredo in 2021, and he won the belt again in their fourth fight in 2023. He's had a mixed run since: wins over Amir Albazi, Steve Erceg and Joseph Morales, and losses to Brandon Royval, Tatsuro Taira (by knockout at UFC 323) and Lone'er Kavanagh.",
    "next": "No fight booked yet.",
    "fans": "Love his story and his heart — he's a two-time champion and a hero in Mexico.",
@@ -7920,7 +8118,7 @@
    "from": "Brasília, Brazil",
    "born": "1989-05-21",
    "style": "Technical striker and jiu-jitsu black belt with a big personality",
-   "status": "#14 lightweight",
+   "status": "#15 lightweight",
    "bio": "Renato Moicano is a Brazilian veteran famous for his entertaining post-fight speeches. In 2024 he beat Jalin Turner and Benoît Saint Denis, which earned him a short-notice lightweight title shot against Islam Makhachev at UFC 311 — Makhachev submitted him in the first round. He then lost to Beneil Dariush, submitted Chris Duncan in April 2026, and was knocked out by Tom Nolan in October 2026.",
    "next": "No fight booked.",
    "fans": "Love his personality and speeches — and he's always game to fight anyone.",
@@ -8001,7 +8199,7 @@
    "nick": "God of War",
    "from": "Nîmes, France",
    "style": "Relentless pressure fighter — heavy ground-and-pound and submissions",
-   "status": "#8 lightweight",
+   "status": "#9 lightweight",
    "bio": "Benoît Saint Denis is a former French special forces soldier who became one of the most exciting lightweights in the UFC. After losing to Dustin Poirier and Renato Moicano he won four straight, including a 16-second knockout of Beneil Dariush at UFC 322 and a stoppage of Dan Hooker at UFC 325. In July 2026 Paddy Pimblett submitted him in 52 seconds at UFC 329.",
    "next": "vs Quillan Salkilld — UFC Fight Night: Salkilld vs. Saint Denis (2027-02-07)",
    "fans": "Love his warrior style — he's always pushing forward looking for the finish.",
@@ -8084,7 +8282,7 @@
    "from": "Bielsko-Biała, Poland",
    "born": "1990-12-11",
    "style": "Non-stop wrestler with huge cardio and chain takedowns",
-   "status": "#9 lightweight",
+   "status": "#10 lightweight",
    "bio": "Mateusz Gamrot is a Polish wrestler who held two KSW titles at the same time before joining the UFC. He's beaten names like Arman Tsarukyan, Rafael dos Anjos and Jalin Turner. His recent run has been mixed: Charles Oliveira submitted him in 2025, he submitted Esteban Ribovics in April 2026, then Quillan Salkilld choked him out in the first round of their main event in August 2026.",
    "next": "No fight booked.",
    "fans": "Rate his wrestling and gas tank as some of the best at lightweight.",
@@ -8248,7 +8446,7 @@
    "from": "Moscow, Russia",
    "born": "1988-10-24",
    "style": "6'7\" kickboxer who uses his huge range and great cardio",
-   "status": "#2 heavyweight",
+   "status": "#3 heavyweight",
    "bio": "Alexander Volkov is a towering Russian heavyweight and former Bellator and M-1 champion with over 40 pro wins. He has been a top heavyweight for years, beating names like Sergei Pavlovich, Tai Tuivasa and Jailton Almeida. Since a narrow split-decision loss to Ciryl Gane in 2024, he's won three in a row, including Waldo Cortes Acosta in May 2026 and Rizvan Kuniev at UFC 333 in October.",
    "next": "No fight booked.",
    "fans": "Rate him as one of the most technical heavyweights ever — and he keeps getting better in his late 30s.",
@@ -9538,7 +9736,7 @@
    "cc": "AU",
    "from": "Pinjarra, Western Australia",
    "style": "Long, dangerous striker who finishes fights fast",
-   "status": "#6 lightweight",
+   "status": "#7 lightweight",
    "bio": "Quillan Salkilld is a young Australian lightweight who has been one of the fastest risers in the UFC. He's won five straight, four of them in the first round — knocking out Nasrat Haqparast and Beneil Dariush and submitting Jamie Mullarkey and, in his first main event in August 2026, Mateusz Gamrot. He headlines Sydney in February 2027 against Benoît Saint Denis.",
    "next": "vs Benoit Saint Denis — UFC Fight Night: Salkilld vs. Saint Denis (2027-02-07)",
    "fans": "Love seeing an Aussie finisher shoot up the rankings — he's finishing everyone.",
@@ -9619,7 +9817,7 @@
    "cc": "BR",
    "from": "São Paulo, Brazil",
    "style": "Creative, flashy striker — famous for a spinning wheel kick KO",
-   "status": "#10 lightweight",
+   "status": "#11 lightweight",
    "bio": "Mauricio Ruffy is a Fighting Nerds lightweight who went viral with a spinning wheel kick knockout of King Green at UFC 313. He has since knocked out Rafael Fiziev and former title challenger Michael Chandler at the White House card, but lost to Benoît Saint Denis by submission and to Arman Tsarukyan by first-round knockout at UFC 331.",
    "next": "No fight booked.",
    "fans": "Love his creativity — he's one of the most exciting strikers in the division.",
@@ -9702,7 +9900,7 @@
    "from": "Kyrgyzstan · fights out of Thailand",
    "born": "1993-03-05",
    "style": "Elite Muay Thai striker with fast kicks and combinations",
-   "status": "#13 lightweight",
+   "status": "#14 lightweight",
    "bio": "Rafael Fiziev is a Muay Thai specialist who trains at Tiger Muay Thai in Phuket. He went on a big winning run that included a knockout of Rafael dos Anjos, then had a famous war with Justin Gaethje. After a knee injury and losses to Mateusz Gamrot, Gaethje and Mauricio Ruffy, he bounced back in June 2026 with a 15-second second-round knockout of Manuel Torres.",
    "next": "No fight booked.",
    "fans": "Love his striking — one of the most technical kickboxers in the UFC.",
@@ -9783,7 +9981,7 @@
    "nick": "Big Train",
    "from": "Australia · trains in New Zealand",
    "style": "Very tall lightweight with long strikes and a strong grappling game",
-   "status": "#7 lightweight",
+   "status": "#8 lightweight",
    "bio": "Tom Nolan is a 6'2\" Australian lightweight who trains at City Kickboxing in New Zealand with Alexander Volkanovski and Dan Hooker. He's 12-1 and has won his last five, including a submission of Charlie Campbell, a decision over Farès Ziam, and a third-round knockout of veteran Renato Moicano in his first main event in October 2026.",
    "next": "No fight booked.",
    "fans": "Love watching another City Kickboxing prospect rise — his size at 155 is a huge advantage.",
@@ -12037,7 +12235,7 @@
    "from": "Taraz, Kazakhstan",
    "born": "1994-01-25",
    "style": "Relentless wrestler and submission grappler who chains takedowns together",
-   "status": "#8 flyweight",
+   "status": "#9 flyweight",
    "bio": "A former champion in Russia's M-1 Global, Almabayev joined the UFC in 2023 and won his first four fights. He lost to Manel Kape by knockout in a 2025 main event, then bounced back with three straight wins, including a guillotine finish of Alex Perez and a Suloev stretch submission of Charles Johnson. In November 2026 he lost a unanimous decision to Kyoji Horiguchi in Qatar.",
    "next": "No fight booked.",
    "fans": "Fans respect his non-stop wrestling and slick submissions — he has 11 submission wins as a pro.",
@@ -15347,7 +15545,7 @@
    "from": "Cambria, Wisconsin, USA",
    "born": "1994-02-20",
    "style": "Wrestler and jiu-jitsu black belt who takes opponents down, controls them and hunts for chokes.",
-   "status": "Lightweight #11",
+   "status": "Lightweight #12",
    "bio": "Grant Dawson was born in Wisconsin, grew up in Nebraska, and wrestled in high school before turning to MMA. He won a UFC contract on Dana White's Contender Series in 2017 and has fought in the UFC since 2019, now training at American Top Team. He is known for strong top control and rear-naked chokes, but has been knocked out in the first round by Bobby Green (2023) and Manuel Torres (2025). In 2026 he bounced back by submitting Mateusz Rebecki and then handing the previously unbeaten Nurullo Aliev his first loss.",
    "next": "No fight booked yet.",
    "fans": "Fans respect his grappling: once he gets on top, few lightweights can get back up, and he finishes many fights with chokes.",
@@ -15999,6 +16197,504 @@
      "UFC Fight Night"
     ]
    ]
+  },
+  "Modestas Bukauskas": {
+   "cc": "LT",
+   "nick": "The Baltic Gladiator",
+   "from": "Klaipeda, Lithuania (fights out of England)",
+   "born": "1994-02-10",
+   "style": "Tall kickboxer who switches stances and mixes in solid defensive wrestling",
+   "status": "#15 light heavyweight",
+   "bio": "Modestas Bukauskas was born in Lithuania and trains in England with Gintas Combat. He won the Cage Warriors light heavyweight title, joined the UFC in 2020 and won his debut, but was released in 2021 after three losses in a row and a knee injury. He won the Cage Warriors belt again, earned his way back in 2023, and has won eight of his ten UFC fights since.",
+   "next": "vs Jimmy Crute — UFC Fight Night: Salkilld vs. Saint Denis (2027-02-07)",
+   "fans": "Fans love his comeback story: cut by the UFC, seriously injured, then back as a ranked fighter.",
+   "critics": "Critics point out that two of his recent wins were close split decisions, and that four of his five UFC losses came by knockout.",
+   "debate": "Can he get revenge on Jimmy Crute, who knocked him out in 2020, and climb further up the rankings?",
+   "nc": 0,
+   "ufcRec": "9-5-0",
+   "ht": "6'3\" (191 cm)",
+   "reach": "76\" (193 cm)",
+   "stance": "Switch",
+   "team": "Gintas Combat",
+   "streak": "2 wins",
+   "stats": {
+    "slpm": 3.1,
+    "acc": 43,
+    "sapm": 3.89,
+    "df": 50,
+    "td": 0.21,
+    "tdacc": 67,
+    "tddef": 78,
+    "sub": 0.11,
+    "ctrl": 11.4,
+    "aft": "9:59",
+    "kd": 0.21
+   },
+   "wm": {
+    "ko": 12,
+    "sub": 3,
+    "dec": 6,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 5,
+    "sub": 1,
+    "dec": 1,
+    "dq": 0
+   },
+   "recs": [
+    "Two-time Cage Warriors light heavyweight champion (2019 and 2022)",
+    "Won his UFC debut against Andreas Michailidis in 2020 and earned a Performance of the Night bonus",
+    "Returned to the UFC in 2023 and went 8-2 in his first ten fights back",
+    "Submitted Marcin Prachnio with an arm-triangle choke at UFC 304",
+    "Stopped Oumar Sy in round two in Paris in September 2026"
+   ],
+   "goat": "Bukauskas is not part of the all-time great debate. Supporters see him as a pioneer for Lithuanian MMA and a great example of earning a second chance. He still needs a win over a top-ten opponent to be seen as a real contender.",
+   "hist": [
+    [
+     "2026-09-05",
+     "Oumar Sy",
+     "W",
+     "KO/TKO",
+     2,
+     "3:57",
+     "UFC Fight Night: Hooker vs. Parnasse"
+    ],
+    [
+     "2026-05-16",
+     "Christian Edwards",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC Fight Night: Allen vs. Costa"
+    ],
+    [
+     "2026-01-24",
+     "Nikita Krylov",
+     "L",
+     "KO/TKO",
+     3,
+     "4:57",
+     "UFC 324"
+    ],
+    [
+     "2025-09-06",
+     "Paul Craig",
+     "W",
+     "KO/TKO",
+     1,
+     "5:00",
+     "UFC Fight Night: Imavov vs. Borralho"
+    ],
+    [
+     "2025-05-10",
+     "Ion Cutelaba",
+     "W",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC 315"
+    ],
+    [
+     "2025-02-22",
+     "Rafael Cerqueira",
+     "W",
+     "KO/TKO",
+     1,
+     "2:12",
+     "UFC Fight Night: Cejudo vs. Song"
+    ],
+    [
+     "2024-07-27",
+     "Marcin Prachnio",
+     "W",
+     "Submission (arm-triangle choke)",
+     3,
+     "3:12",
+     "UFC 304"
+    ],
+    [
+     "2023-11-04",
+     "Vitor Petrino",
+     "L",
+     "KO/TKO",
+     2,
+     "1:03",
+     "UFC Fight Night: Almeida vs. Lewis"
+    ],
+    [
+     "2023-06-17",
+     "Zac Pauga",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN: Vettori vs. Cannonier"
+    ],
+    [
+     "2023-02-11",
+     "Tyson Pedro",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 284"
+    ],
+    [
+     "2021-09-04",
+     "Khalil Rountree Jr.",
+     "L",
+     "KO/TKO",
+     2,
+     "2:30",
+     "UFC Fight Night: Brunson vs. Till"
+    ],
+    [
+     "2021-03-27",
+     "Michal Oleksiejczuk",
+     "L",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC 260"
+    ],
+    [
+     "2020-10-17",
+     "Jimmy Crute",
+     "L",
+     "KO/TKO",
+     1,
+     "2:01",
+     "UFC Fight Night: Ortega vs. The Korean Zombie"
+    ],
+    [
+     "2020-07-15",
+     "Andreas Michailidis",
+     "W",
+     "KO/TKO",
+     1,
+     "5:00",
+     "UFC on ESPN: Kattar vs. Ige"
+    ]
+   ]
+  },
+  "Waldo Cortes Acosta": {
+   "cc": "DO",
+   "nick": "Salsa Boy",
+   "from": "Barahona, Dominican Republic (fights out of Phoenix, Arizona)",
+   "born": "1991-10-03",
+   "style": "Busy heavyweight boxer with a good jab and knockout power",
+   "status": "#12 heavyweight",
+   "bio": "Waldo Cortes Acosta is a Dominican heavyweight who used to be a baseball pitcher in the Cincinnati Reds organisation. He only started combat sports at 24, won the LFA heavyweight title in 2022 and then earned a UFC contract on Dana White's Contender Series. He fought five times in 2025 and opened 2026 by stopping Derrick Lewis, but has lost three in a row since.",
+   "next": "No fight booked yet.",
+   "fans": "Fans like how often he fights and how he takes short-notice fights, like knocking out Shamil Gaziev just three weeks after his previous bout.",
+   "critics": "Critics point to his losses to top heavyweights such as Alexander Volkov, Curtis Blaydes and Sergei Pavlovich.",
+   "debate": "Was knocking out Derrick Lewis his peak, or can he turn around a three-fight losing streak?",
+   "nc": 0,
+   "ufcRec": "10-5-0",
+   "ht": "6'4\" (193 cm)",
+   "reach": "78\" (198 cm)",
+   "stance": "Orthodox",
+   "team": "Ultimate Kombat Training Center",
+   "streak": "3 losses",
+   "stats": {
+    "slpm": 4.9,
+    "acc": 47,
+    "sapm": 3.49,
+    "df": 54,
+    "td": 0.34,
+    "tdacc": 50,
+    "tddef": 70,
+    "sub": 0.08,
+    "ctrl": 8.6,
+    "aft": "11:06",
+    "kd": 0.68
+   },
+   "wm": {
+    "ko": 9,
+    "sub": 1,
+    "dec": 7,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 1,
+    "sub": 0,
+    "dec": 4,
+    "dq": 0
+   },
+   "recs": [
+    "Won the LFA heavyweight title by beating Thomas Petersen in 2022",
+    "Earned his UFC contract on Dana White's Contender Series in August 2022",
+    "Fought five times in 2025, tying the UFC record for most fights in a calendar year",
+    "Won back-to-back Performance of the Night bonuses in November 2025",
+    "Was not knocked out in MMA until his 22nd pro fight, against Johnny Walker in November 2026"
+   ],
+   "goat": "Cortes Acosta is not in the all-time heavyweight debate. Supporters say going from baseball to the UFC rankings in about a decade is a big achievement, and he beats most opponents outside the elite. His losses to the division's best show the step he hasn't made yet.",
+   "hist": [
+    [
+     "2026-11-07",
+     "Johnny Walker",
+     "L",
+     "KO/TKO",
+     3,
+     "2:27",
+     "UFC Fight Night: Cortes Acosta vs. Walker"
+    ],
+    [
+     "2026-09-12",
+     "Curtis Blaydes",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "Noche UFC: Silva vs. Delgado"
+    ],
+    [
+     "2026-05-09",
+     "Alexander Volkov",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 328"
+    ],
+    [
+     "2026-01-24",
+     "Derrick Lewis",
+     "W",
+     "KO/TKO",
+     2,
+     "3:14",
+     "UFC 324"
+    ],
+    [
+     "2025-11-22",
+     "Shamil Gaziev",
+     "W",
+     "KO/TKO",
+     1,
+     "1:22",
+     "UFC Fight Night: Tsarukyan vs. Hooker"
+    ],
+    [
+     "2025-11-01",
+     "Ante Delija",
+     "W",
+     "KO/TKO",
+     1,
+     "3:59",
+     "UFC Fight Night: Garcia vs. Onama"
+    ],
+    [
+     "2025-08-23",
+     "Sergei Pavlovich",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Walker vs. Zhang"
+    ],
+    [
+     "2025-06-07",
+     "Serghei Spivac",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 316"
+    ],
+    [
+     "2025-03-15",
+     "Ryan Spann",
+     "W",
+     "KO/TKO",
+     2,
+     "4:48",
+     "UFC Fight Night: Vettori vs. Dolidze 2"
+    ],
+    [
+     "2024-05-11",
+     "Robelis Despaigne",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN: Lewis vs. Nascimento"
+    ],
+    [
+     "2024-01-13",
+     "Andrei Arlovski",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Ankalaev vs. Walker 2"
+    ],
+    [
+     "2023-08-26",
+     "Lukasz Brzeski",
+     "W",
+     "KO/TKO",
+     1,
+     "3:01",
+     "UFC Fight Night: Holloway vs. The Korean Zombie"
+    ],
+    [
+     "2023-04-29",
+     "Marcos Rogerio de Lima",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN: Song vs. Simon"
+    ],
+    [
+     "2022-11-19",
+     "Chase Sherman",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Nzechukwu vs. Cutelaba"
+    ],
+    [
+     "2022-10-29",
+     "Jared Vanderaa",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Kattar vs. Allen"
+    ]
+   ]
+  },
+  "Azamat Murzakanov": {
+   "cc": "RU",
+   "nick": "The Professional",
+   "from": "Kabardino-Balkaria, Russia (fights out of New Jersey, USA)",
+   "born": "1989-04-12",
+   "style": "Compact southpaw power puncher with a hand-to-hand combat background",
+   "status": "#14 light heavyweight",
+   "bio": "Azamat Murzakanov is a Russian light heavyweight who trains in New Jersey with K-Dojo Warrior Tribe. He served a two-year ban for a failed drug test from 2017, then won the Brave CF openweight tournament in 2019 and a UFC contract on Dana White's Contender Series in 2021. He won his first 16 pro fights, but was stopped by Paulo Costa and Dominick Reyes in 2026.",
+   "next": "No fight booked yet.",
+   "fans": "Fans love his knockout power: 12 of his 16 wins came by KO or TKO, even though he is one of the shortest fighters in the division.",
+   "critics": "Critics point to back-to-back knockout losses in 2026, his age, and the doping suspension earlier in his career.",
+   "debate": "At 37, can Murzakanov get back into title talk, or did the losses to Costa and Reyes end that chance?",
+   "nc": 0,
+   "ufcRec": "6-2-0",
+   "ht": "5'10\" (178 cm)",
+   "reach": "71\" (180 cm)",
+   "stance": "Southpaw",
+   "team": "K-Dojo Warrior Tribe",
+   "streak": "2 losses",
+   "stats": {
+    "slpm": 4.33,
+    "acc": 56,
+    "sapm": 3.36,
+    "df": 55,
+    "td": 0.73,
+    "tdacc": 20,
+    "tddef": 89,
+    "sub": 0.21,
+    "ctrl": 9.3,
+    "aft": "8:15",
+    "kd": 1.46
+   },
+   "wm": {
+    "ko": 12,
+    "sub": 1,
+    "dec": 3,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 2,
+    "sub": 0,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Won his first 16 pro fights, including six in a row in the UFC",
+    "Knocked out his first pro opponent in 10 seconds in 2010",
+    "Won the Brave CF openweight tournament in 2019",
+    "Won his UFC debut with a flying knee knockout of Tafon Nchukwi",
+    "Stopped Aleksandar Rakic in round one at UFC 321"
+   ],
+   "goat": "Murzakanov is not an all-time great candidate, partly because he only reached the UFC at 32. Supporters say a 16-0 start with that much knockout power made him one of the most dangerous men in the division. His two losses in 2026 came in his biggest fights, which keeps him below the top contenders.",
+   "hist": [
+    [
+     "2026-10-24",
+     "Dominick Reyes",
+     "L",
+     "KO/TKO",
+     1,
+     "2:40",
+     "UFC 333"
+    ],
+    [
+     "2026-04-11",
+     "Paulo Costa",
+     "L",
+     "KO/TKO",
+     3,
+     "1:23",
+     "UFC 327"
+    ],
+    [
+     "2025-10-25",
+     "Aleksandar Rakic",
+     "W",
+     "KO/TKO",
+     1,
+     "3:11",
+     "UFC 321"
+    ],
+    [
+     "2025-06-07",
+     "Brendson Ribeiro",
+     "W",
+     "KO/TKO",
+     1,
+     "3:25",
+     "UFC 316"
+    ],
+    [
+     "2024-08-03",
+     "Alonzo Menifield",
+     "W",
+     "KO/TKO",
+     2,
+     "3:18",
+     "UFC on ABC: Sandhagen vs. Nurmagomedov"
+    ],
+    [
+     "2023-04-15",
+     "Dustin Jacoby",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN: Holloway vs. Allen"
+    ],
+    [
+     "2022-08-13",
+     "Devin Clark",
+     "W",
+     "KO/TKO",
+     3,
+     "1:18",
+     "UFC on ESPN: Vera vs. Cruz"
+    ],
+    [
+     "2022-03-12",
+     "Tafon Nchukwi",
+     "W",
+     "KO/TKO",
+     3,
+     "0:44",
+     "UFC Fight Night: Santos vs. Ankalaev"
+    ]
+   ]
   }
  },
  "upcoming": [
@@ -16041,15 +16737,7 @@
      "b": "Chris Curtis",
      "wc": "Welterweight",
      "rds": 3,
-     "seg": "tbc"
-    },
-    {
-     "id": "fndallas-ferreira-mederos",
-     "a": "Carlos Diego Ferreira",
-     "b": "MarQuel Mederos",
-     "wc": "Lightweight",
-     "rds": 3,
-     "seg": "tbc"
+     "seg": "main"
     },
     {
      "id": "fndallas-njokuani-bahamondes",
@@ -16057,7 +16745,15 @@
      "b": "Ignacio Bahamondes",
      "wc": "Welterweight",
      "rds": 3,
-     "seg": "tbc"
+     "seg": "main"
+    },
+    {
+     "id": "fndallas-ferreira-mederos",
+     "a": "Carlos Diego Ferreira",
+     "b": "MarQuel Mederos",
+     "wc": "Lightweight",
+     "rds": 3,
+     "seg": "main"
     },
     {
      "id": "fndallas-zaynukov-guaylupo",
@@ -16065,39 +16761,7 @@
      "b": "Piero Guaylupo",
      "wc": "Lightweight",
      "rds": 3,
-     "seg": "tbc"
-    },
-    {
-     "id": "fndallas-garza-kazama",
-     "a": "John Garza",
-     "b": "Toshiomi Kazama",
-     "wc": "Featherweight",
-     "rds": 3,
-     "seg": "tbc"
-    },
-    {
-     "id": "fndallas-asplund-saricam",
-     "a": "Steven Asplund",
-     "b": "Gokhan Saricam",
-     "wc": "Heavyweight",
-     "rds": 3,
-     "seg": "tbc"
-    },
-    {
-     "id": "fndallas-urbina-valentin",
-     "a": "Gilbert Urbina",
-     "b": "Robert Valentin",
-     "wc": "Welterweight",
-     "rds": 3,
-     "seg": "tbc"
-    },
-    {
-     "id": "fndallas-hughes-kowalkiewicz",
-     "a": "Sam Hughes",
-     "b": "Karolina Kowalkiewicz",
-     "wc": "Women's strawweight",
-     "rds": 3,
-     "seg": "tbc"
+     "seg": "main"
     },
     {
      "id": "fndallas-spann-sutherland",
@@ -16105,7 +16769,7 @@
      "b": "Louie Sutherland",
      "wc": "Heavyweight",
      "rds": 3,
-     "seg": "tbc"
+     "seg": "prelims"
     },
     {
      "id": "fndallas-nzechukwu-ellison",
@@ -16113,7 +16777,15 @@
      "b": "Elisha Ellison",
      "wc": "Heavyweight",
      "rds": 3,
-     "seg": "tbc"
+     "seg": "prelims"
+    },
+    {
+     "id": "fndallas-urbina-valentin",
+     "a": "Gilbert Urbina",
+     "b": "Robert Valentin",
+     "wc": "Middleweight",
+     "rds": 3,
+     "seg": "prelims"
     },
     {
      "id": "fndallas-coria-aljarouj",
@@ -16121,16 +16793,45 @@
      "b": "Michael Aljarouj",
      "wc": "Flyweight",
      "rds": 3,
-     "seg": "tbc"
+     "seg": "prelims"
+    },
+    {
+     "id": "fndallas-garza-kazama",
+     "a": "John Garza",
+     "b": "Toshiomi Kazama",
+     "wc": "Bantamweight",
+     "rds": 3,
+     "seg": "prelims"
+    },
+    {
+     "id": "fndallas-asplund-saricam",
+     "a": "Steven Asplund",
+     "b": "Gokhan Saricam",
+     "wc": "Heavyweight",
+     "rds": 3,
+     "seg": "prelims"
+    },
+    {
+     "id": "fndallas-hughes-kowalkiewicz",
+     "a": "Sam Hughes",
+     "b": "Karolina Kowalkiewicz",
+     "wc": "Women's strawweight",
+     "rds": 3,
+     "seg": "prelims"
     }
    ],
-   "note": "Card officially announced by the UFC on 19 Nov. Prelim order not confirmed yet. Added: Alden Coria vs Michael Aljarouj at flyweight (listed on UFC.com)."
+   "note": "Card officially announced by the UFC. UFC.com now lists a six-fight main card and seven prelims; the order can still change before fight night.",
+   "dateLocal": "2027-01-16"
   },
   {
    "id": "fn-vegas-2027-01-23",
    "name": "UFC Fight Night: Brady vs. Bonfim",
    "venue": "Meta APEX, Las Vegas, USA",
    "times": [
+    {
+     "seg": "Prelims",
+     "utc": "2027-01-23T22:00:00Z"
+    },
     {
      "seg": "Main card",
      "utc": "2027-01-24T01:00:00Z"
@@ -16220,7 +16921,8 @@
      "seg": "tbc"
     }
    ],
-   "note": "Full lineup revealed on 25 Nov. The UFC hasn't confirmed the prelim order yet. Christopher Alvidrez pulled out of his fight with Ty Miller with an injury (10 Dec); no replacement has been named yet."
+   "note": "Full lineup revealed on 25 Nov. The UFC hasn't confirmed the prelim order yet. Christopher Alvidrez pulled out of his fight with Ty Miller with an injury (10 Dec); no replacement has been named yet.",
+   "dateLocal": "2027-01-23"
   },
   {
    "id": "ufc-336",
@@ -16320,7 +17022,8 @@
      "seg": "tbc"
     }
    ],
-   "note": "The interim welterweight winner is next in line for Islam Makhachev. Bout order below the two title fights isn't confirmed yet. Also reported (not yet official from the UFC): Alice Ardelean vs Delphine Benouaich at women's strawweight. Start times confirmed on UFC.com: early prelims 4pm ET, prelims 6pm ET and main card 8pm ET (12pm Sunday Sydney time)."
+   "note": "The interim welterweight winner is next in line for Islam Makhachev. Bout order below the two title fights isn't confirmed yet. Also reported (not yet official from the UFC): Alice Ardelean vs Delphine Benouaich at women's strawweight. Start times confirmed on UFC.com: early prelims 4pm ET, prelims 6pm ET and main card 8pm ET (12pm Sunday Sydney time).",
+   "dateLocal": "2027-01-30"
   },
   {
    "id": "fn-sydney-2027-02-06",
@@ -16437,13 +17140,18 @@
      "seg": "tbc"
     }
    ],
-   "note": "A home event! The main card is listed on UFC.com for 8pm ET, which is 12pm Sunday in Sydney. The prelim start time may change and the bout order isn't confirmed yet. The last four fights listed are the Road to UFC Season 5 finals, with UFC contracts for the winners. Also reported (not on UFC.com yet): Tai Tuivasa vs Jhonata Diniz at heavyweight."
+   "note": "A home event! The main card is listed on UFC.com for 8pm ET, which is 12pm Sunday in Sydney. The prelim start time may change and the bout order isn't confirmed yet. The last four fights listed are the Road to UFC Season 5 finals, with UFC contracts for the winners. Also reported (not on UFC.com yet): Tai Tuivasa vs Jhonata Diniz at heavyweight.",
+   "dateLocal": "2027-02-06"
   },
   {
    "id": "fn-cleveland-2027-02-13",
    "name": "UFC Fight Night: Pyfer vs. Nickal",
    "venue": "Rocket Arena, Cleveland, USA",
    "times": [
+    {
+     "seg": "Prelims",
+     "utc": "2027-02-13T22:00:00Z"
+    },
     {
      "seg": "Main card",
      "utc": "2027-02-14T01:00:00Z"
@@ -16518,7 +17226,7 @@
      "seg": "tbc"
     }
    ],
-   "note": "Former bantamweight champion Cody Garbrandt says his fight with Carlos Vera will be the last of his career. Manon Fiorot vs Wang Cong was added on 15 Dec. The UFC hasn't confirmed the prelim order or prelim start time yet. Also reported (not confirmed by the UFC): Miranda Maverick vs Eduarda Moura."
+   "note": "Former bantamweight champion Cody Garbrandt says his fight with Carlos Vera will be the last of his career. Manon Fiorot vs Wang Cong was added on 15 Dec. The UFC hasn't confirmed the prelim order yet. Also reported (not confirmed by the UFC): Miranda Maverick vs Eduarda Moura."
   },
   {
    "id": "ufc-337",
@@ -16556,9 +17264,17 @@
      "rds": 3,
      "seg": "main",
      "tag": "Co-main event"
+    },
+    {
+     "id": "ufc337-font-jourdain",
+     "a": "Rob Font",
+     "b": "Charles Jourdain",
+     "wc": "Bantamweight",
+     "rds": 3,
+     "seg": "tbc"
     }
    ],
-   "note": "The UFC announced the top two fights during UFC 335. Strickland beat Imavov when they first met in January 2023, and Masvidal is coming out of retirement. Reported but not on the UFC's own card page yet: Caio Borralho vs Gregory Rodrigues and Brunno Ferreira vs Ryan Gandra at middleweight, Billy Quarantillo vs Adam Livingston at lightweight, and Jessica Andrade vs Tina Black (Valesca Machado). The prelim start time may change."
+   "note": "Strickland beat Imavov when they first met in January 2023, and Masvidal is coming out of retirement. Rob Font vs Charles Jourdain is now on UFC.com's card page. Reported but not on the UFC's own card page yet: Caio Borralho vs Gregory Rodrigues and Brunno Ferreira vs Ryan Gandra at middleweight, Billy Quarantillo vs Adam Livingston at lightweight, and Jessica Andrade vs Tina Black (Valesca Machado). The prelim start time may change."
   },
   {
    "id": "fn-vegas-2027-02-27",
@@ -16596,12 +17312,44 @@
  ],
  "news": [
   {
+   "d": "2026-12-16",
+   "tag": "Title picture",
+   "h": "Report: Tsarukyan promised the next lightweight title shot",
+   "s": "Arman Tsarukyan has reportedly been told he is next to fight for the lightweight belt, and a fight with champion Justin Gaethje is being linked to UFC 338. Dana White says Gaethje's next fight is sorted but hasn't named the opponent. Nothing has been officially announced.",
+   "src": "Last Word On MMA",
+   "u": "https://lastwordonsports.com/mma/2026/12/16/arman-tsarukyan-ufc-title/"
+  },
+  {
+   "d": "2026-12-16",
+   "tag": "Signings",
+   "h": "Usman Nurmagomedov teases news about his future",
+   "s": "PFL lightweight star Usman Nurmagomedov, Khabib's cousin, posted that news is coming in the next few days. His PFL negotiating window reportedly ended in October, so fans are guessing he could join the UFC. Nothing is confirmed, and his manager called earlier reports of a signing false.",
+   "src": "Last Word On MMA",
+   "u": "https://lastwordonsports.com/mma/2026/12/16/usman-nurmagomedov-pfl-ufc/"
+  },
+  {
+   "d": "2026-12-16",
+   "tag": "Fight changes",
+   "h": "Rob Font vs Charles Jourdain added to UFC 337",
+   "s": "UFC.com now lists a bantamweight fight between Rob Font and Charles Jourdain in Orlando on 20 February. It joins Strickland vs Imavov 2 and Masvidal vs Perry on the card.",
+   "src": "UFC.com",
+   "u": "https://www.ufc.com/event/ufc-337"
+  },
+  {
    "d": "2026-12-15",
    "tag": "Title picture",
    "h": "New rankings: Diego Lopes goes straight in at #1 lightweight",
-   "s": "After knocking out Charles Oliveira at UFC 335, Diego Lopes is the new #1 contender at lightweight, ahead of Ilia Topuria and Arman Tsarukyan. Oliveira drops two spots to #5. Alex Pereira also moves up to #2 at heavyweight and Brandon Moreno to #8 at flyweight. The Rankings tab will follow once the full new lists have been double-checked.",
+   "s": "After knocking out Charles Oliveira at UFC 335, Diego Lopes is the new #1 contender at lightweight, ahead of Ilia Topuria and Arman Tsarukyan. Oliveira drops two spots to #5 and Esteban Ribovics falls out of the top 15. Alex Pereira also moves up to #2 at heavyweight and Brandon Moreno to #8 at flyweight.",
    "src": "SI MMA Knockout",
    "u": "https://www.si.com/fannation/mma/news/ufc-335-stars-lined-up-title-fights-latest-ufc-rankings-update"
+  },
+  {
+   "d": "2026-12-15",
+   "tag": "Off the cage",
+   "h": "California to trial a rule allowing knees to a grounded opponent",
+   "s": "California's athletic commission voted to test a rule that allows knee strikes to the head of a fighter who is on the ground. It covers only four events, and each promotion, including the UFC, has to ask to use it. The normal rules stay the same everywhere else.",
+   "src": "AgentMMA",
+   "u": "https://agentmma.com/news/94124-california-approves-trial-rule-allowing-knees-to-head-of-grounded-opponent"
   },
   {
    "d": "2026-12-15",
@@ -16700,44 +17448,12 @@
    "u": "https://www.espn.com.mx/mma/fightcenter/_/id/600062700/liga/ufc"
   },
   {
-   "d": "2026-12-03",
-   "tag": "Fight changes",
-   "h": "Adesanya gets a new opponent: Roman Kopylov replaces Shara Magomedov",
-   "s": "Shara Magomedov pulled out of Saturday's UFC Riyadh main event because of illness. #14-ranked Roman Kopylov stepped in on two days' notice, and both he and Israel Adesanya made weight for the five-round middleweight fight.",
-   "src": "UFC.com",
-   "u": "https://www.ufc.com/news/updates-ufc-saudi-arabia"
-  },
-  {
-   "d": "2026-11-28",
-   "tag": "Title picture",
-   "h": "Report: Gaethje's first title defence could be vs Arman Tsarukyan",
-   "s": "Gaethje is reportedly expected to defend the lightweight belt against Tsarukyan at UFC 337 in early 2027. The UFC hasn't officially confirmed it yet.",
-   "src": "AgentMMA",
-   "u": "https://agentmma.com/news/92006-justin-gaethje-reportedly-set-to-return-at-ufc-337-against-arman-tsarukyan"
-  },
-  {
    "d": "2026-11-21",
    "tag": "Results",
    "h": "Navajo Stirling knocks out Jiri Prochazka in Doha",
    "s": "The unbeaten Kiwi (12-0) stopped the former champion in round 2 and is now No. 2 at light heavyweight.",
    "src": "AgentMMA",
    "u": "https://agentmma.com/events/ufc-fight-night-qatar"
-  },
-  {
-   "d": "2026-11-15",
-   "tag": "Results",
-   "h": "Gane keeps the heavyweight belt in a war with Josh Hokit",
-   "s": "All three judges scored it 48-47 for Gane at UFC 334, but many fighters and fans thought Hokit did enough. Dana White said he scored it 4 rounds to 1 for Gane. On the same card Kayla Harrison submitted Amanda Nunes in round 4.",
-   "src": "Low Kick MMA",
-   "u": "https://www.lowkickmma.com/josh-hokit-brings-chaos-to-ciryl-ganes-doorstep-but-falls-short-in-ufc-334-thriller/"
-  },
-  {
-   "d": "2026-11-15",
-   "tag": "Health",
-   "h": "Aspinall's comeback: 'When you're ready, call us' — Dana White",
-   "s": "Tom Aspinall vacated the heavyweight title in September because of ongoing problems from the eye poke at UFC 321. White says there is no deadline for his return.",
-   "src": "ClutchPoints",
-   "u": "https://clutchpoints.com/ufc/ufc-news-tom-aspinall-eye-injury-return-update"
   }
  ],
  "past": [
@@ -17238,7 +17954,7 @@
      "l": "Waldo Cortes Acosta",
      "m": "KO/TKO",
      "r": 3,
-     "t": ""
+     "t": "2:27"
     }
    ]
   },
