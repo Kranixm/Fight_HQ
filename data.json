@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:48:34+11:00",
+ "updated": "2026-12-17T11:47:22+11:00",
  "rankingsAsOf": "2026-12-12",
  "p4pAsOf": "2026-11-25",
  "windowStart": "2025-12-17",
@@ -17272,9 +17272,57 @@
      "wc": "Bantamweight",
      "rds": 3,
      "seg": "tbc"
+    },
+    {
+     "id": "ufc337-barber-judice",
+     "a": "Maycee Barber",
+     "b": "Carli Judice",
+     "wc": "Women's flyweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "ufc337-ferreira-gandra",
+     "a": "Brunno Ferreira",
+     "b": "Ryan Gandra",
+     "wc": "Middleweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "ufc337-wint-frye",
+     "a": "Anthony Wint",
+     "b": "Allen Frye Jr.",
+     "wc": "Heavyweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "ufc337-davis-miranda",
+     "a": "Mike Davis",
+     "b": "Richie Miranda",
+     "wc": "Lightweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "ufc337-quarantillo-livingston",
+     "a": "Billy Quarantillo",
+     "b": "Adam Livingston",
+     "wc": "Lightweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "ufc337-gall-hernandez",
+     "a": "Mickey Gall",
+     "b": "Luis Hernandez",
+     "wc": "Middleweight",
+     "rds": 3,
+     "seg": "tbc"
     }
    ],
-   "note": "Strickland beat Imavov when they first met in January 2023, and Masvidal is coming out of retirement. Rob Font vs Charles Jourdain is now on UFC.com's card page. Reported but not on the UFC's own card page yet: Caio Borralho vs Gregory Rodrigues and Brunno Ferreira vs Ryan Gandra at middleweight, Billy Quarantillo vs Adam Livingston at lightweight, and Jessica Andrade vs Tina Black (Valesca Machado). The prelim start time may change."
+   "note": "Strickland beat Imavov when they first met in January 2023, and Masvidal is coming out of retirement. The UFC added a batch of undercard fights on 16 Dec, and Maycee Barber vs Carli Judice has been rebooked after Barber pulled out of UFC 335. The bout order below the top two fights isn't confirmed yet. Also reported (not confirmed by the UFC): Caio Borralho vs Gregory Rodrigues at middleweight and Jessica Andrade vs Tina Black (Valesca Machado). The prelim start time may change."
   },
   {
    "id": "fn-vegas-2027-02-27",
