@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:56:04+11:00",
+ "updated": "2026-12-19T05:45:00+11:00",
  "rankingsAsOf": "2026-12-12",
  "p4pAsOf": "2026-12-12",
  "windowStart": "2025-12-18",
@@ -17429,6 +17429,513 @@
      3,
      "5:00",
      "UFC Fight Night: Allen vs. Curtis 2"
+    ]
+   ]
+  },
+  "Serghei Spivac": {
+   "cc": "MD",
+   "nick": "Polar Bear",
+   "from": "Chisinau, Moldova",
+   "born": "1995-01-24",
+   "style": "Sambo-based grappler",
+   "status": "#14 heavyweight",
+   "bio": "Serghei Spivac is a heavyweight from Moldova with a background in sambo. He won all nine of his early pro fights before joining the UFC in 2019. In the UFC he has beaten names like Derrick Lewis, Tai Tuivasa, Augusto Sakai and Marcin Tybura, and he headlined events against Lewis and Ciryl Gane. He went 1-3 across 2025 and 2026, most recently losing a decision to Vitor Petrino in August 2026.",
+   "next": "Not booked",
+   "fans": "Fans like his strong takedowns and his ability to finish big heavyweights with submissions.",
+   "critics": "Critics point out that he has struggled against the top strikers and wrestlers in the division.",
+   "debate": "Can Spivac's grappling still carry him back toward the heavyweight top 10?",
+   "nc": 0,
+   "ufcRec": "9-7-0",
+   "ht": "6'3\" (191 cm)",
+   "reach": "78\" (198 cm)",
+   "stance": "Orthodox",
+   "team": "Freestyle MMA",
+   "streak": "1 loss",
+   "stats": {
+    "slpm": 3.35,
+    "acc": 47,
+    "sapm": 4.23,
+    "df": 51,
+    "td": 3.42,
+    "tdacc": 57,
+    "tddef": 53,
+    "sub": 0.43,
+    "ctrl": "02:36",
+    "aft": "08:47",
+    "kd": 0.0
+   },
+   "wm": {
+    "ko": 7,
+    "sub": 8,
+    "dec": 3,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 4,
+    "sub": 0,
+    "dec": 3,
+    "dq": 0
+   },
+   "recs": [
+    "Won his first nine pro fights before joining the UFC in 2019.",
+    "Submitted Derrick Lewis with a first-round arm-triangle choke in a 2023 main event.",
+    "Got revenge on Marcin Tybura with a first-round armbar in 2024, after losing to him in 2020.",
+    "8 of his 18 pro wins have come by submission.",
+    "Has fought 16 times in the UFC."
+   ],
+   "goat": "Spivac is a solid ranked heavyweight who has headlined UFC events, but losses to top contenders like Tom Aspinall, Ciryl Gane and Jailton Almeida have kept him out of the title picture. He is best known as one of the better grapplers in the heavyweight division.",
+   "hist": [
+    [
+     "2026-08-22",
+     "Vitor Petrino",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Hernandez vs. Rodrigues"
+    ],
+    [
+     "2026-02-21",
+     "Ante Delija",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Strickland vs. Hernandez"
+    ],
+    [
+     "2025-06-07",
+     "Waldo Cortes-Acosta",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 316"
+    ],
+    [
+     "2025-01-18",
+     "Jailton Almeida",
+     "L",
+     "KO/TKO (punches)",
+     1,
+     "4:53",
+     "UFC 311"
+    ],
+    [
+     "2024-08-10",
+     "Marcin Tybura",
+     "W",
+     "Submission (armbar)",
+     1,
+     "1:44",
+     "UFC Fight Night: Tybura vs. Spivac 2"
+    ],
+    [
+     "2023-09-02",
+     "Ciryl Gane",
+     "L",
+     "KO/TKO (punches)",
+     2,
+     "3:44",
+     "UFC Fight Night: Gane vs. Spivac"
+    ],
+    [
+     "2023-02-04",
+     "Derrick Lewis",
+     "W",
+     "Submission (arm-triangle choke)",
+     1,
+     "3:05",
+     "UFC Fight Night: Lewis vs. Spivac"
+    ],
+    [
+     "2022-08-06",
+     "Augusto Sakai",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "3:42",
+     "UFC Fight Night: Santos vs. Hill"
+    ],
+    [
+     "2022-03-05",
+     "Greg Hardy",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "2:16",
+     "UFC 272"
+    ],
+    [
+     "2021-09-04",
+     "Tom Aspinall",
+     "L",
+     "KO/TKO (elbows and punches)",
+     1,
+     "2:30",
+     "UFC Fight Night: Brunson vs. Till"
+    ],
+    [
+     "2021-06-19",
+     "Aleksei Oleinik",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: The Korean Zombie vs. Ige"
+    ],
+    [
+     "2021-02-20",
+     "Jared Vanderaa",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "4:32",
+     "UFC Fight Night: Blaydes vs. Lewis"
+    ],
+    [
+     "2020-07-19",
+     "Carlos Felipe",
+     "W",
+     "Decision (majority)",
+     3,
+     "5:00",
+     "UFC Fight Night: Figueiredo vs. Benavidez 2"
+    ],
+    [
+     "2020-02-29",
+     "Marcin Tybura",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Benavidez vs. Figueiredo"
+    ],
+    [
+     "2019-10-06",
+     "Tai Tuivasa",
+     "W",
+     "Submission (arm-triangle choke)",
+     2,
+     "3:14",
+     "UFC 243"
+    ],
+    [
+     "2019-05-04",
+     "Walt Harris",
+     "L",
+     "KO/TKO (punches)",
+     1,
+     "0:50",
+     "UFC Fight Night: Iaquinta vs. Cowboy"
+    ]
+   ]
+  },
+  "Abdul Rakhman Yakhyaev": {
+   "cc": "RU",
+   "nick": "The Hunter",
+   "from": "Chechnya, Russia",
+   "born": "2001-01-03",
+   "style": "Grappler with knockout power",
+   "status": "#13 light heavyweight",
+   "bio": "Abdul Rakhman Yakhyaev is a Chechen-born light heavyweight who trains with MMA Nuernberg in Germany. He won and defended the Ares FC light heavyweight title, then earned a UFC contract with a 30-second knockout on Dana White's Contender Series in 2025. He has won all four of his UFC fights in the first round, most recently stopping veteran Nikita Krylov at UFC 333 in October 2026.",
+   "next": "Not booked",
+   "fans": "Fans love how fast he finishes fights, with every UFC win coming in the first round.",
+   "critics": "Critics say he has spent so little time in the cage that nobody knows how he handles a long, tough fight.",
+   "debate": "Is Yakhyaev ready for a top-10 light heavyweight, or should he keep building experience?",
+   "nc": 0,
+   "ufcRec": "4-0-0",
+   "ht": "6'2\" (188 cm)",
+   "reach": "78\" (198 cm)",
+   "stance": "Orthodox",
+   "team": "MMA Nuernberg",
+   "streak": "11 wins",
+   "stats": {
+    "slpm": 6.13,
+    "acc": 68,
+    "sapm": 1.95,
+    "df": 54,
+    "td": 8.98,
+    "tdacc": 60,
+    "tddef": 100,
+    "sub": 6.73,
+    "aft": "01:20"
+   },
+   "wm": {
+    "ko": 5,
+    "sub": 5,
+    "dec": 1,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 0,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Undefeated as a pro at 11-0.",
+    "Set the record for the fastest submission in UFC light heavyweight history, 33 seconds, in his debut.",
+    "Knocked out Julius Walker in 8 seconds, tied for the seventh-fastest finish in UFC history, and earned a Performance of the Night bonus.",
+    "Won and defended the Ares FC light heavyweight title before joining the UFC.",
+    "All four of his UFC wins came in the first round."
+   ],
+   "goat": "Yakhyaev is one of the most exciting young prospects at light heavyweight, with a perfect record and very fast finishes. He has only spent a few minutes in the UFC cage in total, so his real level against the division's best is still unknown.",
+   "hist": [
+    [
+     "2026-10-24",
+     "Nikita Krylov",
+     "W",
+     "KO/TKO",
+     1,
+     "2:38",
+     "UFC 333"
+    ],
+    [
+     "2026-06-27",
+     "Julius Walker",
+     "W",
+     "KO/TKO (punch)",
+     1,
+     "0:08",
+     "UFC Fight Night: Fiziev vs. Torres"
+    ],
+    [
+     "2026-04-04",
+     "Brendson Ribeiro",
+     "W",
+     "Submission (rear-naked choke)",
+     1,
+     "2:52",
+     "UFC Fight Night: Moicano vs. Duncan"
+    ],
+    [
+     "2025-11-22",
+     "Rafael Cerqueira",
+     "W",
+     "Submission (rear-naked choke)",
+     1,
+     "0:33",
+     "UFC Fight Night: Tsarukyan vs. Hooker"
+    ]
+   ]
+  },
+  "Muhammad Saidov": {
+   "cc": "RU",
+   "nick": "Kubik",
+   "from": "Dagestan, Russia",
+   "born": "1996-01-10",
+   "style": "Kick-heavy striker",
+   "status": "#12 light heavyweight",
+   "bio": "Muhammad Saidov is an unbeaten light heavyweight from Dagestan, Russia, who trains with Gor MMA. He built his record in the MMA Series and UAE Warriors promotions, winning most of his fights by knockout. He made his UFC debut on short notice in July 2026 and stopped veteran Dustin Jacoby with a head kick and punches late in the second round.",
+   "next": "Not booked",
+   "fans": "Fans like his powerful kicks and his perfect 10-0 record.",
+   "critics": "Critics say one UFC fight is too small a sample to know how good he really is.",
+   "debate": "Did one big win over Dustin Jacoby show Saidov is a real contender, or is it too early to tell?",
+   "nc": 0,
+   "ufcRec": "1-0-0",
+   "ht": "6'2\" (188 cm)",
+   "reach": "73\" (185 cm)",
+   "stance": "Orthodox",
+   "team": "Gor MMA",
+   "streak": "10 wins",
+   "stats": {
+    "slpm": 6.11,
+    "acc": 45,
+    "sapm": 3.46,
+    "df": 63,
+    "td": 0.0,
+    "sub": 0.0,
+    "aft": "09:49",
+    "kd": 3.06
+   },
+   "wm": {
+    "ko": 7,
+    "sub": 2,
+    "dec": 1,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 0,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Undefeated as a pro at 10-0.",
+    "Took his UFC debut against Dustin Jacoby on short notice and won by TKO with 11 seconds left in round 2.",
+    "7 of his 10 pro wins have come by knockout or TKO.",
+    "Has won several fights with kicks, including head kicks and a spinning wheel kick."
+   ],
+   "goat": "Saidov is a new name in the light heavyweight rankings with a perfect record. With only one UFC fight so far, it is too early to say how far he can go.",
+   "hist": [
+    [
+     "2026-07-25",
+     "Dustin Jacoby",
+     "W",
+     "KO/TKO (head kick and punches)",
+     2,
+     "4:49",
+     "UFC Fight Night: Ankalaev vs. Guskov"
+    ]
+   ]
+  },
+  "Tofiq Musayev": {
+   "cc": "AZ",
+   "nick": "",
+   "from": "Sahil, Azerbaijan",
+   "born": "1989-12-15",
+   "style": "Kickboxer",
+   "status": "#13 lightweight",
+   "bio": "Tofiq Musayev is a lightweight from Azerbaijan who is known for his knockout power. He won the 2019 Rizin Lightweight Grand Prix in Japan and later fought in Bellator. He lost his UFC debut in Baku in June 2025, then bounced back with a Fight of the Night decision win over Ignacio Bahamondes and a TKO win over Ludovit Klein in 2026.",
+   "next": "Not booked",
+   "fans": "Fans enjoy his aggressive style and his long list of knockout wins.",
+   "critics": "Critics pointed to fence grabs and headbutts in his win over Ignacio Bahamondes, and some question his ground defense.",
+   "debate": "At 37, can Musayev make a serious run at the top of the lightweight division?",
+   "nc": 0,
+   "ufcRec": "2-1-0",
+   "ht": "5'9\" (175 cm)",
+   "reach": "69\" (175 cm)",
+   "stance": "Orthodox",
+   "team": "Mammadaliyev Team",
+   "streak": "2 wins",
+   "stats": {
+    "slpm": 2.86,
+    "acc": 44,
+    "sapm": 2.79,
+    "df": 49,
+    "td": 1.57,
+    "tdacc": 50,
+    "tddef": 57,
+    "sub": 0.0,
+    "aft": "09:34",
+    "kd": 0.52
+   },
+   "wm": {
+    "ko": 19,
+    "sub": 2,
+    "dec": 3,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 1,
+    "sub": 4,
+    "dec": 1,
+    "dq": 0
+   },
+   "recs": [
+    "Won the 2019 Rizin Lightweight Grand Prix, beating Patricky Freire in the final.",
+    "Fought for the first Rizin lightweight title in 2021.",
+    "Won a Fight of the Night bonus for his win over Ignacio Bahamondes in 2026.",
+    "19 of his 24 pro wins have come by knockout or TKO."
+   ],
+   "goat": "Musayev is an experienced veteran who was a star in Rizin before joining the UFC. He has entered the lightweight rankings in a very deep division, but he still has a long way to go to reach title contention.",
+   "hist": [
+    [
+     "2026-08-01",
+     "Ludovit Klein",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "4:07",
+     "UFC Fight Night: Medic vs. Rodriguez"
+    ],
+    [
+     "2026-03-28",
+     "Ignacio Bahamondes",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Adesanya vs. Pyfer"
+    ],
+    [
+     "2025-06-21",
+     "Myktybek Orolbai",
+     "L",
+     "Submission (kimura)",
+     1,
+     "4:35",
+     "UFC on ABC: Hill vs. Rountree Jr."
+    ]
+   ]
+  },
+  "Brando Pericic": {
+   "cc": "AU",
+   "nick": "The Balkan Bear",
+   "from": "Adelaide, Australia",
+   "born": "1994-08-03",
+   "style": "Knockout puncher",
+   "status": "#13 heavyweight",
+   "bio": "Brando Pericic is an Australian heavyweight with Croatian heritage who trains at City Kickboxing in New Zealand. He worked as a sparring partner in Alex Pereira's camp for UFC 287 after Israel Adesanya brought him in. Since joining the UFC in 2025 he has won all three of his fights by knockout, including a second-round KO of Shamil Gaziev in Perth in May 2026.",
+   "next": "Not booked",
+   "fans": "Fans love his heavy hands and his fast knockout finishes.",
+   "critics": "Critics say he has not yet been tested by a top-ranked heavyweight or in a long fight.",
+   "debate": "Is Pericic's punching power enough to beat the top 10 heavyweights?",
+   "nc": 0,
+   "ufcRec": "3-0-0",
+   "ht": "6'5\" (196 cm)",
+   "reach": "79.5\" (202 cm)",
+   "stance": "Orthodox",
+   "team": "City Kickboxing",
+   "streak": "5 wins",
+   "stats": {
+    "slpm": 11.0,
+    "acc": 58,
+    "sapm": 4.26,
+    "df": 58,
+    "td": 0.0,
+    "tddef": 71,
+    "sub": 0.0,
+    "aft": "04:09",
+    "kd": 1.2
+   },
+   "wm": {
+    "ko": 6,
+    "sub": 1,
+    "dec": 0,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 1,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Won all three of his UFC fights by knockout or TKO.",
+    "6 of his 7 pro wins have come by knockout or TKO.",
+    "Lands 11 significant strikes per minute in the UFC, according to UFC stats.",
+    "Was a sparring partner in Alex Pereira's training camp for UFC 287."
+   ],
+   "goat": "Pericic is a fast-rising heavyweight who has broken into the rankings with three straight knockouts. He is still early in his UFC career and has not yet faced a top-10 opponent.",
+   "hist": [
+    [
+     "2026-05-02",
+     "Shamil Gaziev",
+     "W",
+     "KO/TKO (punch)",
+     2,
+     "3:44",
+     "UFC Fight Night: Della Maddalena vs. Prates"
+    ],
+    [
+     "2026-03-21",
+     "Louie Sutherland",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "1:48",
+     "UFC Fight Night: Evloev vs. Murphy"
+    ],
+    [
+     "2025-09-28",
+     "Elisha Ellison",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "1:55",
+     "UFC Fight Night: Ulberg vs. Reyes"
     ]
    ]
   }
