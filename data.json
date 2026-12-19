@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T11:40:37+11:00",
+ "updated": "2026-12-20T05:47:00+11:00",
  "rankingsAsOf": "2026-12-12",
  "p4pAsOf": "2026-12-12",
- "windowStart": "2025-12-18",
+ "windowStart": "2025-12-20",
  "favourites": [
   "Islam Makhachev",
   "Khamzat Chimaev",
@@ -103,7 +103,7 @@
      "r": 13,
      "n": "Imanol Rodriguez",
      "rec": "8-0",
-     "cc": ""
+     "cc": "MX"
     },
     {
      "r": 14,
@@ -1297,7 +1297,7 @@
     {
      "r": 15,
      "n": "Tallison Teixeira",
-     "rec": "9-2",
+     "rec": "10-2",
      "cc": "BR"
     }
    ],
@@ -17938,6 +17938,702 @@
      "UFC Fight Night: Ulberg vs. Reyes"
     ]
    ]
+  },
+  "Tallison Teixeira": {
+   "cc": "BR",
+   "nick": "Xicão",
+   "from": "Vitória da Conquista, Bahia, Brazil",
+   "born": "1999-12-07",
+   "style": "A huge heavyweight striker (6'7\") who uses his long reach, kicks and knees to finish fights fast.",
+   "status": "#15 heavyweight",
+   "bio": "Tallison Teixeira is a Brazilian heavyweight who started Brazilian jiu-jitsu at age 8 and became a BJJ black belt before switching to MMA. He won a UFC contract with a first-round knockout on Dana White's Contender Series in 2024, then knocked out Justin Tafa in 35 seconds on his UFC debut in Sydney. He has since lost by quick knockout to Derrick Lewis and Sergei Pavlovich, but beat Tai Tuivasa and Shamil Gaziev on points.",
+   "next": "No fight announced yet.",
+   "fans": "Fans like his size, reach and finishing power, and he showed he can go three rounds in his wins over Tuivasa and Gaziev.",
+   "critics": "Critics point out that both of his losses were first-round knockouts against experienced punchers, so his chin and defence are questioned.",
+   "debate": "Can he fix his defence enough to beat a top-10 heavyweight?",
+   "nc": 0,
+   "ufcRec": "3-2-0",
+   "ht": "6'7\" (201 cm)",
+   "reach": "83\" (211 cm)",
+   "stance": "Orthodox",
+   "team": "Gor MMA",
+   "streak": "1 win",
+   "stats": {
+    "slpm": 4.09,
+    "acc": 53,
+    "sapm": 2.72,
+    "df": 47,
+    "sub": 0.0,
+    "kd": 0.89,
+    "aft": "05:38"
+   },
+   "wm": {
+    "ko": 7,
+    "sub": 1,
+    "dec": 2,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 2,
+    "sub": 0,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Knocked out Justin Tafa in 35 seconds on his UFC debut at UFC 312 in Sydney.",
+    "Won his first eight pro fights, all inside the first round.",
+    "Has three pro wins that took less than a minute.",
+    "Earned a UFC contract on Dana White's Contender Series in 2024."
+   ],
+   "goat": "Teixeira is still early in his UFC career, with a 3-2 record in the Octagon. He has the size and power to become a contender, but he hasn't beaten a ranked top-10 heavyweight yet.",
+   "hist": [
+    [
+     "2026-11-21",
+     "Shamil Gaziev",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC Fight Night: Prochazka vs. Stirling"
+    ],
+    [
+     "2026-05-30",
+     "Sergei Pavlovich",
+     "L",
+     "KO/TKO (punches)",
+     1,
+     "0:39",
+     "UFC Fight Night: Song vs. Figueiredo"
+    ],
+    [
+     "2026-02-01",
+     "Tai Tuivasa",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 325: Volkanovski vs. Lopes 2"
+    ],
+    [
+     "2025-07-12",
+     "Derrick Lewis",
+     "L",
+     "KO/TKO (punches)",
+     1,
+     "0:35",
+     "UFC on ESPN: Lewis vs. Teixeira"
+    ],
+    [
+     "2025-02-09",
+     "Justin Tafa",
+     "W",
+     "KO/TKO (knee and elbows)",
+     1,
+     "0:35",
+     "UFC 312: Du Plessis vs. Strickland 2"
+    ],
+    [
+     "2024-09-17",
+     "Arthur Lopes",
+     "W",
+     "KO (punches)",
+     1,
+     "1:57",
+     "Dana White's Contender Series 2024"
+    ],
+    [
+     "2024-05-03",
+     "Matheus Fonseca",
+     "W",
+     "KO (head kick and punches)",
+     1,
+     "1:55",
+     "LFA 183"
+    ],
+    [
+     "2024-01-27",
+     "Arthur Fonseca",
+     "W",
+     "TKO (punches)",
+     1,
+     "3:31",
+     "LFA 175"
+    ]
+   ]
+  },
+  "Imanol Rodriguez": {
+   "cc": "MX",
+   "nick": "Himan",
+   "from": "Ensenada, Baja California, Mexico",
+   "born": "1999-11-15",
+   "style": "An aggressive finisher with a judo and sambo background who pressures opponents and finishes with punches.",
+   "status": "#13 flyweight",
+   "bio": "Imanol Rodriguez is an unbeaten Mexican flyweight who started judo at age 3 and became a sambo world champion before turning pro in 2022. He was on The Ultimate Fighter 33 with Team Cormier, losing a close split decision in the semi-final (an exhibition, so it isn't on his pro record). He then earned a UFC contract with a first-round knockout on Dana White's Contender Series in 2025 and has won both of his UFC fights by knockout.",
+   "next": "No fight announced yet.",
+   "fans": "Supporters love that he finishes fights: seven of his eight pro wins are knockouts.",
+   "critics": "Skeptics note he has only two UFC fights and hasn't faced a ranked opponent yet.",
+   "debate": "How far can his power take him against the top 10 at flyweight?",
+   "nc": 0,
+   "ufcRec": "2-0-0",
+   "ht": "5'4\" (163 cm)",
+   "reach": "64.5\" (164 cm)",
+   "stance": "",
+   "team": "The Academy Fight Club / Blackxicans",
+   "streak": "8 wins",
+   "stats": {
+    "slpm": 5.84,
+    "acc": 52,
+    "sapm": 2.17,
+    "df": 62,
+    "td": 2.04,
+    "tdacc": 25,
+    "sub": 0.0,
+    "kd": 5.09,
+    "aft": "04:55"
+   },
+   "wm": {
+    "ko": 7,
+    "sub": 1,
+    "dec": 0,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 0,
+    "dec": 0,
+    "dq": 0
+   },
+   "recs": [
+    "Unbeaten as a pro at 8-0.",
+    "Seven of his eight pro wins came by KO/TKO.",
+    "Won both of his first two UFC fights by knockout.",
+    "Former sambo world champion."
+   ],
+   "goat": "Rodriguez is one of the newest names in the flyweight rankings, so he isn't part of any all-time debate yet. His unbeaten record and finishing rate make him a prospect to watch.",
+   "hist": [
+    [
+     "2026-10-03",
+     "Alden Coria",
+     "W",
+     "KO/TKO (body kick and punches)",
+     1,
+     "3:11",
+     "UFC 332: Silva vs. Wang"
+    ],
+    [
+     "2026-02-28",
+     "Kevin Borjas",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "4:21",
+     "UFC Fight Night: Moreno vs. Kavanagh"
+    ],
+    [
+     "2025-10-07",
+     "Roque Conceicao",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "2:12",
+     "Dana White's Contender Series 2025"
+    ],
+    [
+     "2024-09-22",
+     "Alberto Trujillo",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "4:27",
+     "Fury FC 96"
+    ],
+    [
+     "2024-07-12",
+     "Tyrell Hill",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "1:50",
+     "Fury FC 93"
+    ],
+    [
+     "2024-02-24",
+     "Emmanuel Berumen",
+     "W",
+     "Submission (rear-naked choke)",
+     1,
+     "1:30",
+     "Combate Global"
+    ],
+    [
+     "2023-06-30",
+     "Uziel Gomez",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "2:51",
+     "BSC 15"
+    ],
+    [
+     "2022-11-04",
+     "Dante Diaz",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "1:15",
+     "BSC 11"
+    ]
+   ]
+  },
+  "Rei Tsuruya": {
+   "cc": "JP",
+   "nick": "",
+   "from": "Chiba, Japan",
+   "born": "2002-06-22",
+   "style": "A wrestler and grappler who takes opponents down and hunts for submissions, especially the rear-naked choke.",
+   "status": "#15 flyweight",
+   "bio": "Rei Tsuruya is a Japanese flyweight who started wrestling at age 3 and trains at his father's gym. He won the Road to UFC Season 2 flyweight tournament in 2024 to earn his UFC contract. His only pro loss is a decision against Joshua Van, who later became flyweight champion. In 2026 he won two fights in a row by first-round rear-naked choke, which got him into the rankings.",
+   "next": "No fight announced yet.",
+   "fans": "Fans see him as one of the best young grapplers at flyweight, and he is the youngest flyweight on the UFC roster.",
+   "critics": "Critics say his striking is still developing, and his one loss came against a high-level boxer in Joshua Van.",
+   "debate": "Can his wrestling carry him to the top 10 before he turns 25?",
+   "nc": 0,
+   "ufcRec": "3-1-0",
+   "ht": "5'6\" (168 cm)",
+   "reach": "68\" (173 cm)",
+   "stance": "Orthodox",
+   "team": "The BLACKBELT Japan",
+   "streak": "2 wins",
+   "stats": {
+    "slpm": 2.85,
+    "acc": 55,
+    "sapm": 1.79,
+    "df": 43,
+    "td": 5.17,
+    "tddef": 50,
+    "sub": 2.11,
+    "kd": 0.0,
+    "aft": "09:07"
+   },
+   "wm": {
+    "ko": 4,
+    "sub": 6,
+    "dec": 2,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 0,
+    "sub": 0,
+    "dec": 1,
+    "dq": 0
+   },
+   "recs": [
+    "Won the Road to UFC Season 2 flyweight tournament.",
+    "His only pro loss is to future flyweight champion Joshua Van.",
+    "Six of his 12 pro wins came by submission.",
+    "Youngest flyweight on the UFC roster."
+   ],
+   "goat": "At 24, Tsuruya is a young prospect rather than part of any all-time debate. His grappling and age mean he could become a long-term contender at flyweight.",
+   "hist": [
+    [
+     "2026-08-29",
+     "Kevin Borjas",
+     "W",
+     "Submission (rear-naked choke)",
+     1,
+     "4:14",
+     "UFC Fight Night: Nurmagomedov vs. Song"
+    ],
+    [
+     "2026-05-30",
+     "Luis Gurule",
+     "W",
+     "Submission (rear-naked choke)",
+     1,
+     "3:19",
+     "UFC Fight Night: Song vs. Figueiredo"
+    ],
+    [
+     "2025-03-08",
+     "Joshua Van",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 313: Pereira vs. Ankalaev"
+    ],
+    [
+     "2024-06-29",
+     "Carlos Hernandez",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 303: Pereira vs. Prochazka 2"
+    ],
+    [
+     "2024-02-03",
+     "Jiniushiyue",
+     "W",
+     "KO/TKO (strikes)",
+     1,
+     "4:59",
+     "Road to UFC Season 2 final"
+    ],
+    [
+     "2023-08-27",
+     "Mark Climaco",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "Road to UFC Season 2 semi-final"
+    ],
+    [
+     "2023-05-27",
+     "Ronal Siahaan",
+     "W",
+     "Submission (armlock)",
+     2,
+     "1:19",
+     "Road to UFC Season 2 quarter-final"
+    ]
+   ]
+  },
+  "Jorge Masvidal": {
+   "cc": "US",
+   "nick": "Gamebred",
+   "from": "Miami, Florida, USA",
+   "born": "1984-11-12",
+   "style": "A boxing-based striker with sharp hands, elbows and knees, good takedown defence and huge experience.",
+   "status": "Unranked welterweight, coming out of retirement",
+   "rec": "35-17-0",
+   "div": "Welterweight",
+   "bio": "Jorge Masvidal is a Cuban-American fighter from Miami who first became known for backyard street fights before turning pro in 2003. After years as a solid veteran, he had a famous 2019: he knocked out Darren Till in London, beat Ben Askren in five seconds and stopped Nate Diaz to win the one-off BMF title. He then lost two welterweight title fights to Kamaru Usman and retired after losing to Gilbert Burns in 2023. He later lost a boxing rematch with Nate Diaz in 2024 and is now returning to the UFC.",
+   "next": "Faces Mike Perry in the UFC 337 co-main event in Orlando on 20 Feb 2027 (Sun 21 Feb, Sydney time).",
+   "fans": "Fans remember his 2019 run as one of the most exciting years any UFC fighter has had, and he is still a big star.",
+   "critics": "Critics point out he lost his last four UFC fights and hasn't fought in MMA since 2023, at age 42.",
+   "debate": "Does he still have enough left to beat a tough brawler like Mike Perry?",
+   "nc": 0,
+   "ufcRec": "12-10-0",
+   "ht": "5'11\" (180 cm)",
+   "reach": "74\" (188 cm)",
+   "stance": "Orthodox",
+   "team": "American Top Team",
+   "streak": "4 losses",
+   "stats": {
+    "slpm": 4.05,
+    "acc": 48,
+    "sapm": 3.05,
+    "df": 64,
+    "td": 1.38,
+    "tdacc": 25,
+    "tddef": 73,
+    "sub": 0.32,
+    "kd": 0.43,
+    "aft": "13:35"
+   },
+   "wm": {
+    "ko": 16,
+    "sub": 2,
+    "dec": 17,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 2,
+    "sub": 2,
+    "dec": 13,
+    "dq": 0
+   },
+   "recs": [
+    "Knocked out Ben Askren in 5 seconds at UFC 239 in 2019, the fastest knockout in UFC history.",
+    "Won the one-off BMF title by beating Nate Diaz at UFC 244 in 2019.",
+    "Fought Kamaru Usman twice for the welterweight title (2020 and 2021).",
+    "Has 35 pro wins, 16 of them by KO/TKO."
+   ],
+   "goat": "Masvidal never won an undisputed UFC title, so he isn't usually ranked among the all-time greats. But his 2019 run, including the fastest knockout in UFC history, made him one of the most popular fighters of his era.",
+   "hist": [
+    [
+     "2023-04-08",
+     "Gilbert Burns",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 287: Pereira vs. Adesanya 2"
+    ],
+    [
+     "2022-03-05",
+     "Colby Covington",
+     "L",
+     "Decision (unanimous)",
+     5,
+     "5:00",
+     "UFC 272: Covington vs. Masvidal"
+    ],
+    [
+     "2021-04-24",
+     "Kamaru Usman",
+     "L",
+     "KO/TKO (punch)",
+     2,
+     "1:02",
+     "UFC 261: Usman vs. Masvidal 2"
+    ],
+    [
+     "2020-07-12",
+     "Kamaru Usman",
+     "L",
+     "Decision (unanimous)",
+     5,
+     "5:00",
+     "UFC 251: Usman vs. Masvidal"
+    ],
+    [
+     "2019-11-02",
+     "Nate Diaz",
+     "W",
+     "TKO (doctor's stoppage)",
+     3,
+     "5:00",
+     "UFC 244: Masvidal vs. Diaz"
+    ],
+    [
+     "2019-07-06",
+     "Ben Askren",
+     "W",
+     "KO (flying knee)",
+     1,
+     "0:05",
+     "UFC 239: Jones vs. Santos"
+    ],
+    [
+     "2019-03-16",
+     "Darren Till",
+     "W",
+     "KO (punch)",
+     2,
+     "3:05",
+     "UFC Fight Night: Till vs. Masvidal"
+    ],
+    [
+     "2017-11-04",
+     "Stephen Thompson",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 217: Bisping vs. St-Pierre"
+    ],
+    [
+     "2017-05-13",
+     "Demian Maia",
+     "L",
+     "Decision (split)",
+     3,
+     "5:00",
+     "UFC 211: Miocic vs. dos Santos 2"
+    ],
+    [
+     "2017-01-28",
+     "Donald Cerrone",
+     "W",
+     "KO/TKO (punches)",
+     2,
+     "1:00",
+     "UFC on FOX: Shevchenko vs. Pena"
+    ],
+    [
+     "2016-12-03",
+     "Jake Ellenberger",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "4:05",
+     "The Ultimate Fighter 24 Finale"
+    ],
+    [
+     "2016-07-30",
+     "Ross Pearson",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 201: Lawler vs. Woodley"
+    ]
+   ]
+  },
+  "Cody Garbrandt": {
+   "cc": "US",
+   "nick": "No Love",
+   "from": "Uhrichsville, Ohio, USA",
+   "born": "1991-07-07",
+   "style": "A fast, powerful boxer with heavy hands; 11 of his 15 pro wins are knockouts.",
+   "status": "Unranked bantamweight; says his next fight will be his last",
+   "rec": "15-8-0",
+   "div": "Bantamweight",
+   "bio": "Cody Garbrandt is a former UFC bantamweight champion from Ohio who trains with Team Alpha Male. He was a top amateur boxer and won his first six UFC fights, finishing with a dominant title win over Dominick Cruz in December 2016. He lost the belt to TJ Dillashaw in 2017 and lost the rematch too, and since then his results have been up and down. He has said his February 2027 fight with Carlos Vera will be the last of his career.",
+   "next": "Faces Carlos Vera in the co-main event of UFC Fight Night: Pyfer vs. Nickal in Cleveland on 13 Feb 2027 (Sun 14 Feb, Sydney time).",
+   "fans": "Fans remember his win over Dominick Cruz as one of the best title performances in bantamweight history, and his knockout power is still dangerous.",
+   "critics": "Critics point out that he has lost eight of his last thirteen UFC fights, several by knockout.",
+   "debate": "Can he finish his career with a win in his farewell fight?",
+   "nc": 0,
+   "ufcRec": "10-8-0",
+   "ht": "5'8\" (173 cm)",
+   "reach": "65.5\" (166 cm)",
+   "stance": "Orthodox",
+   "team": "Team Alpha Male",
+   "streak": "1 loss",
+   "stats": {
+    "slpm": 2.82,
+    "acc": 40,
+    "sapm": 3.69,
+    "df": 59,
+    "td": 0.84,
+    "tdacc": 11,
+    "tddef": 82,
+    "sub": 0.0,
+    "kd": 0.93,
+    "aft": "09:55"
+   },
+   "wm": {
+    "ko": 11,
+    "sub": 0,
+    "dec": 4,
+    "scope": "Pro career"
+   },
+   "lm": {
+    "ko": 5,
+    "sub": 1,
+    "dec": 2,
+    "dq": 0
+   },
+   "recs": [
+    "Won the UFC bantamweight title by beating Dominick Cruz at UFC 207 in December 2016.",
+    "Won his first six UFC fights.",
+    "11 of his 15 pro wins came by KO/TKO.",
+    "Went 32-1 as an amateur boxer."
+   ],
+   "goat": "Garbrandt's title win over Cruz was one of the best performances in bantamweight history, but his reign ended in his first defence. Most fans see him as a talented former champion whose career was hurt by knockout losses rather than an all-time great.",
+   "hist": [
+    [
+     "2026-07-11",
+     "Adrian Yanez",
+     "L",
+     "KO/TKO (punches)",
+     1,
+     "2:47",
+     "UFC 329: McGregor vs. Holloway 2"
+    ],
+    [
+     "2026-03-07",
+     "Xiao Long",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 326: Holloway vs. Oliveira 2"
+    ],
+    [
+     "2025-06-14",
+     "Raoni Barcelos",
+     "L",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC on ESPN: Usman vs. Buckley"
+    ],
+    [
+     "2024-04-13",
+     "Deiveson Figueiredo",
+     "L",
+     "Submission (rear-naked choke)",
+     2,
+     "4:02",
+     "UFC 300: Pereira vs. Hill"
+    ],
+    [
+     "2023-12-16",
+     "Brian Kelleher",
+     "W",
+     "KO/TKO (punches)",
+     1,
+     "3:42",
+     "UFC 296: Edwards vs. Covington"
+    ],
+    [
+     "2023-03-04",
+     "Trevin Jones",
+     "W",
+     "Decision (unanimous)",
+     3,
+     "5:00",
+     "UFC 285: Jones vs. Gane"
+    ],
+    [
+     "2021-12-11",
+     "Kai Kara-France",
+     "L",
+     "KO/TKO (punches)",
+     1,
+     "3:21",
+     "UFC 269: Oliveira vs. Poirier"
+    ],
+    [
+     "2021-05-22",
+     "Rob Font",
+     "L",
+     "Decision (unanimous)",
+     5,
+     "5:00",
+     "UFC Fight Night: Font vs. Garbrandt"
+    ],
+    [
+     "2020-06-06",
+     "Raphael Assuncao",
+     "W",
+     "KO (punch)",
+     2,
+     "4:59",
+     "UFC 250: Nunes vs. Spencer"
+    ],
+    [
+     "2019-03-02",
+     "Pedro Munhoz",
+     "L",
+     "KO/TKO (punches)",
+     1,
+     "4:51",
+     "UFC 235: Jones vs. Smith"
+    ],
+    [
+     "2018-08-04",
+     "TJ Dillashaw",
+     "L",
+     "KO/TKO (punches)",
+     1,
+     "4:10",
+     "UFC 227: Dillashaw vs. Garbrandt 2"
+    ],
+    [
+     "2017-11-04",
+     "TJ Dillashaw",
+     "L",
+     "KO/TKO (punches)",
+     2,
+     "2:41",
+     "UFC 217: Bisping vs. St-Pierre"
+    ],
+    [
+     "2016-12-30",
+     "Dominick Cruz",
+     "W",
+     "Decision (unanimous)",
+     5,
+     "5:00",
+     "UFC 207: Nunes vs. Rousey"
+    ]
+   ]
   }
  },
  "upcoming": [
@@ -18649,6 +19345,14 @@
    "u": "https://www.ufc.com/event/ufc-337"
   },
   {
+   "d": "2026-12-16",
+   "tag": "Off the cage",
+   "h": "UFC returns to London's O2 Arena on 20 March 2027",
+   "s": "The UFC has announced a Fight Night at the O2 Arena in London on 20 March 2027. It will be the promotion's 18th event in London. No fights have been announced yet.",
+   "src": "Cageside Press",
+   "u": "https://cagesidepress.com/2026/12/16/ufc-returns-to-londons-o2-arena-on-march-20-2027/"
+  },
+  {
    "d": "2026-12-15",
    "tag": "Title picture",
    "h": "New rankings: Diego Lopes goes straight in at #1 lightweight",
@@ -18681,14 +19385,6 @@
    "u": "https://sports.yahoo.com/mma/articles/ufc-signee-igor-cavalcanti-suspended-174514834.html"
   },
   {
-   "d": "2026-12-15",
-   "tag": "Off the cage",
-   "h": "UFC looking at a 2027 event on an aircraft carrier",
-   "s": "Dana White said after UFC 335 that the UFC is considering holding a numbered event on the USS Midway, a retired aircraft carrier in San Diego. Nothing is locked in yet: there is no confirmed date or venue deal.",
-   "src": "AgentMMA",
-   "u": "https://agentmma.com/news/94121-ufc-eyes-aircraft-carrier-uss-midway-for-2027-numbered-event-in-san-diego"
-  },
-  {
    "d": "2026-12-14",
    "tag": "Off the cage",
    "h": "UFC set for its first event in Kazakhstan",
@@ -18711,6 +19407,14 @@
    "s": "Diego Lopes stopped Charles Oliveira with punches just 58 seconds into their main event in Las Vegas to take the BMF belt. In the co-main, Alex Pereira bounced back from his loss to Ciryl Gane by knocking out #4 heavyweight Sergei Pavlovich in round 2. Brandon Moreno also beat Charles Johnson by unanimous decision.",
    "src": "ESPN",
    "u": "https://espndeportes.espn.com/mma/fightcenter/_/id/600061401"
+  },
+  {
+   "d": "2026-12-12",
+   "tag": "Off the cage",
+   "h": "UFC heading back to Japan in March 2027",
+   "s": "During the UFC 335 broadcast the UFC announced a Fight Night at the IG Arena in Nagoya on 28 March 2027, with a Road to UFC show the night before. It will be the UFC's first event in Japan since 2017.",
+   "src": "Fightful",
+   "u": "https://www.fightful.com/mma/ufc-returning-to-japan-for-the-first-time-since-2017-in-march-2027/"
   },
   {
    "d": "2026-12-10",
