@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T11:46:47+11:00",
+ "updated": "2026-12-22T05:46:36+11:00",
  "rankingsAsOf": "2026-12-12",
  "p4pAsOf": "2026-12-12",
- "windowStart": "2025-12-21",
+ "windowStart": "2025-12-22",
  "favourites": [
   "Islam Makhachev",
   "Khamzat Chimaev",
@@ -536,27 +536,27 @@
    "ranked": [
     {
      "r": 1,
-     "n": "Diego Lopes",
-     "rec": "29-8",
-     "cc": "BR"
-    },
-    {
-     "r": 2,
      "n": "Ilia Topuria",
      "rec": "17-1",
      "cc": "GE"
     },
     {
-     "r": 3,
+     "r": 2,
      "n": "Arman Tsarukyan",
      "rec": "24-3",
      "cc": "AM"
     },
     {
-     "r": 4,
+     "r": 3,
      "n": "Max Holloway",
      "rec": "28-9",
      "cc": "US"
+    },
+    {
+     "r": 4,
+     "n": "Diego Lopes",
+     "rec": "29-8",
+     "cc": "BR"
     },
     {
      "r": 5,
@@ -1401,7 +1401,7 @@
   {
    "r": 5,
    "n": "Ilia Topuria",
-   "div": "Lightweight #2",
+   "div": "Lightweight #1",
    "rec": "17-1",
    "cc": "GE"
   },
@@ -1457,7 +1457,7 @@
   {
    "r": 13,
    "n": "Arman Tsarukyan",
-   "div": "Lightweight #3",
+   "div": "Lightweight #2",
    "rec": "24-3",
    "cc": "AM"
   },
@@ -1484,7 +1484,7 @@
    "style": "Sambo and wrestling — elite grappler with sharp southpaw striking",
    "status": "Welterweight champion (two-division champ: lightweight 2022–25, welterweight since Nov 2025)",
    "bio": "Khabib's long-time teammate and training partner. Won the lightweight title by submitting Charles Oliveira in 2022, defended it four times, then moved up and took the welterweight belt from Jack Della Maddalena at UFC 322 (Nov 2025). Beat Ian Machado Garry at UFC 330 (Aug 2026) for a record 17th straight UFC win.",
-   "next": "Out until after Ramadan (around May 2027). Will face the winner of Prates vs Morales (interim title, UFC 336).",
+   "next": "Out until after Ramadan (around May 2027). Will face the winner of Prates vs Morales (interim title, UFC 336). He has also signed with the wrestling league RAF (no match booked yet).",
    "fans": "Most fans and media rate him the best fighter in the world — he's No. 1 pound-for-pound. People love how he controls fights on the mat and how much his striking has improved.",
    "critics": "Some say his recent fights have been more careful than exciting — the Garry fight was close in places. Others questioned skipping a January defence, though he's said it's because of Ramadan.",
    "debate": "In late October 2026 he said his next fight will be 'one of the last', and that his mother may decide when he retires. Fans are split on whether he should chase more records or go out on top like Khabib.",
@@ -2684,7 +2684,7 @@
    "from": "Born in Germany; Georgian-Spanish, lives in Spain",
    "born": "1997-01-21",
    "style": "Powerful boxing with strong wrestling",
-   "status": "Lightweight #2 (former two-division champion)",
+   "status": "Lightweight #1 (former two-division champion)",
    "bio": "Knocked out Volkanovski, Holloway and Oliveira to become a two-division champ. Suffered his first loss to Justin Gaethje at UFC Freedom 250 (June 2026).",
    "next": "No fight booked.",
    "fans": "Seen as one of the most dangerous strikers in MMA and a huge star in Spain.",
@@ -3230,7 +3230,18 @@
      "2:36",
      "UFC 276"
     ]
-   ]
+   ],
+   "wm": {
+    "ko": 5,
+    "sub": 1,
+    "dec": 12,
+    "scope": "UFC"
+   },
+   "lm": {
+    "ko": 2,
+    "sub": 0,
+    "dec": 5
+   }
   },
   "Carlos Ulberg": {
    "nick": "Black Jag",
@@ -3259,7 +3270,8 @@
     "tddef": 86,
     "sub": 0.18,
     "kd": 1.4,
-    "aft": "07:09"
+    "aft": "07:09",
+    "tdacc": 40
    },
    "wm": {
     "ko": 6,
@@ -3284,7 +3296,7 @@
      "UFC 327"
     ],
     [
-     "2025-09",
+     "2025-09-28",
      "Dominick Reyes",
      "W",
      "KO/TKO",
@@ -3299,7 +3311,7 @@
      "Decision",
      3,
      "5:00",
-     "UFC Fight Night"
+     "UFC Fight Night (London)"
     ],
     [
      "2024-11-23",
@@ -3308,64 +3320,78 @@
      "Decision",
      3,
      "5:00",
-     "UFC Fight Night"
+     "UFC Fight Night (Macau)"
     ],
     [
-     "2024-05",
+     "2024-05-11",
      "Alonzo Menifield",
      "W",
      "KO/TKO",
      1,
      "0:12",
-     ""
+     "UFC on ESPN"
     ],
     [
-     "2023-09",
+     "2023-09-10",
      "Da Woon Jung",
      "W",
      "Submission",
      3,
      "4:49",
-     ""
+     "UFC 293"
     ],
     [
-     "2023-05",
+     "2023-05-13",
      "Ihor Potieria",
      "W",
      "KO/TKO",
      1,
      "2:09",
-     ""
+     "UFC on ABC"
     ],
     [
-     "2022-11",
+     "2022-11-12",
      "Nicolae Negumereanu",
      "W",
      "KO/TKO",
      1,
      "3:44",
-     ""
+     "UFC 281"
     ],
     [
-     "2022-06",
+     "2022-06-25",
      "Tafon Nchukwi",
      "W",
      "KO/TKO",
      1,
      "1:15",
-     ""
+     "UFC on ESPN"
     ],
     [
-     "2022-02",
+     "2022-02-12",
      "Fabio Cherant",
      "W",
      "Decision",
      3,
      "5:00",
-     ""
+     "UFC 271"
+    ],
+    [
+     "2021-03-06",
+     "Kennedy Nzechukwu",
+     "L",
+     "KO/TKO",
+     2,
+     "3:19",
+     "UFC 259"
     ]
    ],
-   "born": "1990-11-17"
+   "born": "1990-11-17",
+   "lm": {
+    "ko": 1,
+    "sub": 0,
+    "dec": 0
+   }
   },
   "Ciryl Gane": {
    "nick": "Bon Gamin",
@@ -3808,7 +3834,7 @@
    "from": "Waianae, Hawaii, USA",
    "born": "1991-12-04",
    "style": "Record-breaking striking volume",
-   "status": "Lightweight #4",
+   "status": "Lightweight #3",
    "bio": "Lost the BMF belt to Oliveira at UFC 326, then knocked out Conor McGregor in round 1 (1:09) at UFC 329 (Jul 2026).",
    "next": "No fight booked.",
    "fans": "One of the most liked fighters in the sport.",
@@ -6600,7 +6626,7 @@
    "from": "Akhalkalaki, Georgia (Armenian)",
    "born": "1996-10-11",
    "style": "Elite wrestler with fast, powerful striking",
-   "status": "#3 lightweight",
+   "status": "#2 lightweight",
    "bio": "Arman Tsarukyan is an Armenian lightweight who was born in Georgia and grew up in Russia. His only UFC losses are to Islam Makhachev (in his UFC debut) and Mateusz Gamrot. He beat Charles Oliveira at UFC 300 to earn a title shot, but withdrew from the fight with Makhachev in January 2025 with a back injury. Since then he has submitted Dan Hooker and, at UFC 331 in September 2026, knocked out Mauricio Ruffy in the first round.",
    "next": "Nothing official. He says he's next for the lightweight title (reported for UFC 338).",
    "fans": "Think he's one of the most complete lightweights in the world and deserves a title shot.",
@@ -7333,7 +7359,7 @@
    "from": "Manaus, Brazil · fights out of Mexico",
    "born": "1994-12-30",
    "style": "Wild, creative finisher — dangerous everywhere, especially with submissions",
-   "status": "#1 lightweight, #2 featherweight and BMF champion",
+   "status": "#2 featherweight, #4 lightweight and BMF champion",
    "bio": "Diego Lopes is a Brazilian who built his career in Mexico. He took his UFC debut against Movsar Evloev on short notice and nearly submitted him, then went on a run of exciting finishes. He has fought Alexander Volkanovski twice for the featherweight title and lost both by decision. In between he knocked out Jean Silva in Mexico City, and in June 2026 he stopped Steve Garcia at the White House card. In December 2026 he knocked out Charles Oliveira in 58 seconds at UFC 335 to win the BMF belt.",
    "next": "No fight booked yet.",
    "fans": "Love that he always goes for the finish — he's one of the most fun fighters in the UFC.",
@@ -7844,7 +7870,7 @@
    "style": "Back-taking specialist and grappler with long, awkward striking",
    "status": "#6 featherweight",
    "bio": "Aljamain Sterling is a former UFC bantamweight champion who defended the belt three times, including wins over Petr Yan and T.J. Dillashaw. He lost the title to Sean O'Malley at UFC 292 and moved up to featherweight, where he's beaten Calvin Kattar, Brian Ortega and Youssef Zalal but lost to Movsar Evloev and, in November 2026, Kevin Vallejos.",
-   "next": "No fight booked.",
+   "next": "No fight booked. He hurt his leg in a wrestling match on 19 December 2026 and is waiting on scans.",
    "fans": "Respect his grappling and his record as champion — he beat some of the best bantamweights ever.",
    "critics": "Point to the O'Malley knockout and say he isn't quite at contender level at featherweight.",
    "debate": "Should Aljo stay at featherweight or go back down?",
@@ -19321,6 +19347,46 @@
  ],
  "news": [
   {
+   "d": "2026-12-21",
+   "tag": "Health",
+   "h": "Aljamain Sterling hurts his leg in a wrestling match",
+   "s": "Sterling, ranked #6 at featherweight, was hurt early in his loss to Juan Archuleta at the RAF 16 wrestling event on 19 December. He says it looks like a torn muscle near the groin, but scans still have to confirm it. There is no timeline for his return yet.",
+   "src": "AgentMMA",
+   "u": "https://agentmma.com/news/94311-sterling-suffers-suspected-adductor-tear-after-raf-fight"
+  },
+  {
+   "d": "2026-12-20",
+   "tag": "Off the cage",
+   "h": "Sean O'Malley wins his wrestling debut at the buzzer",
+   "s": "O'Malley beat former UFC title challenger Marlon Moraes 8-7 at RAF 16, scoring the winning takedown in the final seconds. Khamzat Chimaev also won on the card, beating Rashad Evans in 42 seconds. These are wrestling matches, so they don't change anyone's MMA record.",
+   "src": "Yardbarker",
+   "u": "https://www.yardbarker.com/mma/articles/sean_omalley_wins_wrestling_debut_at_raf_16/s1_17349_44737033"
+  },
+  {
+   "d": "2026-12-18",
+   "tag": "Title picture",
+   "h": "UFC fixes rankings glitch: Diego Lopes is #4 at lightweight, not #1",
+   "s": "Lopes was shown as the #1 lightweight contender after UFC 335, but the UFC says that was a technical error. The system treated his BMF belt like a real UFC title. It's been corrected: Ilia Topuria is #1, Arman Tsarukyan #2, Max Holloway #3 and Lopes #4.",
+   "src": "Cageside Press",
+   "u": "https://cagesidepress.com/2026/12/18/ufc-explains-glitch-diego-lopes-briefly-ranked-1/"
+  },
+  {
+   "d": "2026-12-18",
+   "tag": "Off the cage",
+   "h": "Islam Makhachev signs with wrestling league RAF",
+   "s": "The welterweight champion has signed with RAF, the same wrestling league Khamzat Chimaev and Sean O'Malley compete in. No opponent or date has been announced. Daniel Cormier says a match against Chimaev won't happen, because UFC fighters can't face each other there.",
+   "src": "AgentMMA",
+   "u": "https://agentmma.com/news/94214-islam-makhachev-signs-with-wrestling-league-raf"
+  },
+  {
+   "d": "2026-12-18",
+   "tag": "Health",
+   "h": "Jon Jones says arthritis ended his career",
+   "s": "Jones says severe arthritis took away his endurance and that he is unlikely to fight again. He says he knew he was done around his last training camp, for Stipe Miocic in November 2024. Dana White said earlier this month that Jones is retired.",
+   "src": "AgentMMA",
+   "u": "https://agentmma.com/news/94212-jon-jones-says-crippling-arthritis-ended-his-career-and-took-his-endurance"
+  },
+  {
    "d": "2026-12-17",
    "tag": "Fight changes",
    "h": "Borralho vs Rodrigues now on the UFC 337 card",
@@ -19346,27 +19412,11 @@
   },
   {
    "d": "2026-12-16",
-   "tag": "Fight changes",
-   "h": "Rob Font vs Charles Jourdain added to UFC 337",
-   "s": "UFC.com now lists a bantamweight fight between Rob Font and Charles Jourdain in Orlando on 20 February. It joins Strickland vs Imavov 2 and Masvidal vs Perry on the card.",
-   "src": "UFC.com",
-   "u": "https://www.ufc.com/event/ufc-337"
-  },
-  {
-   "d": "2026-12-16",
    "tag": "Off the cage",
    "h": "UFC returns to London's O2 Arena on 20 March 2027",
    "s": "The UFC has announced a Fight Night at the O2 Arena in London on 20 March 2027. It will be the promotion's 18th event in London. No fights have been announced yet.",
    "src": "Cageside Press",
    "u": "https://cagesidepress.com/2026/12/16/ufc-returns-to-londons-o2-arena-on-march-20-2027/"
-  },
-  {
-   "d": "2026-12-15",
-   "tag": "Title picture",
-   "h": "New rankings: Diego Lopes goes straight in at #1 lightweight",
-   "s": "After knocking out Charles Oliveira at UFC 335, Diego Lopes is the new #1 contender at lightweight, ahead of Ilia Topuria and Arman Tsarukyan. Oliveira drops two spots to #5 and Esteban Ribovics falls out of the top 15. Alex Pereira also moves up to #2 at heavyweight and Brandon Moreno to #8 at flyweight.",
-   "src": "SI MMA Knockout",
-   "u": "https://www.si.com/fannation/mma/news/ufc-335-stars-lined-up-title-fights-latest-ufc-rankings-update"
   },
   {
    "d": "2026-12-15",
@@ -19439,30 +19489,6 @@
    "s": "Former bantamweight champion Cody Garbrandt will face Ecuador's Carlos Vera in the co-main event of UFC Cleveland on 13 February. Garbrandt has said it will be the final fight of his career. The UFC also added five more bouts to the card, including Mitch Raposo vs Alex Perez.",
    "src": "Cageside Press",
    "u": "https://cagesidepress.com/2026/12/09/garbrandt-retirement-fight-ufc-cleveland/"
-  },
-  {
-   "d": "2026-12-09",
-   "tag": "Off the cage",
-   "h": "Dana White: Jon Jones is retired, no timeline for McGregor",
-   "s": "Asked if Jon Jones will fight again, Dana White said no and that Jones is retired. He also said there is no timeline yet for Conor McGregor, who is recovering from a knee injury suffered at UFC 329.",
-   "src": "Low Kick MMA",
-   "u": "https://www.lowkickmma.com/dana-white-shuts-down-jon-jones-comeback-hopes-gives-uncertain-conor-mcgregor-update/"
-  },
-  {
-   "d": "2026-12-06",
-   "tag": "Results",
-   "h": "Roman Kopylov upsets Israel Adesanya in Riyadh",
-   "s": "Short-notice replacement Roman Kopylov beat former champion Israel Adesanya by unanimous decision (49-46, 48-47, 48-47) in the UFC Riyadh main event. It is Adesanya's fifth loss in a row, while Kopylov has now won three straight.",
-   "src": "ESPN",
-   "u": "https://www.espn.com.mx/mma/fightcenter/_/id/600062700/liga/ufc"
-  },
-  {
-   "d": "2026-12-06",
-   "tag": "Title picture",
-   "h": "Ian Machado Garry stops Yaroslav Amosov in round 4",
-   "s": "Ian Machado Garry handed Yaroslav Amosov only the second loss of his 31-fight career, finishing him with a body kick and punches at 3:48 of the fourth round in Riyadh. The win bounces Garry back from his title loss to Islam Makhachev and keeps him near the top of the welterweight rankings.",
-   "src": "ESPN",
-   "u": "https://www.espn.com.mx/mma/fightcenter/_/id/600062700/liga/ufc"
   }
  ],
  "past": [
