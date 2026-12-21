@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:50:00+11:00",
+ "updated": "2026-12-21T11:46:47+11:00",
  "rankingsAsOf": "2026-12-12",
  "p4pAsOf": "2026-12-12",
  "windowStart": "2025-12-21",
@@ -18820,6 +18820,14 @@
      "seg": "tbc"
     },
     {
+     "id": "fnvegas-franco-piwowarczyk",
+     "a": "Felipe Franco",
+     "b": "Damian Piwowarczyk",
+     "wc": "Light heavyweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
      "id": "fnvegas-miller-klein",
      "a": "Trent Miller",
      "b": "Nick Klein",
@@ -18860,7 +18868,7 @@
      "seg": "tbc"
     }
    ],
-   "note": "Full lineup revealed on 25 Nov. The UFC hasn't confirmed the prelim order yet. Christopher Alvidrez pulled out of his fight with Ty Miller with an injury (10 Dec); no replacement has been named yet.",
+   "note": "Full lineup revealed on 25 Nov. The UFC hasn't confirmed the prelim order yet. Christopher Alvidrez pulled out of his fight with Ty Miller with an injury (10 Dec); no replacement has been named yet. Felipe Franco vs Damian Piwowarczyk is now listed on UFC.com.",
    "dateLocal": "2027-01-23"
   },
   {
@@ -18905,12 +18913,28 @@
      "seg": "main"
     },
     {
+     "id": "ufc336-steveson-chatman",
+     "a": "Gable Steveson",
+     "b": "Terrance Chatman",
+     "wc": "Heavyweight",
+     "rds": 3,
+     "seg": "main"
+    },
+    {
      "id": "ufc336-gibson-johnson",
      "a": "Lance Gibson Jr.",
      "b": "Michael Johnson",
      "wc": "Lightweight",
      "rds": 3,
-     "seg": "tbc"
+     "seg": "main"
+    },
+    {
+     "id": "ufc336-barriault-gore",
+     "a": "Marc-André Barriault",
+     "b": "Tresean Gore",
+     "wc": "Middleweight",
+     "rds": 3,
+     "seg": "main"
     },
     {
      "id": "ufc336-sidey-scott",
@@ -18925,22 +18949,6 @@
      "a": "Cam Nelson",
      "b": "Sean Clancy Jr.",
      "wc": "Welterweight",
-     "rds": 3,
-     "seg": "tbc"
-    },
-    {
-     "id": "ufc336-steveson-chatman",
-     "a": "Gable Steveson",
-     "b": "Terrance Chatman",
-     "wc": "Heavyweight",
-     "rds": 3,
-     "seg": "tbc"
-    },
-    {
-     "id": "ufc336-barriault-gore",
-     "a": "Marc-André Barriault",
-     "b": "Tresean Gore",
-     "wc": "Middleweight",
      "rds": 3,
      "seg": "tbc"
     },
@@ -18961,7 +18969,7 @@
      "seg": "tbc"
     }
    ],
-   "note": "The interim welterweight winner is next in line for Islam Makhachev. Bout order below the two title fights isn't confirmed yet. Also reported (not yet official from the UFC): Alice Ardelean vs Delphine Benouaich at women's strawweight. Start times confirmed on UFC.com: early prelims 4pm ET, prelims 6pm ET and main card 8pm ET (12pm Sunday Sydney time).",
+   "note": "The interim welterweight winner is next in line for Islam Makhachev. The five-fight main card is set; the prelim order isn't confirmed yet. Also reported (not yet official from the UFC): Alice Ardelean vs Delphine Benouaich at women's strawweight. Start times confirmed on UFC.com: early prelims 4pm ET, prelims 6pm ET and main card 8pm ET (12pm Sunday Sydney time).",
    "dateLocal": "2027-01-30"
   },
   {
