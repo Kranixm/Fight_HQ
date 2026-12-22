@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T05:46:36+11:00",
+ "updated": "2026-12-23T05:50:00+11:00",
  "rankingsAsOf": "2026-12-12",
  "p4pAsOf": "2026-12-12",
- "windowStart": "2025-12-22",
+ "windowStart": "2025-12-23",
  "favourites": [
   "Islam Makhachev",
   "Khamzat Chimaev",
@@ -10157,7 +10157,7 @@
    "style": "Elite grappler with strong top control and submissions",
    "status": "#5 welterweight",
    "bio": "Sean Brady is a Philadelphia grappler who started his career 16-0. His wins include a guillotine of former champion Leon Edwards in London and five-round decisions over Gilbert Burns. Michael Morales knocked him out in the first round at UFC 322, but he returned in May 2026 to out-point Joaquin Buckley at UFC 328.",
-   "next": "vs Gabriel Bonfim — UFC Fight Night: Bonfim vs. Brady (2027-01-24)",
+   "next": "vs Gabriel Bonfim — UFC Fight Night: Brady vs. Bonfim (2027-01-23)",
    "fans": "Rate his grappling as some of the best at welterweight.",
    "critics": "Say his striking defence is a problem — both of his losses are knockouts.",
    "debate": "Can Brady's grappling stop Bonfim's run in January?",
@@ -10238,7 +10238,7 @@
    "style": "Dangerous submission artist with heavy hands",
    "status": "#6 welterweight",
    "bio": "Gabriel Bonfim is a Brazilian welterweight who earned his UFC contract on the Contender Series and is now 20-1. His only loss is to Nicolas Dalby. He's won every fight since, including a rare brabo choke of Khaos Williams and a split decision over Stephen \"Wonderboy\" Thompson, and in June 2026 he beat former champion Belal Muhammad over five rounds in his first main event.",
-   "next": "vs Sean Brady — UFC Fight Night: Bonfim vs. Brady (2027-01-24)",
+   "next": "vs Sean Brady — UFC Fight Night: Brady vs. Bonfim (2027-01-23)",
    "fans": "Think he's one of the most talented young welterweights in the world.",
    "critics": "Say he still needs to prove himself against the very top five.",
    "debate": "Bonfim vs Sean Brady in January — who wins?",
@@ -12481,7 +12481,7 @@
    "style": "Brazilian jiu-jitsu grappler",
    "status": "Featherweight #8 · co-main of UFC Fight Night Bonfim vs Brady (Sun 24 Jan, Sydney time)",
    "bio": "Pat Sabatini grew up in Bristol, Pennsylvania, and started martial arts with Tang Soo Do before moving on to Brazilian jiu-jitsu, wrestling and sambo. He earned a jiu-jitsu black belt under Daniel Gracie and a degree from Rider University. Before the UFC he was a two-time featherweight champion in Cage Fury FC, and 12 of his 22 pro wins have come by submission. He has won his last four fights.",
-   "next": "vs Vinicius Oliveira — UFC Fight Night: Bonfim vs. Brady (co-main)",
+   "next": "vs Vinicius Oliveira — UFC Fight Night: Brady vs. Bonfim (co-main)",
    "fans": "Supporters see him as one of the best pure grapplers at featherweight, a fighter who can control almost anyone once the fight hits the mat.",
    "critics": "Critics point out that both of his UFC losses were fast first-round knockouts and that his decision wins can be slow, grinding fights.",
    "debate": "The main question is whether his grappling can carry him into the top ten against strikers who can keep the fight standing.",
@@ -12634,7 +12634,7 @@
    "style": "Kickboxer with a wrestling base",
    "status": "Featherweight #13 · on the UFC Fight Night Bonfim vs Brady card (Sun 24 Jan, Sydney time)",
    "bio": "Jamall Emmers was born in Miami, Florida, and fights out of Redlands, California. He wrestled in high school and college to prepare for an MMA career, and before the UFC he beat future UFC fighters Cory Sandhagen and Alexander Hernandez. He has won 10 of his 23 pro fights by knockout and comes into 2027 on a three-fight win streak.",
-   "next": "vs Ramiro Jimenez — UFC Fight Night: Bonfim vs. Brady",
+   "next": "vs Ramiro Jimenez — UFC Fight Night: Brady vs. Bonfim",
    "fans": "Fans like his aggressive, high-volume striking and his knockout power, with three first-round stoppages in his last five UFC wins.",
    "critics": "Critics note he has gone 6-4 in the UFC and has lost when stepping up against tougher opponents, including a first-round knockout loss to Nate Landwehr.",
    "debate": "People mainly debate whether his current win streak shows real improvement or whether he will struggle again against higher-ranked featherweights.",
@@ -13151,7 +13151,7 @@
    "rec": "24-4-0",
    "div": "Featherweight",
    "bio": "Came to the UFC through Dana White's Contender Series and won his first five UFC fights, beating Said Nurmagomedov and Kyler Phillips. His only UFC loss was a submission to Mario Bautista in February 2026, and he bounced back by stopping Andre Fili.",
-   "next": "Co-main vs Pat Sabatini, UFC Fight Night: Bonfim vs. Brady (Las Vegas) — Sun 24 Jan 2027 (Sydney).",
+   "next": "Co-main vs Pat Sabatini, UFC Fight Night: Brady vs. Bonfim (Las Vegas) — Sun 24 Jan 2027 (Sydney).",
    "fans": "Exciting, powerful striker who has beaten solid names quickly.",
    "critics": "The Bautista loss showed he can be caught on the ground — Sabatini is a grappler too.",
    "debate": "Can his striking keep him off the mat against Sabatini's grappling?",
@@ -22320,6 +22320,602 @@
   }
  },
  "rankHistory": [
+  {
+   "year": 2026,
+   "asOf": "2026-12-12",
+   "p4p": [
+    [
+     1,
+     "Islam Makhachev"
+    ],
+    [
+     2,
+     "Alexander Volkanovski"
+    ],
+    [
+     3,
+     "Petr Yan"
+    ],
+    [
+     4,
+     "Justin Gaethje"
+    ],
+    [
+     5,
+     "Ilia Topuria"
+    ],
+    [
+     6,
+     "Joshua Van"
+    ],
+    [
+     7,
+     "Sean Strickland"
+    ],
+    [
+     8,
+     "Ciryl Gane"
+    ],
+    [
+     9,
+     "Tom Aspinall"
+    ],
+    [
+     10,
+     "Merab Dvalishvili"
+    ],
+    [
+     11,
+     "Alex Pereira"
+    ],
+    [
+     12,
+     "Khamzat Chimaev"
+    ],
+    [
+     13,
+     "Arman Tsarukyan"
+    ],
+    [
+     14,
+     "Alexandre Pantoja"
+    ],
+    [
+     15,
+     "Carlos Ulberg"
+    ]
+   ],
+   "div": {
+    "flw": {
+     "champ": "Joshua Van",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Manel Kape"
+      ],
+      [
+       2,
+       "Alexandre Pantoja"
+      ],
+      [
+       3,
+       "Brandon Royval"
+      ],
+      [
+       4,
+       "Tatsuro Taira"
+      ],
+      [
+       5,
+       "Lone'er Kavanagh"
+      ],
+      [
+       6,
+       "Kyoji Horiguchi"
+      ],
+      [
+       7,
+       "Amir Albazi"
+      ],
+      [
+       8,
+       "Brandon Moreno"
+      ],
+      [
+       9,
+       "Asu Almabayev"
+      ],
+      [
+       10,
+       "Ramazan Temirov"
+      ],
+      [
+       11,
+       "Sumudaerji"
+      ],
+      [
+       12,
+       "Mitch Raposo"
+      ],
+      [
+       13,
+       "Imanol Rodriguez"
+      ],
+      [
+       14,
+       "Jafel Filho"
+      ],
+      [
+       15,
+       "Rei Tsuruya"
+      ]
+     ]
+    },
+    "bw": {
+     "champ": "Petr Yan",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Merab Dvalishvili"
+      ],
+      [
+       2,
+       "Song Yadong"
+      ],
+      [
+       3,
+       "Sean O'Malley"
+      ],
+      [
+       4,
+       "Mario Bautista"
+      ],
+      [
+       5,
+       "Umar Nurmagomedov"
+      ],
+      [
+       6,
+       "Cory Sandhagen"
+      ],
+      [
+       7,
+       "David Martinez"
+      ],
+      [
+       8,
+       "Raul Rosas Jr."
+      ],
+      [
+       9,
+       "Marcus McGhee"
+      ],
+      [
+       10,
+       "Payton Talbott"
+      ],
+      [
+       11,
+       "Montel Jackson"
+      ],
+      [
+       12,
+       "Aiemann Zahabi"
+      ],
+      [
+       13,
+       "Bryce Mitchell"
+      ],
+      [
+       14,
+       "Marlon Vera"
+      ],
+      [
+       15,
+       "Pavel Andrusca"
+      ]
+     ]
+    },
+    "fw": {
+     "champ": "Alexander Volkanovski",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Movsar Evloev"
+      ],
+      [
+       2,
+       "Diego Lopes"
+      ],
+      [
+       3,
+       "Kevin Vallejos"
+      ],
+      [
+       4,
+       "Lerone Murphy"
+      ],
+      [
+       5,
+       "Jean Silva"
+      ],
+      [
+       6,
+       "Aljamain Sterling"
+      ],
+      [
+       7,
+       "Arnold Allen"
+      ],
+      [
+       8,
+       "Pat Sabatini"
+      ],
+      [
+       9,
+       "Youssef Zalal"
+      ],
+      [
+       10,
+       "Aaron Pico"
+      ],
+      [
+       11,
+       "Joanderson Brito"
+      ],
+      [
+       12,
+       "Steve Garcia"
+      ],
+      [
+       13,
+       "Jamall Emmers"
+      ],
+      [
+       14,
+       "Patricio Pitbull"
+      ],
+      [
+       15,
+       "Nathaniel Wood"
+      ]
+     ]
+    },
+    "lw": {
+     "champ": "Justin Gaethje",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Ilia Topuria"
+      ],
+      [
+       2,
+       "Arman Tsarukyan"
+      ],
+      [
+       3,
+       "Max Holloway"
+      ],
+      [
+       4,
+       "Diego Lopes"
+      ],
+      [
+       5,
+       "Charles Oliveira"
+      ],
+      [
+       6,
+       "Paddy Pimblett"
+      ],
+      [
+       7,
+       "Quillan Salkilld"
+      ],
+      [
+       8,
+       "Tom Nolan"
+      ],
+      [
+       9,
+       "Benoit Saint Denis"
+      ],
+      [
+       10,
+       "Mateusz Gamrot"
+      ],
+      [
+       11,
+       "Mauricio Ruffy"
+      ],
+      [
+       12,
+       "Grant Dawson"
+      ],
+      [
+       13,
+       "Tofiq Musayev"
+      ],
+      [
+       14,
+       "Rafael Fiziev"
+      ],
+      [
+       15,
+       "Renato Moicano"
+      ]
+     ]
+    },
+    "ww": {
+     "champ": "Islam Makhachev",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Carlos Prates"
+      ],
+      [
+       2,
+       "Ian Machado Garry"
+      ],
+      [
+       3,
+       "Michael Morales"
+      ],
+      [
+       4,
+       "Jack Della Maddalena"
+      ],
+      [
+       5,
+       "Sean Brady"
+      ],
+      [
+       6,
+       "Gabriel Bonfim"
+      ],
+      [
+       7,
+       "Belal Muhammad"
+      ],
+      [
+       8,
+       "Mike Malott"
+      ],
+      [
+       9,
+       "Uros Medic"
+      ],
+      [
+       10,
+       "Kevin Holland"
+      ],
+      [
+       11,
+       "Leon Edwards"
+      ],
+      [
+       12,
+       "Kamaru Usman"
+      ],
+      [
+       13,
+       "Joaquin Buckley"
+      ],
+      [
+       14,
+       "Jacobe Smith"
+      ],
+      [
+       15,
+       "Yaroslav Amosov"
+      ]
+     ]
+    },
+    "mw": {
+     "champ": "Sean Strickland",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Khamzat Chimaev"
+      ],
+      [
+       2,
+       "Dricus Du Plessis"
+      ],
+      [
+       3,
+       "Nassourdine Imavov"
+      ],
+      [
+       4,
+       "Brendan Allen"
+      ],
+      [
+       5,
+       "Caio Borralho"
+      ],
+      [
+       6,
+       "Joe Pyfer"
+      ],
+      [
+       7,
+       "Gregory Rodrigues"
+      ],
+      [
+       8,
+       "Anthony Hernandez"
+      ],
+      [
+       9,
+       "Ikram Aliskerov"
+      ],
+      [
+       10,
+       "Roman Kopylov"
+      ],
+      [
+       11,
+       "Abus Magomedov"
+      ],
+      [
+       12,
+       "Christian Leroy Duncan"
+      ],
+      [
+       13,
+       "Bo Nickal"
+      ],
+      [
+       14,
+       "Israel Adesanya"
+      ],
+      [
+       15,
+       "Shara Magomedov"
+      ]
+     ]
+    },
+    "lhw": {
+     "champ": "Carlos Ulberg",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Alex Pereira"
+      ],
+      [
+       2,
+       "Magomed Ankalaev"
+      ],
+      [
+       3,
+       "Navajo Stirling"
+      ],
+      [
+       4,
+       "Jiri Prochazka"
+      ],
+      [
+       5,
+       "Paulo Costa"
+      ],
+      [
+       6,
+       "Dominick Reyes"
+      ],
+      [
+       7,
+       "Khalil Rountree Jr."
+      ],
+      [
+       8,
+       "Reinier de Ridder"
+      ],
+      [
+       9,
+       "Alonzo Menifield"
+      ],
+      [
+       10,
+       "Bogdan Guskov"
+      ],
+      [
+       11,
+       "Robert Whittaker"
+      ],
+      [
+       12,
+       "Muhammad Saidov"
+      ],
+      [
+       13,
+       "Abdul Rakhman Yakhyaev"
+      ],
+      [
+       14,
+       "Azamat Murzakanov"
+      ],
+      [
+       15,
+       "Modestas Bukauskas"
+      ]
+     ]
+    },
+    "hw": {
+     "champ": "Ciryl Gane",
+     "ic": null,
+     "ranked": [
+      [
+       1,
+       "Tom Aspinall"
+      ],
+      [
+       2,
+       "Alex Pereira"
+      ],
+      [
+       3,
+       "Alexander Volkov"
+      ],
+      [
+       4,
+       "Sergei Pavlovich"
+      ],
+      [
+       5,
+       "Josh Hokit"
+      ],
+      [
+       6,
+       "Rizvan Kuniev"
+      ],
+      [
+       7,
+       "Curtis Blaydes"
+      ],
+      [
+       8,
+       "Johnny Walker"
+      ],
+      [
+       9,
+       "Vitor Petrino"
+      ],
+      [
+       10,
+       "Mario Pinto"
+      ],
+      [
+       11,
+       "Valter Walker"
+      ],
+      [
+       12,
+       "Waldo Cortes Acosta"
+      ],
+      [
+       13,
+       "Brando Pericic"
+      ],
+      [
+       14,
+       "Serghei Spivac"
+      ],
+      [
+       15,
+       "Tallison Teixeira"
+      ]
+     ]
+    }
+   }
+  },
   {
    "year": 2025,
    "asOf": "2025-12-16",
