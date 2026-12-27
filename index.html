@@ -135,7 +135,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .pph img{width:100%;height:100%;object-fit:cover;object-position:center 8%;filter:grayscale(1) sepia(.55) hue-rotate(178deg) saturate(1.6) contrast(1.15) brightness(.9)}
 .pph.noimg{display:grid;place-items:center}.pph.noimg span{font-family:Oswald,sans-serif;font-weight:700;font-size:clamp(120px,24vw,260px);color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.12)}
 .ptint{position:absolute;inset:0;background:#1f63c4;mix-blend-mode:color;opacity:.5}
-.pph{isolation:isolate}.pbands{position:absolute;inset:0}.pbands svg{display:block;position:absolute;inset:0}
+.pph{isolation:isolate}@media(min-width:821px){.pph{width:52%;top:4%}.pph.l{left:-1%}.pph.r{right:-1%}}
+.pbands{position:absolute;inset:0}.pbands svg{display:block;position:absolute;inset:0}
 .pshade{position:absolute;inset:0;background:radial-gradient(ellipse 46% 55% at 50% 52%,rgba(6,11,22,.62),rgba(6,11,22,0) 100%),linear-gradient(to bottom,rgba(7,13,24,.35),rgba(7,13,24,0) 30%,rgba(7,13,24,0) 62%,rgba(7,13,24,.92))}
 .pst-c{position:relative;z-index:1;text-align:center;color:#fff;padding:clamp(60px,10vw,120px) 8px clamp(28px,4vw,48px);max-width:760px;margin:0 auto;text-shadow:0 3px 18px rgba(0,0,0,.55)}
 .pst-live{display:inline-block;background:var(--red);color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em;padding:5px 10px;border-radius:999px;margin-bottom:10px;text-shadow:none}
@@ -1608,7 +1609,7 @@ function show(){
  if(page==='rankings'){const t=h==='titles',rc=h==='records';$('#v-rankings').hidden=t||rc;$('#v-titles').hidden=!t;$('#v-records').hidden=!rc;if(t)renderTitles();if(rc)renderRecords();document.querySelectorAll('#rknav .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.go===(t?'titles':rc?'records':'rankings')))}
  if(page==='profile'){pfSub=['picks','photos','h2h','watch','fantasy','glossary'].includes(h)?h:'';renderProfile()}
 }
-const APPV='2026.12.27-5';
+const APPV='2026.12.27-6';
 function renderAll(){SIDX=null;renderHome();renderRankings();renderUpcoming();renderNews();renderPast();renderClassics();show();
  $('#foot').innerHTML=`Data updated ${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(D.updated)))} (Sydney) and refreshed automatically every day. Fighter photos are ones you add yourself on each full profile. Sources: ${D.sources.map(s=>`<a href="${esc(safeUrl(s.u))}" target="_blank" rel="noopener">${esc(s.n)}</a>`).join(' · ')}, plus the outlets linked on each story. · App version ${APPV}`}
 
