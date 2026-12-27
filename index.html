@@ -631,8 +631,8 @@ function drawBands(){const host=$('#homebg'),box=host&&host.querySelector('.pban
  const line=(from,off)=>{let d='';for(let k=0;k<=48;k++){const t=from+(1-from)*k/48,[x,y]=pt(t,off);d+=(k?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)+' '}return d};
  const dark=`M${P[0][0].toFixed(1)} ${P[0][1].toFixed(1)} C${P[1].map(v=>v.toFixed(1)).join(' ')} ${P[2].map(v=>v.toFixed(1)).join(' ')} ${P[3].map(v=>v.toFixed(1)).join(' ')}`;
  const light=line(t0,bw/2+lw/2-1);
- const star=(t,sz,rot)=>{const[x,y]=pt(t,bw*0.24),q=sz*0.24;return`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot})"><path d="M0 ${-sz} L${q} ${-q} L${sz} 0 L${q} ${q} L0 ${sz} L${-q} ${q} L${-sz} 0 L${-q} ${-q} Z" fill="#f4f6fb"/><path d="M0 ${-sz} L${q} ${-q} L${sz} 0 L0 0 Z M0 ${sz} L${-q} ${q} L${-sz} 0 L0 0 Z" fill="#c9d2e3"/></g>`};
- const side=`<path d="${dark}" fill="none" stroke="#1b4a92" stroke-width="${bw.toFixed(1)}"/><path d="${light}" fill="none" stroke="#56b9f0" stroke-width="${lw.toFixed(1)}" stroke-linecap="butt"/>${star(0.955,bw*0.26,18)}${star(0.855,bw*0.24,-8)}${star(0.755,bw*0.26,12)}${star(0.655,bw*0.24,-6)}`;
+ const star=(t,sz,rot)=>{const[x,y]=pt(t,-bw*0.1),q=sz*0.24;return`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot})"><path d="M0 ${-sz} L${q} ${-q} L${sz} 0 L${q} ${q} L0 ${sz} L${-q} ${q} L${-sz} 0 L${-q} ${-q} Z" fill="#f4f6fb"/><path d="M0 ${-sz} L${q} ${-q} L${sz} 0 L0 0 Z M0 ${sz} L${-q} ${q} L${-sz} 0 L0 0 Z" fill="#c9d2e3"/></g>`};
+ const side=`<path d="${dark}" fill="none" stroke="#1b4a92" stroke-width="${bw.toFixed(1)}"/><path d="${light}" fill="none" stroke="#56b9f0" stroke-width="${lw.toFixed(1)}" stroke-linecap="butt"/>${star(0.95,bw*0.34,18)}${star(0.83,bw*0.24,-8)}${star(0.70,bw*0.30,12)}${star(0.57,bw*0.27,-6)}`;
  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-hidden="true"><g>${side}</g><g transform="translate(${W} 0) scale(-1 1)">${side}</g></svg>`}
 window.addEventListener('resize',()=>{clearTimeout(drawBands._t);drawBands._t=setTimeout(drawBands,150)});
 function conceptBg(b){if(!b){$('#homebg').innerHTML='';return}
@@ -1609,7 +1609,7 @@ function show(){
  if(page==='rankings'){const t=h==='titles',rc=h==='records';$('#v-rankings').hidden=t||rc;$('#v-titles').hidden=!t;$('#v-records').hidden=!rc;if(t)renderTitles();if(rc)renderRecords();document.querySelectorAll('#rknav .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.go===(t?'titles':rc?'records':'rankings')))}
  if(page==='profile'){pfSub=['picks','photos','h2h','watch','fantasy','glossary'].includes(h)?h:'';renderProfile()}
 }
-const APPV='2026.12.27-8';
+const APPV='2026.12.27-9';
 function renderAll(){SIDX=null;renderHome();renderRankings();renderUpcoming();renderNews();renderPast();renderClassics();show();
  $('#foot').innerHTML=`Data updated ${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(D.updated)))} (Sydney) and refreshed automatically every day. Fighter photos are ones you add yourself on each full profile. Sources: ${D.sources.map(s=>`<a href="${esc(safeUrl(s.u))}" target="_blank" rel="noopener">${esc(s.n)}</a>`).join(' · ')}, plus the outlets linked on each story. · App version ${APPV}`}
 
