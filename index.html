@@ -134,8 +134,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .pph.r{right:-10%;-webkit-mask-image:linear-gradient(to left,#000 72%,transparent);mask-image:linear-gradient(to left,#000 72%,transparent)}
 .pph img{width:100%;height:100%;object-fit:cover;object-position:center 8%;filter:grayscale(.85) contrast(1.15) brightness(.92)}
 .pph.noimg{display:grid;place-items:center}.pph.noimg span{font-family:Oswald,sans-serif;font-weight:700;font-size:clamp(120px,24vw,260px);color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.12)}
-.parc{position:absolute;top:-18%;width:42%;height:78%;border:clamp(14px,2.4vw,30px) solid #4fb4ef;border-radius:46% 46% 0 0;border-bottom:0}
-.parc.l{left:4%}.parc.r{right:4%}
+.parc{position:absolute;top:4%;width:44%;height:76%;overflow:visible}
+.parc path{fill:none}.parc .pa-lt{stroke:#5cc0f5;stroke-width:clamp(22px,3.6vw,46px)}.parc .pa-dk{stroke:#16448f;stroke-width:clamp(10px,1.6vw,20px)}
+.parc.l{left:2%}.parc.r{right:2%}
 .ptint{position:absolute;inset:0;background:#1f63c4;mix-blend-mode:color;opacity:.5}
 .pshade{position:absolute;inset:0;background:radial-gradient(ellipse 46% 55% at 50% 52%,rgba(6,11,22,.62),rgba(6,11,22,0) 100%),linear-gradient(to bottom,rgba(7,13,24,.35),rgba(7,13,24,0) 30%,rgba(7,13,24,0) 62%,rgba(7,13,24,.92))}
 .pst-c{position:relative;z-index:1;text-align:center;color:#fff;padding:clamp(60px,10vw,120px) 8px clamp(28px,4vw,48px);max-width:760px;margin:0 auto;text-shadow:0 3px 18px rgba(0,0,0,.55)}
@@ -618,7 +619,10 @@ function art(side,id,w,h,c){const st=bgStyle(),k=h/700,A=side==='a';
  return`<rect width="${w}" height="${h}" fill="url(#${id}g${side})"/><rect width="${w}" height="${h}" fill="url(#${id}ht)"/><rect width="${w}" height="${h}" fill="url(#${id}sl)"/>`}
 function posterBg(b){const el=$('#homebg');if(!b){el.innerHTML='';return}
  const one=(n,side)=>{const u=photoUrl(n);return`<div class="pph ${side}${u?'':' noimg'}">${u?`<img src="${esc(u)}" alt="">`:`<span>${esc(initials(n))}</span>`}</div>`};
- el.innerHTML=`<div class="parc l"></div><div class="parc r"></div>${one(b.a,'l')}${one(b.b,'r')}<div class="ptint"></div><div class="pshade"></div>`}
+ const arch=side=>{const L=side==='l',lt=L?'0,0 66,0 46,100 0,100':'100,0 34,0 54,100 100,100',dk=L?'66,0 100,0 100,100 46,100':'0,0 34,0 54,100 0,100',d='M14 104 V48 C14 4, 86 4, 86 48 V104';
+  return`<svg class="parc ${side}" viewBox="0 0 100 100" preserveAspectRatio="none"><defs><clipPath id="pa${side}l"><polygon points="${lt}"/></clipPath><clipPath id="pa${side}d"><polygon points="${dk}"/></clipPath></defs>
+  <path d="${d}" class="pa-dk" clip-path="url(#pa${side}d)" vector-effect="non-scaling-stroke"/><path d="${d}" class="pa-lt" clip-path="url(#pa${side}l)" vector-effect="non-scaling-stroke"/></svg>`};
+ el.innerHTML=`${arch('l')}${arch('r')}${one(b.a,'l')}${one(b.b,'r')}<div class="ptint"></div><div class="pshade"></div>`}
 function conceptBg(b){if(!b){$('#homebg').innerHTML='';return}
  const cols=n=>FC[ccFor(n)]||['#2a2a30','#1b1b1f','#2a2a30'];
  const ca=cols(b.a),cb=cols(b.b),pa=photoUrl(b.a),pb=photoUrl(b.b),ia=pa?'':esc(initials(b.a)),ib=pb?'':esc(initials(b.b));
@@ -1592,7 +1596,7 @@ function show(){
  if(page==='rankings'){const t=h==='titles',rc=h==='records';$('#v-rankings').hidden=t||rc;$('#v-titles').hidden=!t;$('#v-records').hidden=!rc;if(t)renderTitles();if(rc)renderRecords();document.querySelectorAll('#rknav .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.go===(t?'titles':rc?'records':'rankings')))}
  if(page==='profile'){pfSub=['picks','photos','h2h','watch','fantasy','glossary'].includes(h)?h:'';renderProfile()}
 }
-const APPV='2026.12.27-3';
+const APPV='2026.12.27-4';
 function renderAll(){SIDX=null;renderHome();renderRankings();renderUpcoming();renderNews();renderPast();renderClassics();show();
  $('#foot').innerHTML=`Data updated ${esc(new Intl.DateTimeFormat('en-AU',{...SYD,day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(D.updated)))} (Sydney) and refreshed automatically every day. Fighter photos are ones you add yourself on each full profile. Sources: ${D.sources.map(s=>`<a href="${esc(safeUrl(s.u))}" target="_blank" rel="noopener">${esc(s.n)}</a>`).join(' · ')}, plus the outlets linked on each story. · App version ${APPV}`}
 
