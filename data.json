@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:42:00+11:00",
+ "updated": "2026-12-29T11:50:00+11:00",
  "rankingsAsOf": "2026-12-12",
  "p4pAsOf": "2026-12-12",
  "windowStart": "2025-12-29",
@@ -18745,14 +18745,6 @@
      "seg": "prelims"
     },
     {
-     "id": "fndallas-urbina-valentin",
-     "a": "Gilbert Urbina",
-     "b": "Robert Valentin",
-     "wc": "Middleweight",
-     "rds": 3,
-     "seg": "prelims"
-    },
-    {
      "id": "fndallas-coria-aljarouj",
      "a": "Alden Coria",
      "b": "Michael Aljarouj",
@@ -18785,7 +18777,7 @@
      "seg": "prelims"
     }
    ],
-   "note": "Card officially announced by the UFC. UFC.com now lists a six-fight main card and seven prelims; the order can still change before fight night.",
+   "note": "Card officially announced by the UFC. Gilbert Urbina pulled out of his prelim fight with Robert Valentin with a torn deltoid and elbow injury (25 Dec). Valentin says he has a new opponent, but the UFC hasn't named one yet. The order can still change before fight night.",
    "dateLocal": "2027-01-16"
   },
   {
@@ -19196,9 +19188,17 @@
      "wc": "Women's flyweight",
      "rds": 3,
      "seg": "tbc"
+    },
+    {
+     "id": "fncleveland-oleksiejczuk-luque",
+     "a": "Michał Oleksiejczuk",
+     "b": "Vicente Luque",
+     "wc": "Middleweight",
+     "rds": 3,
+     "seg": "tbc"
     }
    ],
-   "note": "Former bantamweight champion Cody Garbrandt says his fight with Carlos Vera will be the last of his career. Manon Fiorot vs Wang Cong was added on 15 Dec. The UFC hasn't confirmed the prelim order yet. Also reported (not confirmed by the UFC): Miranda Maverick vs Eduarda Moura."
+   "note": "Former bantamweight champion Cody Garbrandt says his fight with Carlos Vera will be the last of his career. Manon Fiorot vs Wang Cong was added on 15 Dec. Michał Oleksiejczuk vs Vicente Luque was added on 21 Dec. The UFC hasn't confirmed the prelim order yet. Also reported (not confirmed by the UFC): Miranda Maverick vs Eduarda Moura."
   },
   {
    "id": "ufc-337",
