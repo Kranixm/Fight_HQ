@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T11:50:00+11:00",
+ "updated": "2026-12-30T05:55:00+11:00",
  "rankingsAsOf": "2026-12-12",
  "p4pAsOf": "2026-12-12",
- "windowStart": "2025-12-29",
+ "windowStart": "2025-12-30",
  "favourites": [
   "Islam Makhachev",
   "Khamzat Chimaev",
@@ -8458,7 +8458,7 @@
    "style": "Powerful heavyweight wrestler with dangerous ground-and-pound",
    "status": "#7 heavyweight",
    "bio": "Curtis Blaydes has been a top heavyweight for years and holds the record for the most takedowns in UFC heavyweight history. He fought Tom Aspinall twice — Aspinall's knee injury ended their first fight, and Aspinall knocked him out in a minute in their interim title fight at UFC 304. In 2026 he lost a decision to Josh Hokit at UFC 327, then beat Waldo Cortes Acosta at Noche UFC.",
-   "next": "No fight booked.",
+   "next": "vs Tyrell Fortune — UFC Fight Night: Brady vs. Bonfim (2027-01-23)",
    "fans": "Respect his consistency and wrestling — he's been a top-ten heavyweight for nearly a decade.",
    "critics": "Say his chin is a weakness, with knockout losses to Aspinall, Pavlovich, Ngannou and Lewis.",
    "debate": "Is Blaydes still a contender, or is the next generation taking over?",
@@ -9994,7 +9994,7 @@
    "style": "Elite Muay Thai striker with fast kicks and combinations",
    "status": "#14 lightweight",
    "bio": "Rafael Fiziev is a Muay Thai specialist who trains at Tiger Muay Thai in Phuket. He went on a big winning run that included a knockout of Rafael dos Anjos, then had a famous war with Justin Gaethje. After a knee injury and losses to Mateusz Gamrot, Gaethje and Mauricio Ruffy, he bounced back in June 2026 with a 15-second second-round knockout of Manuel Torres.",
-   "next": "No fight booked.",
+   "next": "vs Esteban Ribovics — UFC Fight Night: Fiziev vs. Ribovics (2027-02-27)",
    "fans": "Love his striking — one of the most technical kickboxers in the UFC.",
    "critics": "Say injuries and tough losses have stopped him from fulfilling his potential.",
    "debate": "Can Fiziev get back to the top five?",
@@ -18884,9 +18884,25 @@
      "wc": "Women's strawweight",
      "rds": 3,
      "seg": "tbc"
+    },
+    {
+     "id": "fnvegas-blaydes-fortune",
+     "a": "Curtis Blaydes",
+     "b": "Tyrell Fortune",
+     "wc": "Heavyweight",
+     "rds": 3,
+     "seg": "tbc"
+    },
+    {
+     "id": "fnvegas-vines-kozak",
+     "a": "Tre'ston Vines",
+     "b": "Martin Kozák",
+     "wc": "Middleweight",
+     "rds": 3,
+     "seg": "tbc"
     }
    ],
-   "note": "Full lineup revealed on 25 Nov. The UFC hasn't confirmed the prelim order yet. Christopher Alvidrez pulled out of his fight with Ty Miller with an injury (10 Dec); no replacement has been named yet. Felipe Franco vs Damian Piwowarczyk is now listed on UFC.com.",
+   "note": "Full lineup revealed on 25 Nov. The UFC hasn't confirmed the prelim order yet. Christopher Alvidrez pulled out of his fight with Ty Miller with an injury (10 Dec); no replacement has been named yet. Felipe Franco vs Damian Piwowarczyk is now listed on UFC.com. Heavyweights Curtis Blaydes vs Tyrell Fortune were added on 26 Dec, and Tre'ston Vines vs Martin Kozák is also on the card.",
    "dateLocal": "2027-01-23"
   },
   {
@@ -19313,7 +19329,7 @@
   },
   {
    "id": "fn-vegas-2027-02-27",
-   "name": "UFC Fight Night",
+   "name": "UFC Fight Night: Fiziev vs. Ribovics",
    "venue": "Meta APEX, Las Vegas, USA",
    "times": [
     {
@@ -19326,8 +19342,18 @@
     }
    ],
    "dateLocal": "2027-02-27",
-   "bouts": [],
-   "note": "The date, venue and start times are listed on UFC.com, but no fights have been officially announced yet. Reported (not confirmed by the UFC): Rafael Fiziev vs Esteban Ribovics at lightweight as the main event, Sal Everett vs Bruce Whitehead at welterweight, Damien Anderson vs Ryan Kuse, and Adama Diop vs Lucas Armand."
+   "bouts": [
+    {
+     "id": "fnvegas0227-fiziev-ribovics",
+     "a": "Rafael Fiziev",
+     "b": "Esteban Ribovics",
+     "wc": "Lightweight",
+     "tag": "Main event",
+     "rds": 5,
+     "seg": "main"
+    }
+   ],
+   "note": "Rafael Fiziev vs Esteban Ribovics was announced as the main event on 28 Dec. No other fights are official yet. Reported (not confirmed by the UFC): Sal Everett vs Bruce Whitehead at welterweight, Damien Anderson vs Ryan Kuse, and Adama Diop vs Lucas Armand."
   },
   {
    "id": "fn-vegas-2027-03-06",
@@ -19346,6 +19372,22 @@
   }
  ],
  "news": [
+  {
+   "d": "2026-12-28",
+   "tag": "Fight changes",
+   "h": "Fiziev vs Ribovics to headline UFC Las Vegas on 27 February",
+   "s": "Lightweights Rafael Fiziev (#14) and Esteban Ribovics will meet in a five-round main event at the Meta APEX on 27 February. Both men are big strikers, and Ribovics has won his last two fights by knockout. It is the first fight announced for that card.",
+   "src": "AgentMMA (via MMA Fighting)",
+   "u": "https://agentmma.com/news/94531-fiziev-vs-ribovics-set-to-headline-ufc-vegas-126-on-feb-27"
+  },
+  {
+   "d": "2026-12-26",
+   "tag": "Fight changes",
+   "h": "Curtis Blaydes returns against Tyrell Fortune on 23 January",
+   "s": "Heavyweight #7 Curtis Blaydes will face Tyrell Fortune on the Brady vs Bonfim card in Las Vegas. Blaydes has not fought since losing a decision to Josh Hokit at UFC 327 in April. Fortune is a strong wrestler who previously fought in Bellator.",
+   "src": "Cageside Press",
+   "u": "https://cagesidepress.com/2026/12/26/curtis-blaydes-tyrell-fortune-announced-ufc-vegas-125/"
+  },
   {
    "d": "2026-12-21",
    "tag": "Health",
@@ -19467,28 +19509,12 @@
    "u": "https://espndeportes.espn.com/mma/fightcenter/_/id/600061401"
   },
   {
-   "d": "2026-12-12",
-   "tag": "Off the cage",
-   "h": "UFC heading back to Japan in March 2027",
-   "s": "During the UFC 335 broadcast the UFC announced a Fight Night at the IG Arena in Nagoya on 28 March 2027, with a Road to UFC show the night before. It will be the UFC's first event in Japan since 2017.",
-   "src": "Fightful",
-   "u": "https://www.fightful.com/mma/ufc-returning-to-japan-for-the-first-time-since-2017-in-march-2027/"
-  },
-  {
    "d": "2026-12-10",
    "tag": "Legal",
    "h": "Ex-UFC coach James Krause and two fighters charged in fight-fixing case",
    "s": "A federal indictment unsealed in Brooklyn charges former fighter and coach James Krause and fighters Darrick Minner and Jeffrey Molina over an alleged scheme to help gamblers, including a November 2022 fight in Las Vegas. Prosecutors say they shared inside information and fixed fights; these are charges, not proven, and the case will now go through the courts. Krause has been suspended from coaching since 2022.",
    "src": "theScore (AP)",
    "u": "https://www.thescore.com/mma/news/3680546/ex-ufc-fighters-coach-indicted-in-fight-fixing-case"
-  },
-  {
-   "d": "2026-12-09",
-   "tag": "Fight changes",
-   "h": "Cody Garbrandt's retirement fight set for UFC Cleveland",
-   "s": "Former bantamweight champion Cody Garbrandt will face Ecuador's Carlos Vera in the co-main event of UFC Cleveland on 13 February. Garbrandt has said it will be the final fight of his career. The UFC also added five more bouts to the card, including Mitch Raposo vs Alex Perez.",
-   "src": "Cageside Press",
-   "u": "https://cagesidepress.com/2026/12/09/garbrandt-retirement-fight-ufc-cleveland/"
   }
  ],
  "past": [
@@ -22316,6 +22342,22 @@
    "ht": "5'10\" (178 cm)",
    "reach": "71\" (180 cm)",
    "born": "1991-09-15",
+   "stance": "Orthodox"
+  },
+  "Rafael Fiziev": {
+   "cc": "AZ",
+   "rec": "14-5-0",
+   "ht": "5'8\" (173 cm)",
+   "reach": "71.5\" (182 cm)",
+   "born": "1993-03-05",
+   "stance": "Switch"
+  },
+  "Esteban Ribovics": {
+   "cc": "AR",
+   "rec": "17-3-0",
+   "ht": "5'10\" (178 cm)",
+   "reach": "69\" (175 cm)",
+   "born": "1996-04-27",
    "stance": "Orthodox"
   }
  },
