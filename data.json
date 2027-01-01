@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T05:55:00+11:00",
+ "updated": "2027-01-02T05:50:00+11:00",
  "rankingsAsOf": "2026-12-12",
  "p4pAsOf": "2026-12-12",
- "windowStart": "2026-01-01",
+ "windowStart": "2026-01-02",
  "favourites": [
   "Islam Makhachev",
   "Khamzat Chimaev",
@@ -19369,6 +19369,21 @@
    "dateLocal": "2027-03-06",
    "bouts": [],
    "note": "Date and venue are listed on UFC.com, but no fights have been announced yet. Start time may change."
+  },
+  {
+   "id": "fn-london-2027-03-20",
+   "name": "UFC Fight Night",
+   "venue": "The O2, London, England",
+   "times": [
+    {
+     "seg": "Main card",
+     "utc": "2027-03-20T20:00:00Z",
+     "approx": true
+    }
+   ],
+   "dateLocal": "2027-03-20",
+   "bouts": [],
+   "note": "The UFC is returning to London's O2 Arena (announced 16 Dec). No fights have been announced yet. Start time is an estimate and may change."
   }
  ],
  "news": [
